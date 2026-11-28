@@ -1,6 +1,15 @@
 {
- "updated": "2026-11-28T13:01-04:00",
+ "updated": "2026-11-28T19:00-04:00",
  "items": [
+  {
+   "date": "2026-11-28",
+   "title": "La escasez de memoria RAM podría aliviarse antes de lo previsto",
+   "summary": "Un informe de la firma de análisis TrendForce señala que los precios de la memoria RAM se estabilizarán en 2027 y comenzarán a bajar en 2028, años antes de lo que estiman los propios fabricantes.",
+   "link": "https://www.tomshardware.com/pc-components/dram/memory-shortage-could-ease-years-earlier-than-ram-makers-claim-trendforce-says-ram-pricing-will-stabilize-in-2027-and-drop-in-2028",
+   "source": "Tom's Hardware",
+   "categoria": "PC",
+   "slug": "2026-11-28-la-escasez-de-memoria-ram-podria-aliviarse-antes-de-lo-previsto"
+  },
   {
    "date": "2026-11-28",
    "title": "Path of Exile 2 apunta a Nintendo Switch 2, pero un problema técnico lo frena",
@@ -261,15 +270,6 @@
    "source": "The Verge",
    "categoria": "IA",
    "slug": "2026-11-23-la-ia-meta-muse-ya-puede-hacer-tus-compras-de-black-friday-en-walmart"
-  },
-  {
-   "date": "2026-11-23",
-   "title": "Intel prepararía el chip Arc G3 Play para portátiles más económicos",
-   "summary": "Ante la subida de precios, Intel desarrollaría una versión más asequible de sus procesadores Arc G3 para equipos portátiles.",
-   "link": "https://vandal.elespanol.com/noticia/2026327021/intel-estaria-preparando-un-nuevo-modelo-de-chip-arc-g3-pensado-para-portatiles-mas-asequibles/",
-   "source": "Vandal",
-   "categoria": "PC",
-   "slug": "2026-11-23-intel-prepararia-el-chip-arc-g3-play-para-portatiles-mas-economicos"
   }
  ],
  "freebies": [
