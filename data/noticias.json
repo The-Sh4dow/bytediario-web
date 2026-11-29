@@ -1,6 +1,15 @@
 {
- "updated": "2026-11-29T10:00-04:00",
+ "updated": "2026-11-29T13:03-04:00",
  "items": [
+  {
+   "date": "2026-11-29",
+   "title": "Alarma por partículas tóxicas debido a un cable fundido de la RTX 5090",
+   "summary": "Un usuario reporta que el monitor de calidad del aire de su habitación saltó al activarse partículas peligrosas provocadas por el cable de alimentación fundido de su tarjeta gráfica RTX 5090.",
+   "link": "https://www.tomshardware.com/pc-components/gpus/melting-rtx-5090-cable-sets-off-users-air-quality-monitor-alarm-due-to-hazardous-airborne-particles-alarm-came-too-late-to-save-the-gpu-but-potentially-prevented-a-house-fire",
+   "source": "Tom's Hardware",
+   "categoria": "PC",
+   "slug": "2026-11-29-alarma-por-particulas-toxicas-debido-a-un-cable-fundido-de-la-rtx-5090"
+  },
   {
    "date": "2026-11-29",
    "title": "El nuevo Fable de Xbox promete una escala superior a Skyrim y Mass Effect 3",
@@ -261,15 +270,6 @@
    "source": "Xbox Wire",
    "categoria": "CONSOLAS",
    "slug": "2026-11-24-nioh-3-es-oficial-y-llegara-por-primera-vez-a-consolas-xbox-en-2027"
-  },
-  {
-   "date": "2026-11-24",
-   "title": "Escape from Tarkov se actualiza al motor Unity 6",
-   "summary": "El popular shooter de extracción estrena el parche 1.3.5.0, mejorando su tecnología base y optimizando el rendimiento.",
-   "link": "https://vandal.elespanol.com/noticia/2026328018/escape-from-tarkov-renueva-su-tecnologia-con-unity-6-se-lanza-la-actualizacion-1350/",
-   "source": "Vandal",
-   "categoria": "JUEGOS",
-   "slug": "2026-11-24-escape-from-tarkov-se-actualiza-al-motor-unity-6"
   }
  ],
  "freebies": [
