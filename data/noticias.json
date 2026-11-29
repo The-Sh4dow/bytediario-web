@@ -1,6 +1,15 @@
 {
- "updated": "2026-11-29T13:03-04:00",
+ "updated": "2026-11-29T19:01-04:00",
  "items": [
+  {
+   "date": "2026-11-29",
+   "title": "Una brecha de seguridad en RuneScape compromete correos y contraseñas de jugadores",
+   "summary": "Jagex confirmó un ciberataque en los sistemas de RuneScape y Old School RuneScape tras detectar accesos no autorizados. La filtración ha expuesto los correos electrónicos y contraseñas cifradas de millones de usuarios registrados.",
+   "link": "https://www.theverge.com/tech/1045947/runescape-breach",
+   "source": "The Verge",
+   "categoria": "JUEGOS",
+   "slug": "2026-11-29-una-brecha-de-seguridad-en-runescape-compromete-correos-y-contrasenas"
+  },
   {
    "date": "2026-11-29",
    "title": "Alarma por partículas tóxicas debido a un cable fundido de la RTX 5090",
@@ -261,15 +270,6 @@
    "source": "IGN",
    "categoria": "CONSOLAS",
    "slug": "2026-11-25-gta-6-rinde-significativamente-mejor-en-xbox-series-x-que-en-ps5-base"
-  },
-  {
-   "date": "2026-11-24",
-   "title": "Nioh 3 es oficial y llegará por primera vez a consolas Xbox en 2027",
-   "summary": "Team Ninja confirmó que Nioh 3 se lanzará en 2027 y llegará a Xbox. La noticia marca el debut de la aclamada franquicia de acción en consolas de Microsoft, expandiendo su alcance tras su paso por otras plataformas.",
-   "link": "https://news.xbox.com/en-us/2026/11/24/nioh-3-xbox-series-debut/",
-   "source": "Xbox Wire",
-   "categoria": "CONSOLAS",
-   "slug": "2026-11-24-nioh-3-es-oficial-y-llegara-por-primera-vez-a-consolas-xbox-en-2027"
   }
  ],
  "freebies": [
@@ -296,14 +296,6 @@
    "end_iso": "",
    "worth": "$9.99",
    "image": "https://www.gamerpower.com/offers/1b/6a59119a8eb8d.jpg"
-  },
-  {
-   "title": "Vertical Drop Heroes HD Steam Key",
-   "link": "https://www.gamerpower.com/open/vertical-drop-heroes-hd-steam-key-giveaway",
-   "platforms": "PC, Steam",
-   "end_iso": "2026-11-28",
-   "worth": "$6.99",
-   "image": "https://www.gamerpower.com/offers/1b/6b0967296e680.jpg"
   },
   {
    "title": "Contractor: The Clean Up Part 2",
