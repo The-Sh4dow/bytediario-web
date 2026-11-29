@@ -1,6 +1,42 @@
 {
- "updated": "2026-11-28T19:00-04:00",
+ "updated": "2026-11-29T08:00-04:00",
  "items": [
+  {
+   "date": "2026-11-29",
+   "title": "El nuevo Fable de Xbox promete una escala superior a Skyrim y Mass Effect 3",
+   "summary": "Los desarrolladores del próximo Fable aseguran que el juego alcanzará cifras de contenido superiores a las de Skyrim y Mass Effect 3 juntos.",
+   "link": "https://www.3djuegos.com/juegos/fable-2027/noticias/nuevo-fable-xbox-no-se-ha-estrenado-sus-creadores-presumen-cifras-que-skyrim-mass-effect-3-juntos-alcanzan",
+   "source": "3DJuegos",
+   "categoria": "CONSOLAS",
+   "slug": "2026-11-29-el-nuevo-fable-de-xbox-promete-una-escala-superior-a-skyrim-y-mass-eff"
+  },
+  {
+   "date": "2026-11-29",
+   "title": "Los auriculares SteelSeries Arctis Nova Pro para PS5 caen más de un 50%",
+   "summary": "Los auriculares inalámbricos SteelSeries Arctis Nova Pro para PlayStation 5 tienen un descuento superior al 50% por Black Friday.",
+   "link": "https://www.ign.com/articles/steelseries-arctis-nova-pro-gaming-headset-deal-black-friday-sale-2026",
+   "source": "IGN",
+   "categoria": "OFERTAS",
+   "slug": "2026-11-29-los-auriculares-steelseries-arctis-nova-pro-para-ps5-caen-mas-de-un-50"
+  },
+  {
+   "date": "2026-11-29",
+   "title": "La RTX 5070 de MSI baja a 799 dólares en Best Buy",
+   "summary": "La tarjeta gráfica MSI Ventus 2X RTX 5070 se encuentra disponible por 799 dólares en Best Buy, su precio más bajo de la semana.",
+   "link": "https://www.tomshardware.com/pc-components/gpus/grab-this-rtx-5070-for-just-usd799-msi-ventus-2x-oc-card-hits-the-lowest-price-weve-seen-all-week",
+   "source": "Tom's Hardware",
+   "categoria": "PC",
+   "slug": "2026-11-29-la-rtx-5070-de-msi-baja-a-799-dolares-en-best-buy"
+  },
+  {
+   "date": "2026-11-29",
+   "title": "Dead or Alive cumple 30 años y confirma una nueva entrega",
+   "summary": "Koei Tecmo confirmó que Team Ninja trabaja en un nuevo juego de la saga de lucha Dead or Alive tras su 30 aniversario.",
+   "link": "https://vandal.elespanol.com/noticia/2026333005/dead-or-alive-cumple-30-anos-la-lucha-3d-mas-frenetica-y-provocativa-volvera-con-un-nuevo-juego/",
+   "source": "Vandal",
+   "categoria": "JUEGOS",
+   "slug": "2026-11-29-dead-or-alive-cumple-30-anos-y-confirma-una-nueva-entrega"
+  },
   {
    "date": "2026-11-28",
    "title": "La escasez de memoria RAM podría aliviarse antes de lo previsto",
@@ -234,42 +270,6 @@
    "source": "Vandal",
    "categoria": "JUEGOS",
    "slug": "2026-11-24-escape-from-tarkov-se-actualiza-al-motor-unity-6"
-  },
-  {
-   "date": "2026-11-24",
-   "title": "Llega la primera versión de prueba de Ladybird",
-   "summary": "El navegador web independiente con un motor construido desde cero ya se puede probar en alfa para macOS y Linux.",
-   "link": "https://www.theverge.com/tech/1040872/ladybird-indie-browser-engine-alpha-testing",
-   "source": "The Verge",
-   "categoria": "TECH",
-   "slug": "2026-11-24-llega-la-primera-version-de-prueba-de-ladybird"
-  },
-  {
-   "date": "2026-11-24",
-   "title": "ASUS valora reducir la memoria RAM en equipos de gama baja",
-   "summary": "La continua crisis de la RAM podría llevar a ASUS a ofrecer portátiles económicos con 8 GB en lugar de 16 GB.",
-   "link": "https://vandal.elespanol.com/noticia/2026328019/la-crisis-de-la-ram-continua-asus-podria-reducir-de-16-gb-a-8-gb-sus-equipos-de-gama-baja/",
-   "source": "Vandal",
-   "categoria": "PC",
-   "slug": "2026-11-24-asus-valora-reducir-la-memoria-ram-en-equipos-de-gama-baja"
-  },
-  {
-   "date": "2026-11-24",
-   "title": "Wave Race: Blue Storm llega a Nintendo Switch Online",
-   "summary": "El clásico de GameCube ya está disponible en el servicio de suscripción de Nintendo junto con una nueva función.",
-   "link": "https://www.ign.com/articles/nintendo-switch-online-just-got-a-long-awaited-update-alongside-another-gamecube-classic",
-   "source": "IGN",
-   "categoria": "CONSOLAS",
-   "slug": "2026-11-24-wave-race-blue-storm-llega-a-nintendo-switch-online"
-  },
-  {
-   "date": "2026-11-23",
-   "title": "La IA Meta Muse ya puede hacer tus compras de Black Friday en Walmart",
-   "summary": "Walmart integrará el agente de inteligencia artificial Muse de Meta para buscar y comprar ofertas automáticamente en su tienda online.",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1039874/walmart-agent-gateway-meta-muse-black-friday",
-   "source": "The Verge",
-   "categoria": "IA",
-   "slug": "2026-11-23-la-ia-meta-muse-ya-puede-hacer-tus-compras-de-black-friday-en-walmart"
   }
  ],
  "freebies": [
