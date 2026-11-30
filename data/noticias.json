@@ -1,6 +1,15 @@
 {
- "updated": "2026-11-30T13:00-04:00",
+ "updated": "2026-11-30T19:00-04:00",
  "items": [
+  {
+   "date": "2026-11-30",
+   "title": "Valve cancela el Steam Next Fest de febrero de 2027 por el exceso de contenido con IA",
+   "summary": "Valve ha decidido cancelar la edición de febrero de 2027 del Steam Next Fest para realizar mejoras en el evento. La decisión llega después de que la última entrega se viera desbordada por juegos generados con inteligencia artificial de baja calidad.",
+   "link": "https://www.ign.com/articles/valve-cancels-february-next-fest-to-make-improvements",
+   "source": "IGN",
+   "categoria": "JUEGOS",
+   "slug": "2026-11-30-valve-cancela-el-steam-next-fest-de-febrero-de-2027-por-el-exceso-de-c"
+  },
   {
    "date": "2026-11-30",
    "title": "Todd Howard confirma que The Elder Scrolls VI: Sentinel se ambientará en Hammerfell",
@@ -261,15 +270,6 @@
    "source": "Vandal",
    "categoria": "CONSOLAS",
    "slug": "2026-11-26-el-efecto-gta-6-dispara-las-ventas-de-ps5-y-xbox-series-en-ee-uu"
-  },
-  {
-   "date": "2026-11-25",
-   "title": "WhatsApp añade por fin los mensajes programados en chats y grupos",
-   "summary": "WhatsApp ha comenzado a desplegar la función de mensajes programados para sus 3.000 millones de usuarios. Esta novedad, una de las más solicitadas a Meta, permite elegir la fecha y hora exacta para enviar textos tanto en conversaciones privadas como en chats grupales.",
-   "link": "https://www.theverge.com/tech/1042532/whatsapp-scheduled-messages",
-   "source": "The Verge",
-   "categoria": "MOVILES",
-   "slug": "2026-11-25-whatsapp-anade-por-fin-los-mensajes-programados-en-chats-y-grupos"
   }
  ],
  "freebies": [
@@ -300,6 +300,24 @@
  ],
  "security": [
   {
+   "cve": "CVE-2026-61500",
+   "vendor": "Rejetto",
+   "product": "HTTP File Server (HFS)",
+   "summary": "Afecta a Rejetto HTTP File Server y permite a un atacante remoto falsificar sesiones de administrador y ejecutar código de forma remota.",
+   "added": "2026-11-30",
+   "ransomware": false,
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500"
+  },
+  {
+   "cve": "CVE-2026-125160",
+   "vendor": "TYPO3",
+   "product": "TYPO3 CMS",
+   "summary": "Afecta a TYPO3 CMS y permite a un atacante remoto descubrir rutas de archivos subidos y realizar ataques de secuencias de comandos en sitios.",
+   "added": "2026-11-30",
+   "ransomware": false,
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-125160"
+  },
+  {
    "cve": "CVE-2026-136716",
    "vendor": "Drupal",
    "product": "Core",
@@ -316,24 +334,6 @@
    "added": "2026-11-27",
    "ransomware": false,
    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-129243"
-  },
-  {
-   "cve": "CVE-2026-120705",
-   "vendor": "OSGeo",
-   "product": "GeoServer",
-   "summary": "Afecta a OSGeo GeoServer y permite a un atacante remoto leer archivos locales del servidor o hacer que este acceda a direcciones web maliciosas.",
-   "added": "2026-11-27",
-   "ransomware": false,
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-120705"
-  },
-  {
-   "cve": "CVE-2026-133469",
-   "vendor": "Vates",
-   "product": "Xen Orchestra",
-   "summary": "Afecta a Vates Xen Orchestra y permite a un atacante saltarse la autenticación para realizar acciones administrativas.",
-   "added": "2026-11-25",
-   "ransomware": false,
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133469"
   }
  ]
 }
