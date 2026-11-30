@@ -1,6 +1,15 @@
 {
- "updated": "2026-11-30T08:01-04:00",
+ "updated": "2026-11-30T13:00-04:00",
  "items": [
+  {
+   "date": "2026-11-30",
+   "title": "Todd Howard confirma que The Elder Scrolls VI: Sentinel se ambientará en Hammerfell",
+   "summary": "El jefe de Bethesda, Todd Howard, confirmó oficialmente que la próxima entrega de la saga tendrá lugar en la región de Hammerfell. Según explicó, esta ubicación fue la primera decisión que tomó el estudio durante el desarrollo del título.",
+   "link": "https://vandal.elespanol.com/noticia/2026334025/todd-howard-confirma-que-the-elder-scrolls-vi-sentinel-tendra-lugar-definitivamente-en-hammerfell/",
+   "source": "Vandal",
+   "categoria": "JUEGOS",
+   "slug": "2026-11-30-todd-howard-confirma-que-the-elder-scrolls-vi-sentinel-se-ambientara-e"
+  },
   {
    "date": "2026-11-30",
    "title": "SpaceX y Tesla se acercan a una posible fusión",
@@ -261,26 +270,9 @@
    "source": "The Verge",
    "categoria": "MOVILES",
    "slug": "2026-11-25-whatsapp-anade-por-fin-los-mensajes-programados-en-chats-y-grupos"
-  },
-  {
-   "date": "2026-11-25",
-   "title": "Revelados los juegos de PS Plus para diciembre",
-   "summary": "Sony ha anunciado los tres títulos que llegarán a PlayStation Plus Essential en diciembre. Los suscriptores podrán disfrutar de Tony Hawk's Pro Skater 3+4, Dragon Ball Xenoverse 2 y Amnesia: The Bunker.",
-   "link": "https://blog.playstation.com/2026/11/25/playstation-plus-monthly-games-for-december-tony-hawks-pro-skater-34-dragon-ball-xenoverse-2-amnesia-the-bunker/",
-   "source": "PlayStation Blog",
-   "categoria": "CONSOLAS",
-   "slug": "2026-11-25-revelados-los-juegos-de-ps-plus-para-diciembre"
   }
  ],
  "freebies": [
-  {
-   "title": "Dead Age 2",
-   "link": "https://www.gamerpower.com/open/dead-age-2-gog-giveaway",
-   "platforms": "PC, GOG, DRM-Free",
-   "end_iso": "2026-11-30",
-   "worth": "$17.99",
-   "image": "https://www.gamerpower.com/offers/1b/6b0969de22e37.jpg"
-  },
   {
    "title": "Bread and Fred",
    "link": "https://www.gamerpower.com/open/bread-and-fred-epic-games-giveaway",
