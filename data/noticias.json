@@ -1,6 +1,42 @@
 {
- "updated": "2026-11-29T19:01-04:00",
+ "updated": "2026-11-30T08:01-04:00",
  "items": [
+  {
+   "date": "2026-11-30",
+   "title": "SpaceX y Tesla se acercan a una posible fusión",
+   "summary": "La compañía espacial de Elon Musk busca fusionarse con Tesla en lo que sería la mayor operación empresarial de este tipo.",
+   "link": "https://www.xataka.com/espacio/spacex-esta-cada-vez-cerca-fusionarse-tesla-movimiento-empresarial-consecuencias-inciertas",
+   "source": "Xataka",
+   "categoria": "TECH",
+   "slug": "2026-11-30-spacex-y-tesla-se-acercan-a-una-posible-fusion"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "Portátil gaming Alienware con RTX 5050 baja a 899 dólares",
+   "summary": "Este equipo de Alienware con GPU Nvidia RTX 5050 y 16 GB de memoria DDR cae a uno de los precios más bajos del mercado.",
+   "link": "https://www.tomshardware.com/laptops/gaming-laptops/this-rtx-5050-alienware-gaming-laptop-is-just-usd899-an-astonishing-price-in-the-current-market-usd800-off-this-1200p-15-inch-gaming-machine-with-16gb-ddr5",
+   "source": "Tom's Hardware",
+   "categoria": "OFERTAS",
+   "slug": "2026-11-30-portatil-gaming-alienware-con-rtx-5050-baja-a-899-dolares"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "Hollow Knight: Silksong ya disponible en formato físico",
+   "summary": "El esperado título llega a las tiendas en edición física para PlayStation 5, Nintendo Switch 2 y Switch.",
+   "link": "https://vandal.elespanol.com/noticia/2026334010/ya-disponible-hollow-knight-silksong-en-formato-fisico-para-ps5-nintendo-switch-2-y-switch/",
+   "source": "Vandal",
+   "categoria": "CONSOLAS",
+   "slug": "2026-11-30-hollow-knight-silksong-ya-disponible-en-formato-fisico"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "Rockstar lanza el parche 01.003.000 para GTA 6",
+   "summary": "Grand Theft Auto VI recibe una nueva actualización por fases con múltiples correcciones de errores y problemas.",
+   "link": "https://vandal.elespanol.com/noticia/2026334015/rockstar-actualiza-gta-6-que-cambia-exactamente-en-el-nuevo-parche-01003000/",
+   "source": "Vandal",
+   "categoria": "JUEGOS",
+   "slug": "2026-11-30-rockstar-lanza-el-parche-01-003-000-para-gta-6"
+  },
   {
    "date": "2026-11-29",
    "title": "Una brecha de seguridad en RuneScape compromete correos y contraseñas de jugadores",
@@ -234,42 +270,6 @@
    "source": "PlayStation Blog",
    "categoria": "CONSOLAS",
    "slug": "2026-11-25-revelados-los-juegos-de-ps-plus-para-diciembre"
-  },
-  {
-   "date": "2026-11-25",
-   "title": "Microsoft declara 'Código Rojo' interno tras la histórica caída de Outlook",
-   "summary": "Una falla que dejó sin correo a millones de usuarios durante casi 24 horas obligó a revisar de emergencia sus protocolos de recuperación.",
-   "link": "https://arstechnica.com/gadgets/2026/11/microsofts-historic-cloud-outage-exposed-an-engineering-fog-of-war/",
-   "source": "Ars Technica",
-   "categoria": "TECH",
-   "slug": "2026-11-25-microsoft-declara-codigo-rojo-interno-tras-la-historica-caida-de-outlo"
-  },
-  {
-   "date": "2026-11-25",
-   "title": "La Radeon RX 9060 XT rompe el récord mundial de frecuencia en una GPU",
-   "summary": "Con refrigeración por nitrógeno líquido, la tarjeta de AMD alcanzó los 4.837 MHz de velocidad de reloj.",
-   "link": "https://www.tomshardware.com/pc-components/gpus/radeon-rx-9060-xt-sets-new-gpu-frequency-world-record-of-4-837-ghz-amd-overclocking-team-pushes-mid-range-rdna-4-gpu-to-the-max-under-liquid-nitrogen",
-   "source": "Tom's Hardware",
-   "categoria": "PC",
-   "slug": "2026-11-25-la-radeon-rx-9060-xt-rompe-el-record-mundial-de-frecuencia-en-una-gpu"
-  },
-  {
-   "date": "2026-11-25",
-   "title": "Huawei es hallada culpable de robar secretos comerciales en EE. UU.",
-   "summary": "Un tribunal federal de Nueva York emitió un veredicto culpable contra la compañía tras un juicio de varios años.",
-   "link": "https://www.theverge.com/tech/1041820/huawei-guilty-trade-secrets-trial",
-   "source": "The Verge",
-   "categoria": "TECH",
-   "slug": "2026-11-25-huawei-es-hallada-culpable-de-robar-secretos-comerciales-en-ee-uu"
-  },
-  {
-   "date": "2026-11-25",
-   "title": "GTA 6 rinde significativamente mejor en Xbox Series X que en PS5 base",
-   "summary": "Un análisis de Digital Foundry revela que la versión de Xbox Series X sufre bastantes menos caídas de fotogramas que la de PS5.",
-   "link": "https://www.ign.com/articles/gta-6-analysis-shows-ps5-version-suffers-substantially-more-frequent-frame-rate-drops-than-xbox-series-x-version-sparking-debate-about-sonys-plays-best-on-ps5-marketing",
-   "source": "IGN",
-   "categoria": "CONSOLAS",
-   "slug": "2026-11-25-gta-6-rinde-significativamente-mejor-en-xbox-series-x-que-en-ps5-base"
   }
  ],
  "freebies": [
