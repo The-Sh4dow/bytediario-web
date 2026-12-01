@@ -1,6 +1,42 @@
 {
- "updated": "2026-11-30T19:00-04:00",
+ "updated": "2026-12-01T08:00-04:00",
  "items": [
+  {
+   "date": "2026-12-01",
+   "title": "PC gaming Acer Predator Orion con RTX 5070 Ti baja 460 dólares",
+   "summary": "El ordenador de sobremesa Acer Predator Orion con RTX 5070 Ti, Intel Core Ultra 7 y 32 GB de RAM se rebaja a 2.439,99 dólares.",
+   "link": "https://www.tomshardware.com/pc-components/nab-an-acer-predator-orion-gaming-pc-loaded-with-an-rtx-5070-ti-an-intel-core-ultra-7-and-32-gb-of-ram-at-an-all-time-low-price-with-usd460-off-save-big-on-a-machine-capable-of-4k-ray-traced-graphics",
+   "source": "Tom's Hardware",
+   "categoria": "OFERTAS",
+   "slug": "2026-12-01-pc-gaming-acer-predator-orion-con-rtx-5070-ti-baja-460-dolares"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "Nuevas reglas de China amenazan el acceso de EE. UU. a hardware robótico",
+   "summary": "Las nuevas restricciones de exportación chinas podrían bloquear el suministro de componentes robóticos hacia empresas estadounidenses.",
+   "link": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
+   "source": "Ars Technica",
+   "categoria": "TECH",
+   "slug": "2026-12-01-nuevas-reglas-de-china-amenazan-el-acceso-de-ee-uu-a-hardware-robotico"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "La banda sonora de GTA 6 alcanza el primer puesto en Billboard 200",
+   "summary": "Grand Theft Auto VI se convierte en el primer videojuego de la historia en liderar la lista musical Billboard 200.",
+   "link": "https://vandal.elespanol.com/noticia/2026335020/gta-6-consigue-un-nuevo-hito-es-la-primera-banda-sonora-de-un-juego-que-logra-el-primer-puesto-en-billboard-200/",
+   "source": "Vandal",
+   "categoria": "JUEGOS",
+   "slug": "2026-12-01-la-banda-sonora-de-gta-6-alcanza-el-primer-puesto-en-billboard-200"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "PS Plus Essential: ya disponibles los juegos gratis de diciembre",
+   "summary": "Los suscriptores de PlayStation Plus ya pueden añadir a su biblioteca los tres juegos de diciembre, incluyendo un título de Dragon Ball y Tony Hawk.",
+   "link": "https://vandal.elespanol.com/noticia/2026335016/ps-plus-essential-ya-disponibles-los-juegos-de-diciembre-para-todos-los-suscritos-a-ps-plus/",
+   "source": "Vandal",
+   "categoria": "CONSOLAS",
+   "slug": "2026-12-01-ps-plus-essential-ya-disponibles-los-juegos-gratis-de-diciembre"
+  },
   {
    "date": "2026-11-30",
    "title": "Valve cancela el Steam Next Fest de febrero de 2027 por el exceso de contenido con IA",
@@ -234,42 +270,6 @@
    "source": "Tom's Hardware",
    "categoria": "TECH",
    "slug": "2026-11-26-nvidia-frena-envios-de-gpus-de-ia-al-sudeste-asiatico"
-  },
-  {
-   "date": "2026-11-26",
-   "title": "Rebaja masiva en portátiles con RTX 5090 por el Black Friday",
-   "summary": "Modelos de gama alta como el Lenovo Legion Pro 7i con tarjetas de última generación reciben descuentos drásticos de hasta 1.300 dólares.",
-   "link": "https://www.tomshardware.com/laptops/gaming-laptops/save-usd1300-on-this-rtx-5090-equipped-16-inch-lenovo-legion-pro-7i-gaming-laptop-core-ultra-9-system-with-1tb-storage-and-32gb-of-ddr5-drops-to-usd3999",
-   "source": "Tom's Hardware",
-   "categoria": "OFERTAS",
-   "slug": "2026-11-26-rebaja-masiva-en-portatiles-con-rtx-5090-por-el-black-friday"
-  },
-  {
-   "date": "2026-11-26",
-   "title": "Dragon Quest Monsters: El reino marchito muestra su tráiler final",
-   "summary": "Square Enix ha publicado el avance definitivo de esta nueva entrega de su conocida saga de rol y coleccionismo de monstruos.",
-   "link": "https://vandal.elespanol.com/noticia/2026330017/dragon-quest-monsters-el-reino-marchito-presenta-su-epico-trailer-final-antes-de-su-lanzamiento/",
-   "source": "Vandal",
-   "categoria": "JUEGOS",
-   "slug": "2026-11-26-dragon-quest-monsters-el-reino-marchito-muestra-su-trailer-final"
-  },
-  {
-   "date": "2026-11-26",
-   "title": "Rockstar explica por qué GTA 6 no permite rejugar misiones",
-   "summary": "Los desarrolladores confirmaron que la ausencia de esta función busca que las decisiones del jugador tengan mayor peso e impacto.",
-   "link": "https://vandal.elespanol.com/noticia/2026330011/rockstar-explica-la-ausencia-en-gta-6-de-la-posibilidad-de-rejugar-misiones-restaba-impacto-a-tus-decisiones/",
-   "source": "Vandal",
-   "categoria": "JUEGOS",
-   "slug": "2026-11-26-rockstar-explica-por-que-gta-6-no-permite-rejugar-misiones"
-  },
-  {
-   "date": "2026-11-26",
-   "title": "El efecto GTA 6 dispara las ventas de PS5 y Xbox Series en EE. UU.",
-   "summary": "Grand Theft Auto VI logró multiplicar de forma notable la venta de consolas PS5 y Xbox Series justo antes de su estreno.",
-   "link": "https://vandal.elespanol.com/noticia/2026330014/el-efecto-gta-6-ps5-y-xbox-series-multiplicaron-sus-ventas-en-eeuu-la-semana-previa-al-juego-de-rockstar/",
-   "source": "Vandal",
-   "categoria": "CONSOLAS",
-   "slug": "2026-11-26-el-efecto-gta-6-dispara-las-ventas-de-ps5-y-xbox-series-en-ee-uu"
   }
  ],
  "freebies": [
