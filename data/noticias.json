@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-01T08:00-04:00",
+ "updated": "2026-12-01T13:00-04:00",
  "items": [
+  {
+   "date": "2026-12-01",
+   "title": "Microsoft estaría cerca de desprenderse de Arkane Lyon, estudio de Blade",
+   "summary": "Microsoft se encuentra cerca de cerrar un acuerdo para vender o escindir Arkane Lyon, el estudio responsable de la saga Dishonored y del próximo juego de Blade. Según fuentes cercanas a los planes de Xbox, la división de videojuegos evaluó distintas opciones para el futuro del equipo.",
+   "link": "https://www.theverge.com/tech/1047869/xbox-arkane-lyon-blade-buyer-notepad",
+   "source": "The Verge",
+   "categoria": "JUEGOS",
+   "slug": "2026-12-01-microsoft-estaria-cerca-de-desprenderse-de-arkane-lyon-estudio-de-blad"
+  },
   {
    "date": "2026-12-01",
    "title": "PC gaming Acer Predator Orion con RTX 5070 Ti baja 460 dólares",
@@ -261,15 +270,6 @@
    "source": "Xataka",
    "categoria": "TECH",
    "slug": "2026-11-26-spacex-recibe-permiso-para-desplegar-un-millon-de-satelites-con-centro"
-  },
-  {
-   "date": "2026-11-26",
-   "title": "Nvidia frena envíos de GPUs de IA al Sudeste Asiático",
-   "summary": "Nvidia ahora exige licencias de exportación para enviar sus GPU de inteligencia artificial a centros de datos en países como Singapur, Malasia o Tailandia. La medida busca prevenir el acceso indirecto a la tecnología desde China ante restricciones comerciales.",
-   "link": "https://www.tomshardware.com/tech-industry/policy/nvidia-stops-ai-gpu-shipments-to-southeast-asia-report-claims-data-centers-in-singapore-other-countries-in-trouble-as-commerce-department-requires-cloud-providers-to-obtain-export-license",
-   "source": "Tom's Hardware",
-   "categoria": "TECH",
-   "slug": "2026-11-26-nvidia-frena-envios-de-gpus-de-ia-al-sudeste-asiatico"
   }
  ],
  "freebies": [
