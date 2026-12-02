@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-02T13:01-04:00",
+ "updated": "2026-12-02T19:00-04:00",
  "items": [
+  {
+   "date": "2026-12-02",
+   "title": "Google lanza Gemini 4 Live, su modelo de voz tres veces más rápido",
+   "summary": "Google ha presentado Gemini 4 Live, la nueva versión de su modelo de inteligencia artificial por voz, que promete responder tres veces más rápido que la generación anterior. Además, la compañía está desplegando una función de video proactivo para desarrolladores, permitiendo que la IA responda antes de que el usuario hable.",
+   "link": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+   "source": "The Verge",
+   "categoria": "IA",
+   "slug": "2026-12-02-google-lanza-gemini-4-live-su-modelo-de-voz-tres-veces-mas-rapido"
+  },
   {
    "date": "2026-12-02",
    "title": "State of Decay 3 anuncia su acceso anticipado y nueva editora",
@@ -261,15 +270,6 @@
    "source": "Vandal",
    "categoria": "PC",
    "slug": "2026-11-28-el-mod-multijugador-de-cyberpunk-2077-ya-tiene-beta-abierta-en-pc"
-  },
-  {
-   "date": "2026-11-27",
-   "title": "Hollow Knight: Silksong confirma tráiler y fecha de su primer DLC gratuito",
-   "summary": "Team Cherry presentó el primer tráiler y la fecha de lanzamiento de Sea of Sorrow, la primera expansión gratuita de Hollow Knight: Silksong. El estudio cumplió su promesa tras meses de espera y confirmó que el contenido llegará muy pronto.",
-   "link": "https://www.3djuegos.com/juegos/hollow-knight-silksong/noticias/dlc-silksong-esta-a-vuelta-esquina-team-cherry-cumple-su-promesa-desvelando-fin-trailer-fecha-lanzamiento-sea-of-sorrow",
-   "source": "3DJuegos",
-   "categoria": "JUEGOS",
-   "slug": "2026-11-27-hollow-knight-silksong-confirma-trailer-y-fecha-de-su-primer-dlc-gratu"
   }
  ],
  "freebies": [
