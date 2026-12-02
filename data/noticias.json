@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-02T08:02-04:00",
+ "updated": "2026-12-02T13:01-04:00",
  "items": [
+  {
+   "date": "2026-12-02",
+   "title": "State of Decay 3 anuncia su acceso anticipado y nueva editora",
+   "summary": "Tras su separación de Xbox, Undead Labs ha confirmado que State of Decay 3 llegará en formato de acceso anticipado a PC de la mano de un nuevo editor. El título encara así su recta final tras varios años de incertidumbre.",
+   "link": "https://www.ign.com/articles/state-of-decay-3-new-publisher-and-early-access-launch-date-announced",
+   "source": "IGN",
+   "categoria": "JUEGOS",
+   "slug": "2026-12-02-state-of-decay-3-anuncia-su-acceso-anticipado-y-nueva-editora"
+  },
   {
    "date": "2026-12-02",
    "title": "Fallout 76 estrena actualización gratuita con mascotas y semana gratis",
@@ -261,15 +270,6 @@
    "source": "3DJuegos",
    "categoria": "JUEGOS",
    "slug": "2026-11-27-hollow-knight-silksong-confirma-trailer-y-fecha-de-su-primer-dlc-gratu"
-  },
-  {
-   "date": "2026-11-27",
-   "title": "GTA 6 habría vendido 53 millones de copias en su primera semana",
-   "summary": "Según estimaciones de Alinea Analytics, Grand Theft Auto 6 vendió 53 millones de copias en sus primeros siete días, generando ingresos por 4.700 millones de dólares. El reporte señala además que el 75,7 % de las unidades vendidas corresponden a PlayStation 5.",
-   "link": "https://vandal.elespanol.com/noticia/2026331032/gta-6-ya-habria-vendido-53-millones-de-copias-en-una-semana-y-generado-4700-millones-de-dolares/",
-   "source": "Vandal",
-   "categoria": "JUEGOS",
-   "slug": "2026-11-27-gta-6-habria-vendido-53-millones-de-copias-en-su-primera-semana"
   }
  ],
  "freebies": [
@@ -280,6 +280,14 @@
    "end_iso": "2026-12-03",
    "worth": "$14.99",
    "image": "https://www.gamerpower.com/offers/1b/6b0857f437cbd.jpg"
+  },
+  {
+   "title": "Overclocked: A History of Violence",
+   "link": "https://www.gamerpower.com/open/overclocked-a-history-of-violence-gog-giveaway",
+   "platforms": "PC, GOG, DRM-Free",
+   "end_iso": "2026-12-05",
+   "worth": "$14.99",
+   "image": "https://www.gamerpower.com/offers/1b/6b1025ea2cb90.jpg"
   },
   {
    "title": "Dwarven Realms (Steam) Key",
