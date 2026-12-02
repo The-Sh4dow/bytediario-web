@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-01T19:05-04:00",
+ "updated": "2026-12-02T08:02-04:00",
  "items": [
+  {
+   "date": "2026-12-02",
+   "title": "Fallout 76 estrena actualización gratuita con mascotas y semana gratis",
+   "summary": "Bethesda ha lanzado la actualización 72 'Mascotas por el mundo' y permite jugar gratis al título durante una semana entera.",
+   "link": "https://vandal.elespanol.com/noticia/2026336013/fallout-76-recibe-una-actualizacion-gratuita-que-permite-viajar-con-mascotas-y-se-podra-jugar-gratis-una-semana/",
+   "source": "Vandal",
+   "categoria": "CONSOLAS",
+   "slug": "2026-12-02-fallout-76-estrena-actualizacion-gratuita-con-mascotas-y-semana-gratis"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "Konami rebaja Silent Hill f en Steam por debajo de los 20 euros",
+   "summary": "Silent Hill f cuenta con un descuento temporal del 72 % en Steam, reduciendo su precio a menos de 20 euros hasta el 9 de diciembre.",
+   "link": "https://vandal.elespanol.com/noticia/2026336014/konami-rebaja-silent-hill-f-en-steam-un-72-y-cuesta-menos-de-20-euros-por-tiempo-limitado/",
+   "source": "Vandal",
+   "categoria": "OFERTAS",
+   "slug": "2026-12-02-konami-rebaja-silent-hill-f-en-steam-por-debajo-de-los-20-euros"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "El clásico Panzer Dragoon Zwei regresa con un remake para enero",
+   "summary": "El clásico de SEGA Saturn volverá el 21 de enero de 2027 con gráficos renovados, controles actualizados y banda sonora remasterizada.",
+   "link": "https://vandal.elespanol.com/noticia/2026336018/el-mitico-panzer-dragoon-zwei-de-sega-regresara-en-enero-con-un-remake-para-ps5-xbox-series-switch-2-y-pc/",
+   "source": "Vandal",
+   "categoria": "JUEGOS",
+   "slug": "2026-12-02-el-clasico-panzer-dragoon-zwei-regresa-con-un-remake-para-enero"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "Toda la saga BioShock llegará a Xbox Game Pass este mes",
+   "summary": "Los tres títulos de la aclamada franquicia de BioShock se incorporarán al catálogo de Xbox Game Pass durante este mes.",
+   "link": "https://www.ign.com/articles/every-bioshock-game-is-coming-to-xbox-game-pass-this-month",
+   "source": "IGN",
+   "categoria": "CONSOLAS",
+   "slug": "2026-12-02-toda-la-saga-bioshock-llegara-a-xbox-game-pass-este-mes"
+  },
   {
    "date": "2026-12-01",
    "title": "AMD lanza nuevos procesadores APU Ryzen 8000 para el socket AM5",
@@ -234,42 +270,6 @@
    "source": "Vandal",
    "categoria": "JUEGOS",
    "slug": "2026-11-27-gta-6-habria-vendido-53-millones-de-copias-en-su-primera-semana"
-  },
-  {
-   "date": "2026-11-27",
-   "title": "Comienzan las rebajas de Black Friday en Steam con juegos por menos de 5 euros",
-   "summary": "La tienda de Valve ha lanzado sus ofertas de Black Friday con múltiples títulos destacados disponibles por debajo de los 5 euros.",
-   "link": "https://vandal.elespanol.com/noticia/2026331019/las-mejores-ofertas-del-black-friday-de-steam-multiples-juegazos-por-menos-de-5-euros/",
-   "source": "Vandal",
-   "categoria": "OFERTAS",
-   "slug": "2026-11-27-comienzan-las-rebajas-de-black-friday-en-steam-con-juegos-por-menos-de"
-  },
-  {
-   "date": "2026-11-27",
-   "title": "Nvidia pagará 290 millones de dólares por demanda sobre minería cripto",
-   "summary": "La compañía llegó a un acuerdo tras ser acusada de engañar a inversores sobre cuántas GPUs para juegos se vendieron realmente para criptominería en 2018.",
-   "link": "https://www.tomshardware.com/tech-industry/big-tech/nvidia-agrees-to-usd290-million-settlement-over-2018-crypto-mining-gpu-sales-ends-eight-year-investor-lawsuit-without-admitting-wrongdoing",
-   "source": "Tom's Hardware",
-   "categoria": "PC",
-   "slug": "2026-11-27-nvidia-pagara-290-millones-de-dolares-por-demanda-sobre-mineria-cripto"
-  },
-  {
-   "date": "2026-11-27",
-   "title": "WhatsApp planea vender su propia eSIM de datos desde la aplicación",
-   "summary": "La plataforma negocia con operadores para permitir que los usuarios compren e instalen tarjetas eSIM de datos directamente desde la app.",
-   "link": "https://www.xataka.com/aplicaciones/whatsapp-apps-que-usamos-extranjero-ahora-quiere-sacar-tajada-ello-vendiendo-su-propia-esim",
-   "source": "Xataka",
-   "categoria": "MOVILES",
-   "slug": "2026-11-27-whatsapp-planea-vender-su-propia-esim-de-datos-desde-la-aplicacion"
-  },
-  {
-   "date": "2026-11-27",
-   "title": "Team Cherry presentará hoy novedades del DLC de Hollow Knight: Silksong",
-   "summary": "El estudio celebrará una presentación especial hoy para revelar detalles sobre Sea of Sorrow, el esperado contenido adicional de Silksong.",
-   "link": "https://www.nintendolife.com/news/2026/11/team-cherry-special-presentation-will-share-hollow-knight-silksong-dlc-news-today",
-   "source": "Nintendo Life",
-   "categoria": "JUEGOS",
-   "slug": "2026-11-27-team-cherry-presentara-hoy-novedades-del-dlc-de-hollow-knight-silksong"
   }
  ],
  "freebies": [
