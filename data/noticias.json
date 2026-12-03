@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-02T19:00-04:00",
+ "updated": "2026-12-03T08:03-04:00",
  "items": [
+  {
+   "date": "2026-12-03",
+   "title": "Google Meet añade un indicador visual claro cuando se graba una llamada",
+   "summary": "La plataforma de videollamadas introduce una nueva insignia visible en la interfaz para avisar si la reunión está siendo grabada.",
+   "link": "https://www.theverge.com/tech/1049126/google-meet-capturing-badge-call-recorded-transcribed",
+   "source": "The Verge",
+   "categoria": "TECH",
+   "slug": "2026-12-03-google-meet-anade-un-indicador-visual-claro-cuando-se-graba-una-llamad"
+  },
+  {
+   "date": "2026-12-03",
+   "title": "Sony lanza la nueva actualización de firmware 26.08-14.40.00 para PS5",
+   "summary": "PlayStation 5 ya puede descargar una nueva actualización de su sistema operativo centrada en ajustes de estabilidad.",
+   "link": "https://vandal.elespanol.com/noticia/2026337020/sony-actualiza-ps5-que-cambia-exactamente-en-el-firmware-2608144000/",
+   "source": "Vandal",
+   "categoria": "CONSOLAS",
+   "slug": "2026-12-03-sony-lanza-la-nueva-actualizacion-de-firmware-26-08-14-40-00-para-ps5"
+  },
+  {
+   "date": "2026-12-03",
+   "title": "La RTX 5070 de NVIDIA se convierte en la gráfica más usada de Steam",
+   "summary": "La tarjeta gráfica NVIDIA GeForce RTX 5070 ha superado a la RTX 3060 y lidera la encuesta de hardware de noviembre.",
+   "link": "https://vandal.elespanol.com/noticia/2026337012/steam-tiene-una-nueva-reina-la-nvidia-geforce-rtx-5070-supera-a-la-rtx-3060-como-la-grafica-mas-utilizada/",
+   "source": "Vandal",
+   "categoria": "PC",
+   "slug": "2026-12-03-la-rtx-5070-de-nvidia-se-convierte-en-la-grafica-mas-usada-de-steam"
+  },
+  {
+   "date": "2026-12-03",
+   "title": "Take-Two confirma que GTA 6 tendrá un lanzamiento oficial en PC",
+   "summary": "Take-Two ha confirmado de manera oficial que Grand Theft Auto VI llegará a los ordenadores tras su estreno en consolas.",
+   "link": "https://vandal.elespanol.com/noticia/2026337016/gta-6-tendra-un-lanzamiento-comercial-en-pc-confirma-taketwo/",
+   "source": "Vandal",
+   "categoria": "JUEGOS",
+   "slug": "2026-12-03-take-two-confirma-que-gta-6-tendra-un-lanzamiento-oficial-en-pc"
+  },
   {
    "date": "2026-12-02",
    "title": "Google lanza Gemini 4 Live, su modelo de voz tres veces más rápido",
@@ -234,42 +270,6 @@
    "source": "Vandal",
    "categoria": "CONSOLAS",
    "slug": "2026-11-28-path-of-exile-2-apunta-a-nintendo-switch-2-pero-un-problema-tecnico-lo"
-  },
-  {
-   "date": "2026-11-28",
-   "title": "El mando DualSense de PS5 alcanza su precio mínimo histórico por Black Friday",
-   "summary": "Los mandos inalámbricos oficiales de PlayStation 5 han bajado al precio más bajo registrado hasta ahora en las ofertas de la semana.",
-   "link": "https://www.ign.com/articles/playstation-5-dualsense-wireless-controller-deal-black-friday-2026",
-   "source": "IGN",
-   "categoria": "CONSOLAS",
-   "slug": "2026-11-28-el-mando-dualsense-de-ps5-alcanza-su-precio-minimo-historico-por-black"
-  },
-  {
-   "date": "2026-11-28",
-   "title": "Ubisoft gana la demanda por publicidad engañosa tras llamar 'cuádruple A' a Skull and Bones",
-   "summary": "La compañía ha salido victoriosa en el proceso judicial iniciado por las declaraciones de su CEO antes del lanzamiento del juego.",
-   "link": "https://www.3djuegos.com/juegos/skull-bones/noticias/ubisoft-se-vino-arriba-llamo-skull-and-bones-cuadruple-a-ha-ganado-su-demanda-publicidad-enganosa-excusa-surrealista",
-   "source": "3DJuegos",
-   "categoria": "JUEGOS",
-   "slug": "2026-11-28-ubisoft-gana-la-demanda-por-publicidad-enganosa-tras-llamar-cuadruple"
-  },
-  {
-   "date": "2026-11-28",
-   "title": "El MacBook Air M5 cae a 999 dólares con su mayor descuento hasta la fecha",
-   "summary": "El modelo de 13 pulgadas con 16 GB de RAM y 512 GB de almacenamiento tiene 300 dólares de rebaja en Amazon y Best Buy.",
-   "link": "https://www.theverge.com/gadgets/1044771/m5-macbook-air-black-friday-2026-deal-sale",
-   "source": "The Verge",
-   "categoria": "OFERTAS",
-   "slug": "2026-11-28-el-macbook-air-m5-cae-a-999-dolares-con-su-mayor-descuento-hasta-la-fe"
-  },
-  {
-   "date": "2026-11-28",
-   "title": "El mod multijugador de Cyberpunk 2077 ya tiene beta abierta en PC",
-   "summary": "CyberMP ya puede descargarse gratis en PC tras casi seis años de desarrollo para explorar Night City con amigos y competir en carreras.",
-   "link": "https://vandal.elespanol.com/noticia/2026332003/el-sueno-se-hace-realidad-el-multijugador-de-cyberpunk-2077-ya-tiene-beta-abierta-gracias-a-un-mod/",
-   "source": "Vandal",
-   "categoria": "PC",
-   "slug": "2026-11-28-el-mod-multijugador-de-cyberpunk-2077-ya-tiene-beta-abierta-en-pc"
   }
  ],
  "freebies": [
@@ -296,14 +296,6 @@
    "end_iso": "",
    "worth": "$9.99",
    "image": "https://www.gamerpower.com/offers/1b/6a59119a8eb8d.jpg"
-  },
-  {
-   "title": "Contractor: The Clean Up Part 2",
-   "link": "https://www.gamerpower.com/open/contractor-the-clean-up-part-2-epic-games-giveaway",
-   "platforms": "PC, Epic Games Store",
-   "end_iso": "2026-12-02",
-   "worth": "$4.99",
-   "image": "https://www.gamerpower.com/offers/1b/6afc554f06761.jpg"
   }
  ],
  "security": [
