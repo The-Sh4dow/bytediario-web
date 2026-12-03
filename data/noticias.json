@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T08:03-04:00",
+ "updated": "2026-12-03T12:30-04:00",
  "items": [
   {
    "date": "2026-12-03",
@@ -274,12 +274,12 @@
  ],
  "freebies": [
   {
-   "title": "Bread and Fred",
-   "link": "https://www.gamerpower.com/open/bread-and-fred-epic-games-giveaway",
+   "title": "Strange Antiquities",
+   "link": "https://www.gamerpower.com/open/strange-antiquities-epic-games-giveaway",
    "platforms": "PC, Epic Games Store",
-   "end_iso": "2026-12-03",
-   "worth": "$14.99",
-   "image": "https://www.gamerpower.com/offers/1b/6b0857f437cbd.jpg"
+   "end_iso": "2026-12-10",
+   "worth": "$17.99",
+   "image": "https://www.gamerpower.com/offers/1b/6b119210cd1c2.jpg"
   },
   {
    "title": "Overclocked: A History of Violence",
@@ -296,6 +296,14 @@
    "end_iso": "",
    "worth": "$9.99",
    "image": "https://www.gamerpower.com/offers/1b/6a59119a8eb8d.jpg"
+  },
+  {
+   "title": "MAFIA HOTEL",
+   "link": "https://www.gamerpower.com/open/mafia-hotel-epic-games-giveaway",
+   "platforms": "PC, Epic Games Store",
+   "end_iso": "2026-12-07",
+   "worth": "$1.99",
+   "image": "https://www.gamerpower.com/offers/1b/6add376bc36a0.jpg"
   }
  ],
  "security": [
