@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-03T13:01-04:00",
+ "updated": "2026-12-03T19:00-04:00",
  "items": [
+  {
+   "date": "2026-12-03",
+   "title": "Activision adquiere Methodical Games para desarrollar el próximo Halo",
+   "summary": "Activision anunció la compra de Methodical Games, estudio formado por veteranos de Call of Duty, Titanfall y Fortnite. El equipo liderará el desarrollo de la próxima entrega principal de la saga Halo.",
+   "link": "https://vandal.elespanol.com/noticia/2026337038/activision-compra-un-estudio-para-crear-el-halo-con-veteranos-de-call-of-duty-titanfall-y-fortnite/",
+   "source": "Vandal",
+   "categoria": "JUEGOS",
+   "slug": "2026-12-03-activision-adquiere-methodical-games-para-desarrollar-el-proximo-halo"
+  },
   {
    "date": "2026-12-03",
    "title": "Google Meet añade un indicador visual claro cuando se graba una llamada",
@@ -261,15 +270,6 @@
    "source": "Tom's Hardware",
    "categoria": "PC",
    "slug": "2026-11-28-la-escasez-de-memoria-ram-podria-aliviarse-antes-de-lo-previsto"
-  },
-  {
-   "date": "2026-11-28",
-   "title": "Path of Exile 2 apunta a Nintendo Switch 2, pero un problema técnico lo frena",
-   "summary": "Grinding Gear Games confirmó que quiere llevar Path of Exile 2 a Nintendo Switch 2, aunque actualmente es imposible por un inconveniente técnico con los servidores de Nintendo. El estudio también destacó las optimizaciones realizadas para Steam Deck.",
-   "link": "https://vandal.elespanol.com/noticia/2026332012/los-desarrolladores-de-path-of-exile-2-quieren-llevarlo-a-switch-2-pero-depende-de-nintendo/",
-   "source": "Vandal",
-   "categoria": "CONSOLAS",
-   "slug": "2026-11-28-path-of-exile-2-apunta-a-nintendo-switch-2-pero-un-problema-tecnico-lo"
   }
  ],
  "freebies": [
@@ -308,6 +308,15 @@
  ],
  "security": [
   {
+   "cve": "CVE-2026-87887",
+   "vendor": "Acronis",
+   "product": "Acronis Backup",
+   "summary": "Afecta al complemento de Acronis Backup para cPanel, WHM y Plesk, permitiendo a un atacante acceder a información confidencial por un fallo de autorización.",
+   "added": "2026-12-03",
+   "ransomware": false,
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-87887"
+  },
+  {
    "cve": "CVE-2026-61500",
    "vendor": "Rejetto",
    "product": "HTTP File Server (HFS)",
@@ -333,15 +342,6 @@
    "added": "2026-11-27",
    "ransomware": false,
    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-136716"
-  },
-  {
-   "cve": "CVE-2026-129243",
-   "vendor": "OSGeo",
-   "product": "GeoServer",
-   "summary": "Afecta a OSGeo GeoServer y permite a un atacante remoto saltarse controles de autorización para ejecutar operaciones protegidas y potencialmente ejecutar código de forma remota.",
-   "added": "2026-11-27",
-   "ransomware": false,
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-129243"
   }
  ]
 }
