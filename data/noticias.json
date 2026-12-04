@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-03T19:00-04:00",
+ "updated": "2026-12-04T08:00-04:00",
  "items": [
+  {
+   "date": "2026-12-04",
+   "title": "PC gaming con RTX 5060 Ti de 16 GB baja 660 dólares en Newegg",
+   "summary": "Un equipo Skytech con RTX 5060 Ti de 16 GB, Ryzen 7 9700X, 16 GB DDR5 y 1 TB SSD cuesta ahora 1,639.99 dólares.",
+   "link": "https://www.tomshardware.com/desktops/gaming-pcs/score-a-huge-usd660-discount-on-this-1440p-gaming-pc-with-an-rtx-5060-ti-16gb-now-usd1-639-liquid-cooled-skytech-rig-features-an-eight-core-amd-cpu-16gb-ddr-and-a-1tb-ssd",
+   "source": "Tom's Hardware",
+   "categoria": "OFERTAS",
+   "slug": "2026-12-04-pc-gaming-con-rtx-5060-ti-de-16-gb-baja-660-dolares-en-newegg"
+  },
+  {
+   "date": "2026-12-04",
+   "title": "eFootball recibe actualización 6.2.0 con renovación gráfica",
+   "summary": "Konami lanzó el parche 6.2.0 para su juego gratuito, actualizando la versión de Unreal Engine con nueva iluminación y detalles.",
+   "link": "https://vandal.elespanol.com/noticia/2026338018/konami-actualiza-efootball-y-renueva-el-aspecto-grafico-de-su-juego-gratuito-de-futbol/",
+   "source": "Vandal",
+   "categoria": "JUEGOS",
+   "slug": "2026-12-04-efootball-recibe-actualizacion-6-2-0-con-renovacion-grafica"
+  },
+  {
+   "date": "2026-12-04",
+   "title": "Twitch confirma a Stephen Gillett como su nuevo CEO para 2027",
+   "summary": "Stephen Gillett sustituirá a Dan Clancy al frente de la plataforma de retransmisiones Twitch a partir de enero de 2027.",
+   "link": "https://vandal.elespanol.com/noticia/2026338021/twitch-confirma-a-su-nuevo-ceo-fue-uno-de-los-mejores-lideres-de-hermandad-de-world-of-warcraft-en-2004/",
+   "source": "Vandal",
+   "categoria": "TECH",
+   "slug": "2026-12-04-twitch-confirma-a-stephen-gillett-como-su-nuevo-ceo-para-2027"
+  },
+  {
+   "date": "2026-12-04",
+   "title": "Sony abre reservas de PS5 Slim reacondicionadas ante la alta demanda",
+   "summary": "Sony ha habilitado la reserva de paquetes de consolas PlayStation 5 Slim reacondicionadas debido al fuerte aumento en la demanda.",
+   "link": "https://www.ign.com/articles/sony-opens-refurbished-ps5-slim-model-bundles-for-pre-order-as-console-demand-soars",
+   "source": "IGN",
+   "categoria": "CONSOLAS",
+   "slug": "2026-12-04-sony-abre-reservas-de-ps5-slim-reacondicionadas-ante-la-alta-demanda"
+  },
   {
    "date": "2026-12-03",
    "title": "Activision adquiere Methodical Games para desarrollar el próximo Halo",
@@ -234,42 +270,6 @@
    "source": "3DJuegos",
    "categoria": "CONSOLAS",
    "slug": "2026-11-29-el-nuevo-fable-de-xbox-promete-una-escala-superior-a-skyrim-y-mass-eff"
-  },
-  {
-   "date": "2026-11-29",
-   "title": "Los auriculares SteelSeries Arctis Nova Pro para PS5 caen más de un 50%",
-   "summary": "Los auriculares inalámbricos SteelSeries Arctis Nova Pro para PlayStation 5 tienen un descuento superior al 50% por Black Friday.",
-   "link": "https://www.ign.com/articles/steelseries-arctis-nova-pro-gaming-headset-deal-black-friday-sale-2026",
-   "source": "IGN",
-   "categoria": "OFERTAS",
-   "slug": "2026-11-29-los-auriculares-steelseries-arctis-nova-pro-para-ps5-caen-mas-de-un-50"
-  },
-  {
-   "date": "2026-11-29",
-   "title": "La RTX 5070 de MSI baja a 799 dólares en Best Buy",
-   "summary": "La tarjeta gráfica MSI Ventus 2X RTX 5070 se encuentra disponible por 799 dólares en Best Buy, su precio más bajo de la semana.",
-   "link": "https://www.tomshardware.com/pc-components/gpus/grab-this-rtx-5070-for-just-usd799-msi-ventus-2x-oc-card-hits-the-lowest-price-weve-seen-all-week",
-   "source": "Tom's Hardware",
-   "categoria": "PC",
-   "slug": "2026-11-29-la-rtx-5070-de-msi-baja-a-799-dolares-en-best-buy"
-  },
-  {
-   "date": "2026-11-29",
-   "title": "Dead or Alive cumple 30 años y confirma una nueva entrega",
-   "summary": "Koei Tecmo confirmó que Team Ninja trabaja en un nuevo juego de la saga de lucha Dead or Alive tras su 30 aniversario.",
-   "link": "https://vandal.elespanol.com/noticia/2026333005/dead-or-alive-cumple-30-anos-la-lucha-3d-mas-frenetica-y-provocativa-volvera-con-un-nuevo-juego/",
-   "source": "Vandal",
-   "categoria": "JUEGOS",
-   "slug": "2026-11-29-dead-or-alive-cumple-30-anos-y-confirma-una-nueva-entrega"
-  },
-  {
-   "date": "2026-11-28",
-   "title": "La escasez de memoria RAM podría aliviarse antes de lo previsto",
-   "summary": "Un informe de la firma de análisis TrendForce señala que los precios de la memoria RAM se estabilizarán en 2027 y comenzarán a bajar en 2028, años antes de lo que estiman los propios fabricantes.",
-   "link": "https://www.tomshardware.com/pc-components/dram/memory-shortage-could-ease-years-earlier-than-ram-makers-claim-trendforce-says-ram-pricing-will-stabilize-in-2027-and-drop-in-2028",
-   "source": "Tom's Hardware",
-   "categoria": "PC",
-   "slug": "2026-11-28-la-escasez-de-memoria-ram-podria-aliviarse-antes-de-lo-previsto"
   }
  ],
  "freebies": [
