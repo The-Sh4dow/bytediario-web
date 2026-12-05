@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-04T19:00-04:00",
+ "updated": "2026-12-05T08:00-04:00",
  "items": [
+  {
+   "date": "2026-12-05",
+   "title": "OpenAI proyecta gastar 45.000 millones de dólares este año",
+   "summary": "La compañía de inteligencia artificial va camino de gastar un 80 % más de lo previsto inicialmente durante 2026.",
+   "link": "https://www.xataka.com/empresas-y-economia/openai-va-camino-gastar-45-000-millones-dolares-este-ano-80-previsto",
+   "source": "Xataka",
+   "categoria": "IA",
+   "slug": "2026-12-05-openai-proyecta-gastar-45-000-millones-de-dolares-este-ano"
+  },
+  {
+   "date": "2026-12-05",
+   "title": "TSMC inicia la construcción de su quinta planta de chips en Arizona",
+   "summary": "El fabricante taiwanés comenzó las obras de su quinta fábrica de semiconductores en Estados Unidos, acompañado por líderes del sector tecnológico.",
+   "link": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+   "source": "The Verge",
+   "categoria": "TECH",
+   "slug": "2026-12-05-tsmc-inicia-la-construccion-de-su-quinta-planta-de-chips-en-arizona"
+  },
+  {
+   "date": "2026-12-05",
+   "title": "Obsidian aparca Avowed 2 para trabajar en un nuevo Fallout",
+   "summary": "Bethesda confirmó que Obsidian Entertainment colaborará con Bethesda Game Studios en el próximo Fallout, dejando en pausa Avowed 2.",
+   "link": "https://vandal.elespanol.com/noticia/2026339009/obsidian-aparca-avowed-2-por-fallout-y-bethesda-se-defiende-nadie-obliga-a-nadie-a-hacer-un-juego-que-no-quiere/",
+   "source": "Vandal",
+   "categoria": "JUEGOS",
+   "slug": "2026-12-05-obsidian-aparca-avowed-2-para-trabajar-en-un-nuevo-fallout"
+  },
+  {
+   "date": "2026-12-05",
+   "title": "Micron abandona el mercado de memoria NAND para móviles",
+   "summary": "El CEO de Micron confirmó que la empresa salió del mercado de almacenamiento móvil para enfocarse en SSD de centros de datos.",
+   "link": "https://www.tomshardware.com/pc-components/ssds/micron-exits-mobile-nand-after-dropping-its-crucial-retail-business-ceo-shifts-3d-nand-output-to-high-margin-data-center-ssds-keeps-lpddr5x-and-lpddr6",
+   "source": "Tom's Hardware",
+   "categoria": "MOVILES",
+   "slug": "2026-12-05-micron-abandona-el-mercado-de-memoria-nand-para-moviles"
+  },
   {
    "date": "2026-12-04",
    "title": "Marvel's Wolverine recibe actualización gratuita con nuevos modos y traje",
@@ -234,42 +270,6 @@
    "source": "Xataka",
    "categoria": "TECH",
    "slug": "2026-11-30-spacex-y-tesla-se-acercan-a-una-posible-fusion"
-  },
-  {
-   "date": "2026-11-30",
-   "title": "Portátil gaming Alienware con RTX 5050 baja a 899 dólares",
-   "summary": "Este equipo de Alienware con GPU Nvidia RTX 5050 y 16 GB de memoria DDR cae a uno de los precios más bajos del mercado.",
-   "link": "https://www.tomshardware.com/laptops/gaming-laptops/this-rtx-5050-alienware-gaming-laptop-is-just-usd899-an-astonishing-price-in-the-current-market-usd800-off-this-1200p-15-inch-gaming-machine-with-16gb-ddr5",
-   "source": "Tom's Hardware",
-   "categoria": "OFERTAS",
-   "slug": "2026-11-30-portatil-gaming-alienware-con-rtx-5050-baja-a-899-dolares"
-  },
-  {
-   "date": "2026-11-30",
-   "title": "Hollow Knight: Silksong ya disponible en formato físico",
-   "summary": "El esperado título llega a las tiendas en edición física para PlayStation 5, Nintendo Switch 2 y Switch.",
-   "link": "https://vandal.elespanol.com/noticia/2026334010/ya-disponible-hollow-knight-silksong-en-formato-fisico-para-ps5-nintendo-switch-2-y-switch/",
-   "source": "Vandal",
-   "categoria": "CONSOLAS",
-   "slug": "2026-11-30-hollow-knight-silksong-ya-disponible-en-formato-fisico"
-  },
-  {
-   "date": "2026-11-30",
-   "title": "Rockstar lanza el parche 01.003.000 para GTA 6",
-   "summary": "Grand Theft Auto VI recibe una nueva actualización por fases con múltiples correcciones de errores y problemas.",
-   "link": "https://vandal.elespanol.com/noticia/2026334015/rockstar-actualiza-gta-6-que-cambia-exactamente-en-el-nuevo-parche-01003000/",
-   "source": "Vandal",
-   "categoria": "JUEGOS",
-   "slug": "2026-11-30-rockstar-lanza-el-parche-01-003-000-para-gta-6"
-  },
-  {
-   "date": "2026-11-29",
-   "title": "Una brecha de seguridad en RuneScape compromete correos y contraseñas de jugadores",
-   "summary": "Jagex confirmó un ciberataque en los sistemas de RuneScape y Old School RuneScape tras detectar accesos no autorizados. La filtración ha expuesto los correos electrónicos y contraseñas cifradas de millones de usuarios registrados.",
-   "link": "https://www.theverge.com/tech/1045947/runescape-breach",
-   "source": "The Verge",
-   "categoria": "JUEGOS",
-   "slug": "2026-11-29-una-brecha-de-seguridad-en-runescape-compromete-correos-y-contrasenas"
   }
  ],
  "freebies": [
