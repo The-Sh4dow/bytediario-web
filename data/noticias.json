@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-05T12:00-04:00",
+ "updated": "2026-12-05T13:00-04:00",
  "items": [
+  {
+   "date": "2026-12-05",
+   "title": "Best Buy rebaja 890 dólares la laptop gaming HP HyperX Omen 15 con RTX 5070",
+   "summary": "Best Buy ha aplicado un descuento de 890 dólares al portátil gaming HP HyperX Omen 15. Este equipo incluye un procesador Ryzen 9 8940HX de 16 núcleos, tarjeta gráfica RTX 5070, pantalla 2.5K a 180 Hz y memoria ampliable.",
+   "link": "https://www.tomshardware.com/laptops/gaming-laptops/best-buy-slashes-usd890-off-the-rtx-5070-powered-hp-hyperx-omen-15-gaming-laptop-16-core-ryzen-9-8940hx-180-hz-2-5k-display-and-upgradeable-memory",
+   "source": "Tom's Hardware",
+   "categoria": "OFERTAS",
+   "slug": "2026-12-05-best-buy-rebaja-890-dolares-la-laptop-gaming-hp-hyperx-omen-15-con-rtx"
+  },
   {
    "date": "2026-12-05",
    "title": "OpenAI proyecta gastar 45.000 millones de dólares este año",
@@ -261,15 +270,6 @@
    "source": "Vandal",
    "categoria": "JUEGOS",
    "slug": "2026-11-30-todd-howard-confirma-que-the-elder-scrolls-vi-sentinel-se-ambientara-e"
-  },
-  {
-   "date": "2026-11-30",
-   "title": "SpaceX y Tesla se acercan a una posible fusión",
-   "summary": "La compañía espacial de Elon Musk busca fusionarse con Tesla en lo que sería la mayor operación empresarial de este tipo.",
-   "link": "https://www.xataka.com/espacio/spacex-esta-cada-vez-cerca-fusionarse-tesla-movimiento-empresarial-consecuencias-inciertas",
-   "source": "Xataka",
-   "categoria": "TECH",
-   "slug": "2026-11-30-spacex-y-tesla-se-acercan-a-una-posible-fusion"
   }
  ],
  "freebies": [
