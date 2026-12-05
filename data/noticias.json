@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-05T13:00-04:00",
+ "updated": "2026-12-05T19:01-04:00",
  "items": [
+  {
+   "date": "2026-12-05",
+   "title": "Epic Games lanza Fortnite Infinite, la nueva era del battle royale",
+   "summary": "Epic Games ha lanzado Fortnite Infinite, una nueva etapa para su popular juego con cambios importantes en la jugabilidad. Ahora, si ganas una partida de battle royale, puedes aparecer en otra partida en vivo conservando el equipamiento que tenías en la anterior.",
+   "link": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person",
+   "source": "The Verge",
+   "categoria": "JUEGOS",
+   "slug": "2026-12-05-epic-games-lanza-fortnite-infinite-la-nueva-era-del-battle-royale"
+  },
   {
    "date": "2026-12-05",
    "title": "Best Buy rebaja 890 dólares la laptop gaming HP HyperX Omen 15 con RTX 5070",
@@ -261,15 +270,6 @@
    "source": "IGN",
    "categoria": "JUEGOS",
    "slug": "2026-11-30-valve-cancela-el-steam-next-fest-de-febrero-de-2027-por-el-exceso-de-c"
-  },
-  {
-   "date": "2026-11-30",
-   "title": "Todd Howard confirma que The Elder Scrolls VI: Sentinel se ambientará en Hammerfell",
-   "summary": "El jefe de Bethesda, Todd Howard, confirmó oficialmente que la próxima entrega de la saga tendrá lugar en la región de Hammerfell. Según explicó, esta ubicación fue la primera decisión que tomó el estudio durante el desarrollo del título.",
-   "link": "https://vandal.elespanol.com/noticia/2026334025/todd-howard-confirma-que-the-elder-scrolls-vi-sentinel-tendra-lugar-definitivamente-en-hammerfell/",
-   "source": "Vandal",
-   "categoria": "JUEGOS",
-   "slug": "2026-11-30-todd-howard-confirma-que-the-elder-scrolls-vi-sentinel-se-ambientara-e"
   }
  ],
  "freebies": [
