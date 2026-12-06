@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-05T19:01-04:00",
+ "updated": "2026-12-06T08:01-04:00",
  "items": [
+  {
+   "date": "2026-12-06",
+   "title": "Pokémon confirma el regreso de Ash Ketchum para un nuevo proyecto televisivo",
+   "summary": "Tras cuatro años de ausencia desde el relevo de protagonistas en 2023, Ash y Pikachu volverán oficialmente en una nueva producción para televisión.",
+   "link": "https://www.3djuegos.com/manga-anime/noticias/oficial-pokemon-recupera-a-ash-ketchum-4-anos-motivo-nuevo-proyecto-televisivo",
+   "source": "3DJuegos",
+   "categoria": "JUEGOS",
+   "slug": "2026-12-06-pokemon-confirma-el-regreso-de-ash-ketchum-para-un-nuevo-proyecto-tele"
+  },
+  {
+   "date": "2026-12-06",
+   "title": "La crisis de los SSD podría empeorar por el enfoque de la industria en la IA",
+   "summary": "Uno de los principales fabricantes de memoria reducirá aún más su oferta para el mercado de consumo para priorizar la demanda de inteligencia artificial.",
+   "link": "https://www.3djuegos.com/pc/noticias/crisis-ssd-podria-empeorar-uno-gigantes-memoria-sacrificara-todavia-mercado-consumo-ia",
+   "source": "3DJuegos",
+   "categoria": "PC",
+   "slug": "2026-12-06-la-crisis-de-los-ssd-podria-empeorar-por-el-enfoque-de-la-industria-en"
+  },
+  {
+   "date": "2026-12-06",
+   "title": "Fortnite bate récord mundial con más de 19 millones de jugadores en concierto de Drake",
+   "summary": "El evento musical Out of Time de Drake dentro de Fortnite superó los 19 millones de asistentes simultáneos, marcando una nueva marca histórica.",
+   "link": "https://www.ign.com/articles/fortnite-breaks-world-record-after-more-than-18-million-players-tune-in-to-drakes-out-of-time-concert",
+   "source": "IGN",
+   "categoria": "JUEGOS",
+   "slug": "2026-12-06-fortnite-bate-record-mundial-con-mas-de-19-millones-de-jugadores-en-co"
+  },
+  {
+   "date": "2026-12-06",
+   "title": "Descubren que los televisores Hisense rastrean lo que ves cada 2,7 segundos",
+   "summary": "Un investigador revela que los Smart TV de Hisense identifican mediante audio cualquier contenido en pantalla, desde juegos de PS5 hasta Google TV.",
+   "link": "https://www.tomshardware.com/service-providers/tv-providers/researcher-exposes-how-hisense-smart-tvs-fingerprint-what-you-watch-every-2-7-seconds-from-ps5-games-to-google-tv-even-with-personalized-ads-disabled-units-send-72-bit-audio-codes-and-permanent-device-ids-to-nexxen",
+   "source": "Tom's Hardware",
+   "categoria": "TECH",
+   "slug": "2026-12-06-descubren-que-los-televisores-hisense-rastrean-lo-que-ves-cada-2-7-seg"
+  },
   {
    "date": "2026-12-05",
    "title": "Epic Games lanza Fortnite Infinite, la nueva era del battle royale",
@@ -234,42 +270,6 @@
    "source": "Tom's Hardware",
    "categoria": "OFERTAS",
    "slug": "2026-12-01-pc-gaming-acer-predator-orion-con-rtx-5070-ti-baja-460-dolares"
-  },
-  {
-   "date": "2026-12-01",
-   "title": "Nuevas reglas de China amenazan el acceso de EE. UU. a hardware robótico",
-   "summary": "Las nuevas restricciones de exportación chinas podrían bloquear el suministro de componentes robóticos hacia empresas estadounidenses.",
-   "link": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
-   "source": "Ars Technica",
-   "categoria": "TECH",
-   "slug": "2026-12-01-nuevas-reglas-de-china-amenazan-el-acceso-de-ee-uu-a-hardware-robotico"
-  },
-  {
-   "date": "2026-12-01",
-   "title": "La banda sonora de GTA 6 alcanza el primer puesto en Billboard 200",
-   "summary": "Grand Theft Auto VI se convierte en el primer videojuego de la historia en liderar la lista musical Billboard 200.",
-   "link": "https://vandal.elespanol.com/noticia/2026335020/gta-6-consigue-un-nuevo-hito-es-la-primera-banda-sonora-de-un-juego-que-logra-el-primer-puesto-en-billboard-200/",
-   "source": "Vandal",
-   "categoria": "JUEGOS",
-   "slug": "2026-12-01-la-banda-sonora-de-gta-6-alcanza-el-primer-puesto-en-billboard-200"
-  },
-  {
-   "date": "2026-12-01",
-   "title": "PS Plus Essential: ya disponibles los juegos gratis de diciembre",
-   "summary": "Los suscriptores de PlayStation Plus ya pueden añadir a su biblioteca los tres juegos de diciembre, incluyendo un título de Dragon Ball y Tony Hawk.",
-   "link": "https://vandal.elespanol.com/noticia/2026335016/ps-plus-essential-ya-disponibles-los-juegos-de-diciembre-para-todos-los-suscritos-a-ps-plus/",
-   "source": "Vandal",
-   "categoria": "CONSOLAS",
-   "slug": "2026-12-01-ps-plus-essential-ya-disponibles-los-juegos-gratis-de-diciembre"
-  },
-  {
-   "date": "2026-11-30",
-   "title": "Valve cancela el Steam Next Fest de febrero de 2027 por el exceso de contenido con IA",
-   "summary": "Valve ha decidido cancelar la edición de febrero de 2027 del Steam Next Fest para realizar mejoras en el evento. La decisión llega después de que la última entrega se viera desbordada por juegos generados con inteligencia artificial de baja calidad.",
-   "link": "https://www.ign.com/articles/valve-cancels-february-next-fest-to-make-improvements",
-   "source": "IGN",
-   "categoria": "JUEGOS",
-   "slug": "2026-11-30-valve-cancela-el-steam-next-fest-de-febrero-de-2027-por-el-exceso-de-c"
   }
  ],
  "freebies": [
@@ -280,14 +280,6 @@
    "end_iso": "2026-12-10",
    "worth": "$17.99",
    "image": "https://www.gamerpower.com/offers/1b/6b119210cd1c2.jpg"
-  },
-  {
-   "title": "Overclocked: A History of Violence",
-   "link": "https://www.gamerpower.com/open/overclocked-a-history-of-violence-gog-giveaway",
-   "platforms": "PC, GOG, DRM-Free",
-   "end_iso": "2026-12-05",
-   "worth": "$14.99",
-   "image": "https://www.gamerpower.com/offers/1b/6b1025ea2cb90.jpg"
   },
   {
    "title": "Dwarven Realms (Steam) Key",
