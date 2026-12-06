@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-06T10:00-04:00",
+ "updated": "2026-12-06T13:00-04:00",
  "items": [
+  {
+   "date": "2026-12-06",
+   "title": "YouTube desmonetiza la música generada por inteligencia artificial",
+   "summary": "YouTube ha comenzado a desmonetizar la música generada por inteligencia artificial en sus plataformas. Esta medida sigue los pasos de otros servicios de streaming como Tidal y Deezer, que ya han tomado acciones para eliminar la mayoría de las canciones creadas íntegramente por IA de sus fondos de regalías.",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+   "source": "The Verge",
+   "categoria": "TECH",
+   "slug": "2026-12-06-youtube-desmonetiza-la-musica-generada-por-inteligencia-artificial"
+  },
   {
    "date": "2026-12-06",
    "title": "Pokémon confirma el regreso de Ash Ketchum para un nuevo proyecto televisivo",
@@ -261,15 +270,6 @@
    "source": "The Verge",
    "categoria": "JUEGOS",
    "slug": "2026-12-01-microsoft-estaria-cerca-de-desprenderse-de-arkane-lyon-estudio-de-blad"
-  },
-  {
-   "date": "2026-12-01",
-   "title": "PC gaming Acer Predator Orion con RTX 5070 Ti baja 460 dólares",
-   "summary": "El ordenador de sobremesa Acer Predator Orion con RTX 5070 Ti, Intel Core Ultra 7 y 32 GB de RAM se rebaja a 2.439,99 dólares.",
-   "link": "https://www.tomshardware.com/pc-components/nab-an-acer-predator-orion-gaming-pc-loaded-with-an-rtx-5070-ti-an-intel-core-ultra-7-and-32-gb-of-ram-at-an-all-time-low-price-with-usd460-off-save-big-on-a-machine-capable-of-4k-ray-traced-graphics",
-   "source": "Tom's Hardware",
-   "categoria": "OFERTAS",
-   "slug": "2026-12-01-pc-gaming-acer-predator-orion-con-rtx-5070-ti-baja-460-dolares"
   }
  ],
  "freebies": [
