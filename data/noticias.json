@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-06T13:00-04:00",
+ "updated": "2026-12-06T19:02-04:00",
  "items": [
+  {
+   "date": "2026-12-06",
+   "title": "Publicar juegos físicos en Switch 2 cuesta más del doble que en PS5 y Xbox",
+   "summary": "Nuevas cifras revelan que producir un juego en formato físico para Nintendo Switch 2 supera en más del doble el costo de hacerlo en PS5 o Xbox. Este sobrecosto explica por qué cada vez más editoras optan por las polémicas Game-Key Cards, cartuchos que no incluyen el juego completo.",
+   "link": "https://www.3djuegos.com/nintendo-switch/noticias/publicar-juego-fisico-nintendo-switch-2-puede-costar-doble-que-ps5-xbox-cifras-ayudan-a-entender-auge-game-key-cards",
+   "source": "3DJuegos",
+   "categoria": "CONSOLAS",
+   "slug": "2026-12-06-publicar-juegos-fisicos-en-switch-2-cuesta-mas-del-doble-que-en-ps5-y"
+  },
   {
    "date": "2026-12-06",
    "title": "YouTube desmonetiza la música generada por inteligencia artificial",
@@ -261,15 +270,6 @@
    "source": "Tom's Hardware",
    "categoria": "PC",
    "slug": "2026-12-01-amd-lanza-nuevos-procesadores-apu-ryzen-8000-para-el-socket-am5"
-  },
-  {
-   "date": "2026-12-01",
-   "title": "Microsoft estaría cerca de desprenderse de Arkane Lyon, estudio de Blade",
-   "summary": "Microsoft se encuentra cerca de cerrar un acuerdo para vender o escindir Arkane Lyon, el estudio responsable de la saga Dishonored y del próximo juego de Blade. Según fuentes cercanas a los planes de Xbox, la división de videojuegos evaluó distintas opciones para el futuro del equipo.",
-   "link": "https://www.theverge.com/tech/1047869/xbox-arkane-lyon-blade-buyer-notepad",
-   "source": "The Verge",
-   "categoria": "JUEGOS",
-   "slug": "2026-12-01-microsoft-estaria-cerca-de-desprenderse-de-arkane-lyon-estudio-de-blad"
   }
  ],
  "freebies": [
