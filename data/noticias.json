@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-06T19:02-04:00",
+ "updated": "2026-12-07T08:06-04:00",
  "items": [
+  {
+   "date": "2026-12-07",
+   "title": "Rebajan $412 a esta PC gaming con RTX 5060 y 32 GB de RAM",
+   "summary": "Esta computadora preensamblada ABS con procesador Intel Core i5-14400F, gráfica Nvidia RTX 5060 y SSD de 1 TB bajó a $1,187.49 dólares.",
+   "link": "https://www.tomshardware.com/desktops/gaming-pcs/save-usd412-on-an-1080p-gaming-pc-with-an-rtx-5060-and-32gb-ram-now-usd1-187-extra-5-percent-off-the-sale-price-on-this-budget-friendly-abs-cyclone-machine-with-a-10-core-intel-cpu-and-1tb-ssd",
+   "source": "Tom's Hardware",
+   "categoria": "OFERTAS",
+   "slug": "2026-12-07-rebajan-412-a-esta-pc-gaming-con-rtx-5060-y-32-gb-de-ram"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "El remake de Resident Evil Code: Veronica estará en The Game Awards 2026",
+   "summary": "Geoff Keighley confirmó que el esperado remake de Capcom reaparecerá este jueves durante la gala de The Game Awards tras seis meses de silencio.",
+   "link": "https://vandal.elespanol.com/noticia/2026341002/el-remake-de-resident-evil-code-veronica-estara-en-the-game-awards-2026-tras-seis-meses-de-silencio/",
+   "source": "Vandal",
+   "categoria": "JUEGOS",
+   "slug": "2026-12-07-el-remake-de-resident-evil-code-veronica-estara-en-the-game-awards-202"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Un ciberataque paraliza las fábricas mundiales de baterías de LG",
+   "summary": "Un ataque informático ha detenido la red global de plantas de LG encargadas de suministrar baterías a fabricantes como Tesla, GM y Hyundai.",
+   "link": "https://www.xataka.com/seguridad/ciberataque-paraliza-fabricas-mundiales-lg-que-proveen-baterias-a-tesla-gm-hyundai",
+   "source": "Xataka",
+   "categoria": "TECH",
+   "slug": "2026-12-07-un-ciberataque-paraliza-las-fabricas-mundiales-de-baterias-de-lg"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "GTA 6 provoca una caída histórica de ingresos en Steam pese a no salir en PC",
+   "summary": "Steam registró en noviembre su primera caída interanual de ingresos en ese mes debido al lanzamiento de Grand Theft Auto VI en consolas.",
+   "link": "https://vandal.elespanol.com/noticia/2026341003/gta-6-provoca-una-caida-historica-de-los-ingresos-de-steam-pese-a-no-haberse-lanzado-todavia-en-pc/",
+   "source": "Vandal",
+   "categoria": "JUEGOS",
+   "slug": "2026-12-07-gta-6-provoca-una-caida-historica-de-ingresos-en-steam-pese-a-no-salir"
+  },
   {
    "date": "2026-12-06",
    "title": "Publicar juegos físicos en Switch 2 cuesta más del doble que en PS5 y Xbox",
@@ -234,42 +270,6 @@
    "source": "Vandal",
    "categoria": "CONSOLAS",
    "slug": "2026-12-02-fallout-76-estrena-actualizacion-gratuita-con-mascotas-y-semana-gratis"
-  },
-  {
-   "date": "2026-12-02",
-   "title": "Konami rebaja Silent Hill f en Steam por debajo de los 20 euros",
-   "summary": "Silent Hill f cuenta con un descuento temporal del 72 % en Steam, reduciendo su precio a menos de 20 euros hasta el 9 de diciembre.",
-   "link": "https://vandal.elespanol.com/noticia/2026336014/konami-rebaja-silent-hill-f-en-steam-un-72-y-cuesta-menos-de-20-euros-por-tiempo-limitado/",
-   "source": "Vandal",
-   "categoria": "OFERTAS",
-   "slug": "2026-12-02-konami-rebaja-silent-hill-f-en-steam-por-debajo-de-los-20-euros"
-  },
-  {
-   "date": "2026-12-02",
-   "title": "El clásico Panzer Dragoon Zwei regresa con un remake para enero",
-   "summary": "El clásico de SEGA Saturn volverá el 21 de enero de 2027 con gráficos renovados, controles actualizados y banda sonora remasterizada.",
-   "link": "https://vandal.elespanol.com/noticia/2026336018/el-mitico-panzer-dragoon-zwei-de-sega-regresara-en-enero-con-un-remake-para-ps5-xbox-series-switch-2-y-pc/",
-   "source": "Vandal",
-   "categoria": "JUEGOS",
-   "slug": "2026-12-02-el-clasico-panzer-dragoon-zwei-regresa-con-un-remake-para-enero"
-  },
-  {
-   "date": "2026-12-02",
-   "title": "Toda la saga BioShock llegará a Xbox Game Pass este mes",
-   "summary": "Los tres títulos de la aclamada franquicia de BioShock se incorporarán al catálogo de Xbox Game Pass durante este mes.",
-   "link": "https://www.ign.com/articles/every-bioshock-game-is-coming-to-xbox-game-pass-this-month",
-   "source": "IGN",
-   "categoria": "CONSOLAS",
-   "slug": "2026-12-02-toda-la-saga-bioshock-llegara-a-xbox-game-pass-este-mes"
-  },
-  {
-   "date": "2026-12-01",
-   "title": "AMD lanza nuevos procesadores APU Ryzen 8000 para el socket AM5",
-   "summary": "AMD amplía su catálogo en la plataforma AM5 con nuevos modelos de APU Ryzen 8000 para ordenadores de escritorio. Estas variantes integran una NPU dedicada para acelerar tareas de inteligencia artificial en el sistema.",
-   "link": "https://www.tomshardware.com/pc-components/cpus/amd-launches-new-ryzen-8000-apus-for-the-am5-socket-ryzen-7-8695g-includes-eight-zen-4-cores-radeon-780m-igpu-and-npu",
-   "source": "Tom's Hardware",
-   "categoria": "PC",
-   "slug": "2026-12-01-amd-lanza-nuevos-procesadores-apu-ryzen-8000-para-el-socket-am5"
   }
  ],
  "freebies": [
