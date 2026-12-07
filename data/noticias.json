@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-07T08:06-04:00",
+ "updated": "2026-12-07T13:37-04:00",
  "items": [
+  {
+   "date": "2026-12-07",
+   "title": "The New York Times compra Letterboxd por 330 millones de dólares",
+   "summary": "The New York Times ha anunciado la adquisición de la popular plataforma social Letterboxd por 330 millones de dólares. La compañía aseguró que el servicio mantendrá su acceso gratuito y las opciones de suscripción actuales.",
+   "link": "https://www.theverge.com/entertainment/1051175/new-york-times-letterboxd-acquisition",
+   "source": "The Verge",
+   "categoria": "TECH",
+   "slug": "2026-12-07-the-new-york-times-compra-letterboxd-por-330-millones-de-dolares"
+  },
   {
    "date": "2026-12-07",
    "title": "Rebajan $412 a esta PC gaming con RTX 5060 y 32 GB de RAM",
@@ -261,15 +270,6 @@
    "source": "IGN",
    "categoria": "JUEGOS",
    "slug": "2026-12-02-state-of-decay-3-anuncia-su-acceso-anticipado-y-nueva-editora"
-  },
-  {
-   "date": "2026-12-02",
-   "title": "Fallout 76 estrena actualización gratuita con mascotas y semana gratis",
-   "summary": "Bethesda ha lanzado la actualización 72 'Mascotas por el mundo' y permite jugar gratis al título durante una semana entera.",
-   "link": "https://vandal.elespanol.com/noticia/2026336013/fallout-76-recibe-una-actualizacion-gratuita-que-permite-viajar-con-mascotas-y-se-podra-jugar-gratis-una-semana/",
-   "source": "Vandal",
-   "categoria": "CONSOLAS",
-   "slug": "2026-12-02-fallout-76-estrena-actualizacion-gratuita-con-mascotas-y-semana-gratis"
   }
  ],
  "freebies": [
@@ -290,12 +290,20 @@
    "image": "https://www.gamerpower.com/offers/1b/6a59119a8eb8d.jpg"
   },
   {
-   "title": "MAFIA HOTEL",
-   "link": "https://www.gamerpower.com/open/mafia-hotel-epic-games-giveaway",
+   "title": "Julai",
+   "link": "https://www.gamerpower.com/open/julai-epic-games-giveaway",
    "platforms": "PC, Epic Games Store",
-   "end_iso": "2026-12-07",
-   "worth": "$1.99",
-   "image": "https://www.gamerpower.com/offers/1b/6add376bc36a0.jpg"
+   "end_iso": "2026-12-14",
+   "worth": "$8.99",
+   "image": "https://www.gamerpower.com/offers/1b/6b16dd6860538.jpg"
+  },
+  {
+   "title": "Zi",
+   "link": "https://www.gamerpower.com/open/zi-epic-games-giveaway",
+   "platforms": "PC, Epic Games Store",
+   "end_iso": "2026-12-14",
+   "worth": "$8.99",
+   "image": "https://www.gamerpower.com/offers/1b/6b16def33d391.jpg"
   }
  ],
  "security": [
