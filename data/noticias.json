@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-07T13:37-04:00",
+ "updated": "2026-12-07T19:00-04:00",
  "items": [
+  {
+   "date": "2026-12-07",
+   "title": "Blizzard descarta la BlizzCon en 2027 y fija su regreso para noviembre de 2028",
+   "summary": "Blizzard ha anunciado que no celebrará la BlizzCon en 2027 y que el evento volverá a Anaheim los días 18 y 19 de noviembre de 2028. Antes de esa fecha, la compañía realizará nuevas presentaciones durante la primera mitad de 2027.",
+   "link": "https://vandal.elespanol.com/noticia/2026341024/no-habra-blizzcon-en-2027-pero-si-un-showcase-blizzard-anuncia-cuando-podremos-saber-mas-de-sus-nuevos-proyectos/",
+   "source": "Vandal",
+   "categoria": "JUEGOS",
+   "slug": "2026-12-07-blizzard-descarta-la-blizzcon-en-2027-y-fija-su-regreso-para-noviembre"
+  },
   {
    "date": "2026-12-07",
    "title": "The New York Times compra Letterboxd por 330 millones de dólares",
@@ -261,15 +270,6 @@
    "source": "The Verge",
    "categoria": "IA",
    "slug": "2026-12-02-google-lanza-gemini-4-live-su-modelo-de-voz-tres-veces-mas-rapido"
-  },
-  {
-   "date": "2026-12-02",
-   "title": "State of Decay 3 anuncia su acceso anticipado y nueva editora",
-   "summary": "Tras su separación de Xbox, Undead Labs ha confirmado que State of Decay 3 llegará en formato de acceso anticipado a PC de la mano de un nuevo editor. El título encara así su recta final tras varios años de incertidumbre.",
-   "link": "https://www.ign.com/articles/state-of-decay-3-new-publisher-and-early-access-launch-date-announced",
-   "source": "IGN",
-   "categoria": "JUEGOS",
-   "slug": "2026-12-02-state-of-decay-3-anuncia-su-acceso-anticipado-y-nueva-editora"
   }
  ],
  "freebies": [
@@ -308,6 +308,15 @@
  ],
  "security": [
   {
+   "cve": "CVE-2026-145693",
+   "vendor": "Microsoft",
+   "product": "Exchange Server",
+   "summary": "Esta vulnerabilidad en Microsoft Exchange Server permite a un atacante no autenticado leer o enviar correos en nombre de la víctima mediante un correo malicioso abierto en Outlook Web.",
+   "added": "2026-12-07",
+   "ransomware": false,
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145693"
+  },
+  {
    "cve": "CVE-2026-80326",
    "vendor": "Ping Identity",
    "product": "PingIDM",
@@ -333,15 +342,6 @@
    "added": "2026-12-04",
    "ransomware": false,
    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-139934"
-  },
-  {
-   "cve": "CVE-2026-87887",
-   "vendor": "Acronis",
-   "product": "Acronis Backup",
-   "summary": "Afecta al complemento de Acronis Backup para cPanel, WHM y Plesk, permitiendo a un atacante acceder a información confidencial por un fallo de autorización.",
-   "added": "2026-12-03",
-   "ransomware": false,
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-87887"
   }
  ]
 }
