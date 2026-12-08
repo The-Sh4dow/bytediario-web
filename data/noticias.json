@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-08T08:01-04:00",
+ "updated": "2026-12-08T13:01-04:00",
  "items": [
+  {
+   "date": "2026-12-08",
+   "title": "Dune llega a Helldivers 2 en una nueva colaboración oficial",
+   "summary": "Arrowhead Game Studios confirmó la llegada de contenido temático del universo de Dune a Helldivers 2. Los jugadores recibirán nuevo equipamiento y elementos cosméticos inspirados en la icónica saga de ciencia ficción.",
+   "link": "https://news.xbox.com/en-us/2026/12/08/helldivers-2-dune-legendary-warbond/",
+   "source": "Xbox Wire",
+   "categoria": "JUEGOS",
+   "slug": "2026-12-08-dune-llega-a-helldivers-2-en-una-nueva-colaboracion-oficial"
+  },
   {
    "date": "2026-12-08",
    "title": "Marvel's Iron Man confirma uso de IA generativa en su página de Steam",
@@ -261,15 +270,6 @@
    "source": "Vandal",
    "categoria": "JUEGOS",
    "slug": "2026-12-03-activision-adquiere-methodical-games-para-desarrollar-el-proximo-halo"
-  },
-  {
-   "date": "2026-12-03",
-   "title": "Google Meet añade un indicador visual claro cuando se graba una llamada",
-   "summary": "La plataforma de videollamadas introduce una nueva insignia visible en la interfaz para avisar si la reunión está siendo grabada.",
-   "link": "https://www.theverge.com/tech/1049126/google-meet-capturing-badge-call-recorded-transcribed",
-   "source": "The Verge",
-   "categoria": "TECH",
-   "slug": "2026-12-03-google-meet-anade-un-indicador-visual-claro-cuando-se-graba-una-llamad"
   }
  ],
  "freebies": [
