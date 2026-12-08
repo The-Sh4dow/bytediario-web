@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-08T13:01-04:00",
+ "updated": "2026-12-08T19:01-04:00",
  "items": [
+  {
+   "date": "2026-12-08",
+   "title": "Sony dejará de fabricar discos para nuevos juegos de PS5 en 2028",
+   "summary": "Sony confirmó a los editores que dejará de producir discos físicos para nuevos juegos de PlayStation a partir de enero de 2028. Las compañías tendrán hasta el 1 de diciembre de 2027 para enviar sus últimos pedidos de fabricación.",
+   "link": "https://www.theverge.com/games/1052315/sony-playstation-disc-games-order-deadline",
+   "source": "The Verge",
+   "categoria": "CONSOLAS",
+   "slug": "2026-12-08-sony-dejara-de-fabricar-discos-para-nuevos-juegos-de-ps5-en-2028"
+  },
   {
    "date": "2026-12-08",
    "title": "Dune llega a Helldivers 2 en una nueva colaboración oficial",
@@ -261,15 +270,6 @@
    "source": "IGN",
    "categoria": "CONSOLAS",
    "slug": "2026-12-04-sony-abre-reservas-de-ps5-slim-reacondicionadas-ante-la-alta-demanda"
-  },
-  {
-   "date": "2026-12-03",
-   "title": "Activision adquiere Methodical Games para desarrollar el próximo Halo",
-   "summary": "Activision anunció la compra de Methodical Games, estudio formado por veteranos de Call of Duty, Titanfall y Fortnite. El equipo liderará el desarrollo de la próxima entrega principal de la saga Halo.",
-   "link": "https://vandal.elespanol.com/noticia/2026337038/activision-compra-un-estudio-para-crear-el-halo-con-veteranos-de-call-of-duty-titanfall-y-fortnite/",
-   "source": "Vandal",
-   "categoria": "JUEGOS",
-   "slug": "2026-12-03-activision-adquiere-methodical-games-para-desarrollar-el-proximo-halo"
   }
  ],
  "freebies": [
