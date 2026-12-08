@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-07T19:00-04:00",
+ "updated": "2026-12-08T08:01-04:00",
  "items": [
+  {
+   "date": "2026-12-08",
+   "title": "Marvel's Iron Man confirma uso de IA generativa en su página de Steam",
+   "summary": "La ficha oficial del juego en Steam incluye un aviso que confirma que Electronic Arts utilizó IA generativa durante su desarrollo.",
+   "link": "https://vandal.elespanol.com/noticia/2026342011/marvels-iron-man-ha-usado-ia-generativa-en-su-desarrollo-confirma-su-pagina-oficial-de-steam/",
+   "source": "Vandal",
+   "categoria": "PC",
+   "slug": "2026-12-08-marvel-s-iron-man-confirma-uso-de-ia-generativa-en-su-pagina-de-steam"
+  },
+  {
+   "date": "2026-12-08",
+   "title": "Onimusha: Way of the Sword supera los dos millones de copias vendidas",
+   "summary": "Capcom confirmó que su nueva entrega de acción ya rebasó los dos millones de unidades vendidas a nivel mundial.",
+   "link": "https://www.nintendolife.com/news/2026/12/onimusha-way-of-the-sword-slices-past-two-million-sales-worldwide",
+   "source": "Nintendo Life",
+   "categoria": "JUEGOS",
+   "slug": "2026-12-08-onimusha-way-of-the-sword-supera-los-dos-millones-de-copias-vendidas"
+  },
+  {
+   "date": "2026-12-08",
+   "title": "The New York Times demanda a SpaceX por usar sus artículos en Grok",
+   "summary": "El diario demandó a SpaceX en un tribunal federal por presunta infracción de derechos de autor al entrenar y operar su chatbot Grok.",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+   "source": "The Verge",
+   "categoria": "IA",
+   "slug": "2026-12-08-the-new-york-times-demanda-a-spacex-por-usar-sus-articulos-en-grok"
+  },
+  {
+   "date": "2026-12-08",
+   "title": "PlayStation Portal recibe juego en la nube para cuentas infantiles y nuevo menú",
+   "summary": "Sony lanzó una actualización global para PlayStation Portal que añade streaming en la nube para cuentas infantiles y un menú rápido rediseñado.",
+   "link": "https://blog.playstation.com/2026/12/07/playstation-portal-update-brings-cloud-streaming-for-child-accounts-redesigned-quick-menu-more/",
+   "source": "PlayStation Blog",
+   "categoria": "CONSOLAS",
+   "slug": "2026-12-08-playstation-portal-recibe-juego-en-la-nube-para-cuentas-infantiles-y-n"
+  },
   {
    "date": "2026-12-07",
    "title": "Blizzard descarta la BlizzCon en 2027 y fija su regreso para noviembre de 2028",
@@ -234,42 +270,6 @@
    "source": "The Verge",
    "categoria": "TECH",
    "slug": "2026-12-03-google-meet-anade-un-indicador-visual-claro-cuando-se-graba-una-llamad"
-  },
-  {
-   "date": "2026-12-03",
-   "title": "Sony lanza la nueva actualización de firmware 26.08-14.40.00 para PS5",
-   "summary": "PlayStation 5 ya puede descargar una nueva actualización de su sistema operativo centrada en ajustes de estabilidad.",
-   "link": "https://vandal.elespanol.com/noticia/2026337020/sony-actualiza-ps5-que-cambia-exactamente-en-el-firmware-2608144000/",
-   "source": "Vandal",
-   "categoria": "CONSOLAS",
-   "slug": "2026-12-03-sony-lanza-la-nueva-actualizacion-de-firmware-26-08-14-40-00-para-ps5"
-  },
-  {
-   "date": "2026-12-03",
-   "title": "La RTX 5070 de NVIDIA se convierte en la gráfica más usada de Steam",
-   "summary": "La tarjeta gráfica NVIDIA GeForce RTX 5070 ha superado a la RTX 3060 y lidera la encuesta de hardware de noviembre.",
-   "link": "https://vandal.elespanol.com/noticia/2026337012/steam-tiene-una-nueva-reina-la-nvidia-geforce-rtx-5070-supera-a-la-rtx-3060-como-la-grafica-mas-utilizada/",
-   "source": "Vandal",
-   "categoria": "PC",
-   "slug": "2026-12-03-la-rtx-5070-de-nvidia-se-convierte-en-la-grafica-mas-usada-de-steam"
-  },
-  {
-   "date": "2026-12-03",
-   "title": "Take-Two confirma que GTA 6 tendrá un lanzamiento oficial en PC",
-   "summary": "Take-Two ha confirmado de manera oficial que Grand Theft Auto VI llegará a los ordenadores tras su estreno en consolas.",
-   "link": "https://vandal.elespanol.com/noticia/2026337016/gta-6-tendra-un-lanzamiento-comercial-en-pc-confirma-taketwo/",
-   "source": "Vandal",
-   "categoria": "JUEGOS",
-   "slug": "2026-12-03-take-two-confirma-que-gta-6-tendra-un-lanzamiento-oficial-en-pc"
-  },
-  {
-   "date": "2026-12-02",
-   "title": "Google lanza Gemini 4 Live, su modelo de voz tres veces más rápido",
-   "summary": "Google ha presentado Gemini 4 Live, la nueva versión de su modelo de inteligencia artificial por voz, que promete responder tres veces más rápido que la generación anterior. Además, la compañía está desplegando una función de video proactivo para desarrolladores, permitiendo que la IA responda antes de que el usuario hable.",
-   "link": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
-   "source": "The Verge",
-   "categoria": "IA",
-   "slug": "2026-12-02-google-lanza-gemini-4-live-su-modelo-de-voz-tres-veces-mas-rapido"
   }
  ],
  "freebies": [
