@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-09T13:00-04:00",
+ "updated": "2026-12-09T19:00-04:00",
  "items": [
+  {
+   "date": "2026-12-09",
+   "title": "Los precios de los SSD podrían bajar tras una caída del 20% en la memoria flash",
+   "summary": "Los precios en el mercado mayorista de memoria flash NAND han sufrido una caída sostenida que superó el 20% esta semana para obleas TLC de 512 Gb, según datos de TrendForce. Este descenso responde a una menor demanda en el sector.",
+   "link": "https://www.tomshardware.com/pc-components/ssds/ssd-pricing-relief-could-be-coming-as-flash-pricing-plummets-more-than-20-percent-in-spot-market-as-demand-weakens-ddr5-memory-spot-prices-also-slip-by-just-over-4-percent",
+   "source": "Tom's Hardware",
+   "categoria": "PC",
+   "slug": "2026-12-09-los-precios-de-los-ssd-podrian-bajar-tras-una-caida-del-20-en-la-memor"
+  },
   {
    "date": "2026-12-09",
    "title": "Astro Bot y Mass Effect Legendary Edition llegan a PS Plus en diciembre",
@@ -261,15 +270,6 @@
    "source": "Tom's Hardware",
    "categoria": "MOVILES",
    "slug": "2026-12-05-micron-abandona-el-mercado-de-memoria-nand-para-moviles"
-  },
-  {
-   "date": "2026-12-04",
-   "title": "Marvel's Wolverine recibe actualización gratuita con nuevos modos y traje",
-   "summary": "Insomniac Games lanzó hoy una actualización gratuita de diciembre para Marvel's Wolverine en PS5. El parche añade un nuevo traje, el modo Nightmare Trials, el modo de muerte permanente The Death of Wolverine, mejoras en el combate y ajustes de calidad de vida.",
-   "link": "https://blog.playstation.com/2026/12/04/marvels-wolverine-december-update-out-today-brings-expanded-combat-options-permadeath-mode-and-more/",
-   "source": "PlayStation Blog",
-   "categoria": "JUEGOS",
-   "slug": "2026-12-04-marvel-s-wolverine-recibe-actualizacion-gratuita-con-nuevos-modos-y-tr"
   }
  ],
  "freebies": [
@@ -280,6 +280,14 @@
    "end_iso": "2026-12-10",
    "worth": "$17.99",
    "image": "https://www.gamerpower.com/offers/1b/6b119210cd1c2.jpg"
+  },
+  {
+   "title": "Call of Juarez: Gunslinger",
+   "link": "https://www.gamerpower.com/open/call-of-juarez-gunslinger",
+   "platforms": "PC, Steam",
+   "end_iso": "2026-12-11",
+   "worth": "$14.99",
+   "image": "https://www.gamerpower.com/offers/1b/61b24798b4c85.jpg"
   },
   {
    "title": "Dwarven Realms (Steam) Key",
@@ -308,40 +316,40 @@
  ],
  "security": [
   {
-   "cve": "CVE-2026-145693",
-   "vendor": "Microsoft",
-   "product": "Exchange Server",
-   "summary": "Esta vulnerabilidad en Microsoft Exchange Server permite a un atacante no autenticado leer o enviar correos en nombre de la víctima mediante un correo malicioso abierto en Outlook Web.",
-   "added": "2026-12-07",
+   "cve": "CVE-2026-52910",
+   "vendor": "Linux",
+   "product": "Kernel",
+   "summary": "Afecta al kernel de Linux y permite a un atacante con acceso local escalar privilegios para ejecutar código como administrador.",
+   "added": "2026-12-09",
    "ransomware": false,
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145693"
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-52910"
   },
   {
-   "cve": "CVE-2026-80326",
-   "vendor": "Ping Identity",
-   "product": "PingIDM",
-   "summary": "Afecta a Ping Identity PingIDM y permite a un usuario con pocos privilegios eludir controles de acceso para obtener permisos elevados o controlar la aplicación sin autorización.",
-   "added": "2026-12-04",
+   "cve": "CVE-2026-23871",
+   "vendor": "Meta Platforms",
+   "product": "WhatsApp",
+   "summary": "Afecta a WhatsApp y permite a un atacante descubrir la dirección IP del dispositivo de la víctima al mostrar un mensaje publicitario manipulado.",
+   "added": "2026-12-09",
    "ransomware": false,
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-80326"
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-23871"
   },
   {
-   "cve": "CVE-2026-80325",
-   "vendor": "Ping Identity",
-   "product": "PingIDM",
-   "summary": "Afecta a Ping Identity PingIDM y permite a un usuario autenticado ejecutar scripts arbitrarios en el servidor para tomar el control de la aplicación sin autorización.",
-   "added": "2026-12-04",
+   "cve": "CVE-2026-145717",
+   "vendor": "F5",
+   "product": "BIG-IP APM",
+   "summary": "Afecta a F5 BIG-IP APM y permite a un atacante remoto sin autenticación ejecutar código malicioso mediante solicitudes manipuladas.",
+   "added": "2026-12-09",
    "ransomware": false,
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-80325"
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145717"
   },
   {
-   "cve": "CVE-2026-139934",
-   "vendor": "Microsoft",
-   "product": "Azure API Management (APIM)",
-   "summary": "Afecta a Microsoft Azure API Management y permite a un atacante remoto sin autenticar realizar operaciones administrativas no autorizadas, incluida la gestión de secretos.",
-   "added": "2026-12-04",
+   "cve": "CVE-2026-144435",
+   "vendor": "F5",
+   "product": "AI Guardrails and Red Team",
+   "summary": "Afecta a F5 AI Guardrails y Red Team, permitiendo a un administrador autenticado enviar peticiones HTTP hacia servicios de la red local.",
+   "added": "2026-12-09",
    "ransomware": false,
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-139934"
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-144435"
   }
  ]
 }
