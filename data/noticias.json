@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-08T19:01-04:00",
+ "updated": "2026-12-09T08:02-04:00",
  "items": [
+  {
+   "date": "2026-12-09",
+   "title": "Sony estrena hoy su resumen anual PlayStation 2026 Wrap-Up",
+   "summary": "Los usuarios de PlayStation ya pueden revisar las estadísticas de su actividad anual en las consolas de Sony a partir de hoy.",
+   "link": "https://vandal.elespanol.com/noticia/2026343011/hoy-podras-ver-tu-resumen-anual-de-playstation-y-este-ano-llega-con-novedades/",
+   "source": "Vandal",
+   "categoria": "CONSOLAS",
+   "slug": "2026-12-09-sony-estrena-hoy-su-resumen-anual-playstation-2026-wrap-up"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "Anthropic prohíbe a Claude investigar criptografía de internet",
+   "summary": "Anthropic actualiza las políticas de Claude para impedir que sea utilizado en investigaciones sobre cifrado web tras descubrimientos recientes.",
+   "link": "https://www.xataka.com/seguridad/han-prohibido-matematicas-anthropic-prohibe-usar-claude-para-investigar-como-romper-cifrado-internet",
+   "source": "Xataka",
+   "categoria": "IA",
+   "slug": "2026-12-09-anthropic-prohibe-a-claude-investigar-criptografia-de-internet"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "Ananta, el RPG anime de NetEase, llegará gratis en enero",
+   "summary": "El juego de acción en mundo abierto Ananta se lanzará el 15 de enero de forma gratuita para PS5, PC y dispositivos móviles.",
+   "link": "https://vandal.elespanol.com/noticia/2026343017/ananta-el-espectacular-gta-anime-gratuito-muestra-8-minutos-de-gameplay-y-confirma-su-fecha-de-lanzamiento/",
+   "source": "Vandal",
+   "categoria": "JUEGOS",
+   "slug": "2026-12-09-ananta-el-rpg-anime-de-netease-llegara-gratis-en-enero"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "GTA 6 ya se puede jugar sin consola en Smart TVs Samsung",
+   "summary": "Microsoft anuncia que GTA 6 ya está disponible mediante Xbox Cloud Gaming en televisores Samsung compatibles, incluso sin suscripción.",
+   "link": "https://vandal.elespanol.com/noticia/2026343010/gta-6-ya-se-puede-jugar-sin-consola-en-los-televisores-samsung-y-sin-necesidad-de-pagar-game-pass/",
+   "source": "Vandal",
+   "categoria": "CONSOLAS",
+   "slug": "2026-12-09-gta-6-ya-se-puede-jugar-sin-consola-en-smart-tvs-samsung"
+  },
   {
    "date": "2026-12-08",
    "title": "Sony dejará de fabricar discos para nuevos juegos de PS5 en 2028",
@@ -234,42 +270,6 @@
    "source": "Vandal",
    "categoria": "JUEGOS",
    "slug": "2026-12-04-playerunknown-productions-estudio-del-creador-de-pubg-se-declara-en-ba"
-  },
-  {
-   "date": "2026-12-04",
-   "title": "PC gaming con RTX 5060 Ti de 16 GB baja 660 dólares en Newegg",
-   "summary": "Un equipo Skytech con RTX 5060 Ti de 16 GB, Ryzen 7 9700X, 16 GB DDR5 y 1 TB SSD cuesta ahora 1,639.99 dólares.",
-   "link": "https://www.tomshardware.com/desktops/gaming-pcs/score-a-huge-usd660-discount-on-this-1440p-gaming-pc-with-an-rtx-5060-ti-16gb-now-usd1-639-liquid-cooled-skytech-rig-features-an-eight-core-amd-cpu-16gb-ddr-and-a-1tb-ssd",
-   "source": "Tom's Hardware",
-   "categoria": "OFERTAS",
-   "slug": "2026-12-04-pc-gaming-con-rtx-5060-ti-de-16-gb-baja-660-dolares-en-newegg"
-  },
-  {
-   "date": "2026-12-04",
-   "title": "eFootball recibe actualización 6.2.0 con renovación gráfica",
-   "summary": "Konami lanzó el parche 6.2.0 para su juego gratuito, actualizando la versión de Unreal Engine con nueva iluminación y detalles.",
-   "link": "https://vandal.elespanol.com/noticia/2026338018/konami-actualiza-efootball-y-renueva-el-aspecto-grafico-de-su-juego-gratuito-de-futbol/",
-   "source": "Vandal",
-   "categoria": "JUEGOS",
-   "slug": "2026-12-04-efootball-recibe-actualizacion-6-2-0-con-renovacion-grafica"
-  },
-  {
-   "date": "2026-12-04",
-   "title": "Twitch confirma a Stephen Gillett como su nuevo CEO para 2027",
-   "summary": "Stephen Gillett sustituirá a Dan Clancy al frente de la plataforma de retransmisiones Twitch a partir de enero de 2027.",
-   "link": "https://vandal.elespanol.com/noticia/2026338021/twitch-confirma-a-su-nuevo-ceo-fue-uno-de-los-mejores-lideres-de-hermandad-de-world-of-warcraft-en-2004/",
-   "source": "Vandal",
-   "categoria": "TECH",
-   "slug": "2026-12-04-twitch-confirma-a-stephen-gillett-como-su-nuevo-ceo-para-2027"
-  },
-  {
-   "date": "2026-12-04",
-   "title": "Sony abre reservas de PS5 Slim reacondicionadas ante la alta demanda",
-   "summary": "Sony ha habilitado la reserva de paquetes de consolas PlayStation 5 Slim reacondicionadas debido al fuerte aumento en la demanda.",
-   "link": "https://www.ign.com/articles/sony-opens-refurbished-ps5-slim-model-bundles-for-pre-order-as-console-demand-soars",
-   "source": "IGN",
-   "categoria": "CONSOLAS",
-   "slug": "2026-12-04-sony-abre-reservas-de-ps5-slim-reacondicionadas-ante-la-alta-demanda"
   }
  ],
  "freebies": [
