@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-09T19:00-04:00",
+ "updated": "2026-12-10T08:01-04:00",
  "items": [
+  {
+   "date": "2026-12-10",
+   "title": "The Duskbloods, exclusivo de Switch 2, recibe clasificación",
+   "summary": "El nuevo juego de FromSoftware da señales de vida en Brasil de cara a nuevos anuncios.",
+   "link": "https://vandal.elespanol.com/noticia/2026344026/the-duskbloods-el-exclusivo-de-switch-2-de-fromsoftware-da-senales-de-vida-se-anunciara-su-fecha-esta-noche/",
+   "source": "Vandal",
+   "categoria": "JUEGOS",
+   "slug": "2026-12-10-the-duskbloods-exclusivo-de-switch-2-recibe-clasificacion"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Minecraft ya permite usar los Joy-Con 2 como ratón en Switch 2",
+   "summary": "Una nueva actualización gratuita añade esta función única y amplía el almacenamiento de los mundos.",
+   "link": "https://vandal.elespanol.com/noticia/2026344023/minecraft-recibe-por-fin-la-funcion-mas-deseada-en-switch-2-y-aprovecha-una-caracteristica-unica-de-la-consola/",
+   "source": "Vandal",
+   "categoria": "CONSOLAS",
+   "slug": "2026-12-10-minecraft-ya-permite-usar-los-joy-con-2-como-raton-en-switch-2"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Nvidia lanza oficialmente la tecnología Reflex 2",
+   "summary": "Nvidia estrena su nueva tecnología de reducción de latencia en tarjetas gráficas GeForce RTX.",
+   "link": "https://www.theverge.com/news/1052753/nvidia-reflex-2-release-date-the-finals",
+   "source": "The Verge",
+   "categoria": "PC",
+   "slug": "2026-12-10-nvidia-lanza-oficialmente-la-tecnologia-reflex-2"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Un error de Xbox filtra por fin el remake de Star Wars KOTOR",
+   "summary": "Microsoft desvela por error las primeras imágenes del esperado remake de KOTOR tras cinco años de silencio.",
+   "link": "https://www.3djuegos.com/juegos/star-wars-kotor-remake/noticias/1-918-dias-despues-error-xbox-nos-ha-permitido-ver-al-fin-remake-star-wars-kotor-uno-mejores-rpg-historia",
+   "source": "3DJuegos",
+   "categoria": "JUEGOS",
+   "slug": "2026-12-10-un-error-de-xbox-filtra-por-fin-el-remake-de-star-wars-kotor"
+  },
   {
    "date": "2026-12-09",
    "title": "Los precios de los SSD podrían bajar tras una caída del 20% en la memoria flash",
@@ -234,42 +270,6 @@
    "source": "Tom's Hardware",
    "categoria": "OFERTAS",
    "slug": "2026-12-05-best-buy-rebaja-890-dolares-la-laptop-gaming-hp-hyperx-omen-15-con-rtx"
-  },
-  {
-   "date": "2026-12-05",
-   "title": "OpenAI proyecta gastar 45.000 millones de dólares este año",
-   "summary": "La compañía de inteligencia artificial va camino de gastar un 80 % más de lo previsto inicialmente durante 2026.",
-   "link": "https://www.xataka.com/empresas-y-economia/openai-va-camino-gastar-45-000-millones-dolares-este-ano-80-previsto",
-   "source": "Xataka",
-   "categoria": "IA",
-   "slug": "2026-12-05-openai-proyecta-gastar-45-000-millones-de-dolares-este-ano"
-  },
-  {
-   "date": "2026-12-05",
-   "title": "TSMC inicia la construcción de su quinta planta de chips en Arizona",
-   "summary": "El fabricante taiwanés comenzó las obras de su quinta fábrica de semiconductores en Estados Unidos, acompañado por líderes del sector tecnológico.",
-   "link": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
-   "source": "The Verge",
-   "categoria": "TECH",
-   "slug": "2026-12-05-tsmc-inicia-la-construccion-de-su-quinta-planta-de-chips-en-arizona"
-  },
-  {
-   "date": "2026-12-05",
-   "title": "Obsidian aparca Avowed 2 para trabajar en un nuevo Fallout",
-   "summary": "Bethesda confirmó que Obsidian Entertainment colaborará con Bethesda Game Studios en el próximo Fallout, dejando en pausa Avowed 2.",
-   "link": "https://vandal.elespanol.com/noticia/2026339009/obsidian-aparca-avowed-2-por-fallout-y-bethesda-se-defiende-nadie-obliga-a-nadie-a-hacer-un-juego-que-no-quiere/",
-   "source": "Vandal",
-   "categoria": "JUEGOS",
-   "slug": "2026-12-05-obsidian-aparca-avowed-2-para-trabajar-en-un-nuevo-fallout"
-  },
-  {
-   "date": "2026-12-05",
-   "title": "Micron abandona el mercado de memoria NAND para móviles",
-   "summary": "El CEO de Micron confirmó que la empresa salió del mercado de almacenamiento móvil para enfocarse en SSD de centros de datos.",
-   "link": "https://www.tomshardware.com/pc-components/ssds/micron-exits-mobile-nand-after-dropping-its-crucial-retail-business-ceo-shifts-3d-nand-output-to-high-margin-data-center-ssds-keeps-lpddr5x-and-lpddr6",
-   "source": "Tom's Hardware",
-   "categoria": "MOVILES",
-   "slug": "2026-12-05-micron-abandona-el-mercado-de-memoria-nand-para-moviles"
   }
  ],
  "freebies": [
@@ -312,6 +312,22 @@
    "end_iso": "2026-12-14",
    "worth": "$8.99",
    "image": "https://www.gamerpower.com/offers/1b/6b16def33d391.jpg"
+  },
+  {
+   "title": "Wondering Heart",
+   "link": "https://www.gamerpower.com/open/wondering-heart-epic-games-giveaway",
+   "platforms": "PC, Epic Games Store",
+   "end_iso": "2027-01-09",
+   "worth": "$4.99",
+   "image": "https://www.gamerpower.com/offers/1b/6b1a056d75138.jpg"
+  },
+  {
+   "title": "PInlody Midnight Gold",
+   "link": "https://www.gamerpower.com/open/pinlody-midnight-gold-epic-games-giveaway",
+   "platforms": "PC, Epic Games Store",
+   "end_iso": "2027-01-09",
+   "worth": "$4.99",
+   "image": "https://www.gamerpower.com/offers/1b/6b1a077733ee3.jpg"
   }
  ],
  "security": [
