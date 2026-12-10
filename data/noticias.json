@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-10T13:03-04:00",
+ "updated": "2026-12-10T19:00-04:00",
  "items": [
+  {
+   "date": "2026-12-10",
+   "title": "BioShock: Legacy Collection recibe mejora gratuita sorpresa en Switch 2",
+   "summary": "BioShock: The Collection ha recibido una actualización sorpresa en Nintendo Switch que renombra el recopilatorio a BioShock: Legacy Collection y añade mejoras para Switch 2. Los tres juegos incluidos también estrenan nuevos nombres en esta edición.",
+   "link": "https://www.nintendolife.com/news/2026/12/bioshock-collection-receives-surprise-update-now-enhanced-on-switch-2",
+   "source": "Nintendo Life",
+   "categoria": "JUEGOS",
+   "slug": "2026-12-10-bioshock-legacy-collection-recibe-mejora-gratuita-sorpresa-en-switch-2"
+  },
   {
    "date": "2026-12-10",
    "title": "The Duskbloods, exclusivo de Switch 2, recibe clasificación",
@@ -261,15 +270,6 @@
    "source": "The Verge",
    "categoria": "JUEGOS",
    "slug": "2026-12-05-epic-games-lanza-fortnite-infinite-la-nueva-era-del-battle-royale"
-  },
-  {
-   "date": "2026-12-05",
-   "title": "Best Buy rebaja 890 dólares la laptop gaming HP HyperX Omen 15 con RTX 5070",
-   "summary": "Best Buy ha aplicado un descuento de 890 dólares al portátil gaming HP HyperX Omen 15. Este equipo incluye un procesador Ryzen 9 8940HX de 16 núcleos, tarjeta gráfica RTX 5070, pantalla 2.5K a 180 Hz y memoria ampliable.",
-   "link": "https://www.tomshardware.com/laptops/gaming-laptops/best-buy-slashes-usd890-off-the-rtx-5070-powered-hp-hyperx-omen-15-gaming-laptop-16-core-ryzen-9-8940hx-180-hz-2-5k-display-and-upgradeable-memory",
-   "source": "Tom's Hardware",
-   "categoria": "OFERTAS",
-   "slug": "2026-12-05-best-buy-rebaja-890-dolares-la-laptop-gaming-hp-hyperx-omen-15-con-rtx"
   }
  ],
  "freebies": [
@@ -350,6 +350,15 @@
    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-136858"
   },
   {
+   "cve": "CVE-2026-105519",
+   "vendor": "Microsoft",
+   "product": "Windows",
+   "summary": "Una falla en Microsoft Windows (IIS) permite a un atacante remoto ejecutar código sin iniciar sesión en aplicaciones web con cierta configuración de ASP.NET.",
+   "added": "2026-12-10",
+   "ransomware": false,
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519"
+  },
+  {
    "cve": "CVE-2026-0342",
    "vendor": "Palo Alto Networks",
    "product": "PAN-OS",
@@ -357,15 +366,6 @@
    "added": "2026-12-10",
    "ransomware": false,
    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342"
-  },
-  {
-   "cve": "CVE-2026-52910",
-   "vendor": "Linux",
-   "product": "Kernel",
-   "summary": "Afecta al kernel de Linux y permite a un atacante con acceso local escalar privilegios para ejecutar código como administrador.",
-   "added": "2026-12-09",
-   "ransomware": false,
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-52910"
   }
  ]
 }
