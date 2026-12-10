@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T08:01-04:00",
+ "updated": "2026-12-10T12:30-04:00",
  "items": [
   {
    "date": "2026-12-10",
@@ -274,12 +274,12 @@
  ],
  "freebies": [
   {
-   "title": "Strange Antiquities",
-   "link": "https://www.gamerpower.com/open/strange-antiquities-epic-games-giveaway",
+   "title": "Skull and Bones Deluxe Edition",
+   "link": "https://www.gamerpower.com/open/skull-and-bones-deluxe-edition-epic-games-giveaway",
    "platforms": "PC, Epic Games Store",
-   "end_iso": "2026-12-10",
-   "worth": "$17.99",
-   "image": "https://www.gamerpower.com/offers/1b/6b119210cd1c2.jpg"
+   "end_iso": "2026-12-17",
+   "worth": "$39.99",
+   "image": "https://www.gamerpower.com/offers/1b/6b1acda17369a.jpg"
   },
   {
    "title": "Call of Juarez: Gunslinger",
@@ -332,6 +332,33 @@
  ],
  "security": [
   {
+   "cve": "CVE-2026-147577",
+   "vendor": "Fortinet",
+   "product": "FortiAnalyzer and FortiManager",
+   "summary": "Afecta a Fortinet FortiAnalyzer y FortiManager, permitiendo a un atacante ejecutar comandos administrativos de forma remota sin autenticación.",
+   "added": "2026-12-10",
+   "ransomware": false,
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577"
+  },
+  {
+   "cve": "CVE-2026-136858",
+   "vendor": "JetBrains",
+   "product": "TeamCity",
+   "summary": "Afecta a JetBrains TeamCity On-Premises, permitiendo a un atacante suplantar agentes de compilación para robar secretos y alterar resultados.",
+   "added": "2026-12-10",
+   "ransomware": false,
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-136858"
+  },
+  {
+   "cve": "CVE-2026-0342",
+   "vendor": "Palo Alto Networks",
+   "product": "PAN-OS",
+   "summary": "Afecta a Palo Alto Networks PAN-OS, permitiendo causar denegación de servicio o realizar solicitudes no autorizadas a servicios internos.",
+   "added": "2026-12-10",
+   "ransomware": false,
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342"
+  },
+  {
    "cve": "CVE-2026-52910",
    "vendor": "Linux",
    "product": "Kernel",
@@ -339,33 +366,6 @@
    "added": "2026-12-09",
    "ransomware": false,
    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-52910"
-  },
-  {
-   "cve": "CVE-2026-23871",
-   "vendor": "Meta Platforms",
-   "product": "WhatsApp",
-   "summary": "Afecta a WhatsApp y permite a un atacante descubrir la dirección IP del dispositivo de la víctima al mostrar un mensaje publicitario manipulado.",
-   "added": "2026-12-09",
-   "ransomware": false,
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-23871"
-  },
-  {
-   "cve": "CVE-2026-145717",
-   "vendor": "F5",
-   "product": "BIG-IP APM",
-   "summary": "Afecta a F5 BIG-IP APM y permite a un atacante remoto sin autenticación ejecutar código malicioso mediante solicitudes manipuladas.",
-   "added": "2026-12-09",
-   "ransomware": false,
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145717"
-  },
-  {
-   "cve": "CVE-2026-144435",
-   "vendor": "F5",
-   "product": "AI Guardrails and Red Team",
-   "summary": "Afecta a F5 AI Guardrails y Red Team, permitiendo a un administrador autenticado enviar peticiones HTTP hacia servicios de la red local.",
-   "added": "2026-12-09",
-   "ransomware": false,
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-144435"
   }
  ]
 }
