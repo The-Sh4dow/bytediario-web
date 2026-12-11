@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-10T19:00-04:00",
+ "updated": "2026-12-11T08:01-04:00",
  "items": [
+  {
+   "date": "2026-12-11",
+   "title": "Samsung usará procesadores Amlogic en sus próximos televisores",
+   "summary": "La compañía surcoreana recurrirá por primera vez a chips de la firma china Amlogic en lugar de fabricar sus propios procesadores.",
+   "link": "https://www.xataka.com/televisores/samsung-ha-dado-paso-inedito-hardware-sus-televisores-montar-procesadores-amlogic-que-no-fabrican-ellos",
+   "source": "Xataka",
+   "categoria": "TECH",
+   "slug": "2026-12-11-samsung-usara-procesadores-amlogic-en-sus-proximos-televisores"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "El remake de The Simpsons: Hit & Run conservará su doblaje latino",
+   "summary": "La ficha de Steam del juego confirma que la versión remasterizada mantendrá las voces originales en español de Hispanoamérica y España.",
+   "link": "https://vandal.elespanol.com/noticia/2026345033/se-confirma-el-remake-de-the-simpsons-hit-and-run-mantendra-los-doblajes-al-espanol-de-espana-e-hispanoamerica/",
+   "source": "Vandal",
+   "categoria": "PC",
+   "slug": "2026-12-11-el-remake-de-the-simpsons-hit-run-conservara-su-doblaje-latino"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "God of War Laufey llegará el 20 de mayo de 2027",
+   "summary": "PlayStation presentó un nuevo tráiler de historia centrado en Faye y confirmó la fecha de lanzamiento oficial del juego.",
+   "link": "https://blog.playstation.com/2026/12/10/god-of-war-laufeys-new-story-trailer-showcases-fayes-deadly-magic/",
+   "source": "PlayStation Blog",
+   "categoria": "CONSOLAS",
+   "slug": "2026-12-11-god-of-war-laufey-llegara-el-20-de-mayo-de-2027"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Grand Theft Auto 6 gana el GOTY 2026 en The Game Awards",
+   "summary": "El esperado título de Rockstar Games fue coronado como el Juego del Año durante la gala de The Game Awards 2026.",
+   "link": "https://www.nintendolife.com/news/2026/12/the-game-awards-goty-for-2026-is-grand-theft-auto-6",
+   "source": "Nintendo Life",
+   "categoria": "JUEGOS",
+   "slug": "2026-12-11-grand-theft-auto-6-gana-el-goty-2026-en-the-game-awards"
+  },
   {
    "date": "2026-12-10",
    "title": "BioShock: Legacy Collection recibe mejora gratuita sorpresa en Switch 2",
@@ -234,42 +270,6 @@
    "source": "3DJuegos",
    "categoria": "JUEGOS",
    "slug": "2026-12-06-pokemon-confirma-el-regreso-de-ash-ketchum-para-un-nuevo-proyecto-tele"
-  },
-  {
-   "date": "2026-12-06",
-   "title": "La crisis de los SSD podría empeorar por el enfoque de la industria en la IA",
-   "summary": "Uno de los principales fabricantes de memoria reducirá aún más su oferta para el mercado de consumo para priorizar la demanda de inteligencia artificial.",
-   "link": "https://www.3djuegos.com/pc/noticias/crisis-ssd-podria-empeorar-uno-gigantes-memoria-sacrificara-todavia-mercado-consumo-ia",
-   "source": "3DJuegos",
-   "categoria": "PC",
-   "slug": "2026-12-06-la-crisis-de-los-ssd-podria-empeorar-por-el-enfoque-de-la-industria-en"
-  },
-  {
-   "date": "2026-12-06",
-   "title": "Fortnite bate récord mundial con más de 19 millones de jugadores en concierto de Drake",
-   "summary": "El evento musical Out of Time de Drake dentro de Fortnite superó los 19 millones de asistentes simultáneos, marcando una nueva marca histórica.",
-   "link": "https://www.ign.com/articles/fortnite-breaks-world-record-after-more-than-18-million-players-tune-in-to-drakes-out-of-time-concert",
-   "source": "IGN",
-   "categoria": "JUEGOS",
-   "slug": "2026-12-06-fortnite-bate-record-mundial-con-mas-de-19-millones-de-jugadores-en-co"
-  },
-  {
-   "date": "2026-12-06",
-   "title": "Descubren que los televisores Hisense rastrean lo que ves cada 2,7 segundos",
-   "summary": "Un investigador revela que los Smart TV de Hisense identifican mediante audio cualquier contenido en pantalla, desde juegos de PS5 hasta Google TV.",
-   "link": "https://www.tomshardware.com/service-providers/tv-providers/researcher-exposes-how-hisense-smart-tvs-fingerprint-what-you-watch-every-2-7-seconds-from-ps5-games-to-google-tv-even-with-personalized-ads-disabled-units-send-72-bit-audio-codes-and-permanent-device-ids-to-nexxen",
-   "source": "Tom's Hardware",
-   "categoria": "TECH",
-   "slug": "2026-12-06-descubren-que-los-televisores-hisense-rastrean-lo-que-ves-cada-2-7-seg"
-  },
-  {
-   "date": "2026-12-05",
-   "title": "Epic Games lanza Fortnite Infinite, la nueva era del battle royale",
-   "summary": "Epic Games ha lanzado Fortnite Infinite, una nueva etapa para su popular juego con cambios importantes en la jugabilidad. Ahora, si ganas una partida de battle royale, puedes aparecer en otra partida en vivo conservando el equipamiento que tenías en la anterior.",
-   "link": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person",
-   "source": "The Verge",
-   "categoria": "JUEGOS",
-   "slug": "2026-12-05-epic-games-lanza-fortnite-infinite-la-nueva-era-del-battle-royale"
   }
  ],
  "freebies": [
