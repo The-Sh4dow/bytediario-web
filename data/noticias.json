@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-11T13:01-04:00",
+ "updated": "2026-12-11T19:00-04:00",
  "items": [
+  {
+   "date": "2026-12-11",
+   "title": "Ya está disponible Sea of Sorrow, la expansión gratuita de Hollow Knight: Silksong",
+   "summary": "Team Cherry ha lanzado Sea of Sorrow, la primera gran expansión gratuita para Hollow Knight: Silksong. Esta actualización lleva a Hornet a explorar un océano repleto de nuevas zonas, jefes, personajes y secretos.",
+   "link": "https://vandal.elespanol.com/noticia/2026345058/ya-esta-disponible-sea-of-sorrow-la-gran-expansion-gratuita-de-hollow-knight-silksong-novedades-y-como-acceder/",
+   "source": "Vandal",
+   "categoria": "JUEGOS",
+   "slug": "2026-12-11-ya-esta-disponible-sea-of-sorrow-la-expansion-gratuita-de-hollow-knigh"
+  },
   {
    "date": "2026-12-11",
    "title": "Discord se reconstruye en Rust para reducir su consumo en PC",
@@ -261,15 +270,6 @@
    "source": "3DJuegos",
    "categoria": "CONSOLAS",
    "slug": "2026-12-06-publicar-juegos-fisicos-en-switch-2-cuesta-mas-del-doble-que-en-ps5-y"
-  },
-  {
-   "date": "2026-12-06",
-   "title": "YouTube desmonetiza la música generada por inteligencia artificial",
-   "summary": "YouTube ha comenzado a desmonetizar la música generada por inteligencia artificial en sus plataformas. Esta medida sigue los pasos de otros servicios de streaming como Tidal y Deezer, que ya han tomado acciones para eliminar la mayoría de las canciones creadas íntegramente por IA de sus fondos de regalías.",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
-   "source": "The Verge",
-   "categoria": "TECH",
-   "slug": "2026-12-06-youtube-desmonetiza-la-musica-generada-por-inteligencia-artificial"
   }
  ],
  "freebies": [
@@ -280,14 +280,6 @@
    "end_iso": "2026-12-17",
    "worth": "$39.99",
    "image": "https://www.gamerpower.com/offers/1b/6b1acda17369a.jpg"
-  },
-  {
-   "title": "Call of Juarez: Gunslinger",
-   "link": "https://www.gamerpower.com/open/call-of-juarez-gunslinger",
-   "platforms": "PC, Steam",
-   "end_iso": "2026-12-11",
-   "worth": "$14.99",
-   "image": "https://www.gamerpower.com/offers/1b/61b24798b4c85.jpg"
   },
   {
    "title": "Dwarven Realms (Steam) Key",
@@ -332,6 +324,15 @@
  ],
  "security": [
   {
+   "cve": "CVE-2026-140097",
+   "vendor": "Vite",
+   "product": "Vite",
+   "summary": "Una vulnerabilidad en Vite permite a un atacante remoto sin autenticación inyectar y ejecutar código arbitrario en el sistema afectado.",
+   "added": "2026-12-11",
+   "ransomware": false,
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097"
+  },
+  {
    "cve": "CVE-2026-147577",
    "vendor": "Fortinet",
    "product": "FortiAnalyzer and FortiManager",
@@ -357,15 +358,6 @@
    "added": "2026-12-10",
    "ransomware": false,
    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519"
-  },
-  {
-   "cve": "CVE-2026-0342",
-   "vendor": "Palo Alto Networks",
-   "product": "PAN-OS",
-   "summary": "Afecta a Palo Alto Networks PAN-OS, permitiendo causar denegación de servicio o realizar solicitudes no autorizadas a servicios internos.",
-   "added": "2026-12-10",
-   "ransomware": false,
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342"
   }
  ]
 }
