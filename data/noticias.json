@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-11T08:01-04:00",
+ "updated": "2026-12-11T13:01-04:00",
  "items": [
+  {
+   "date": "2026-12-11",
+   "title": "Discord se reconstruye en Rust para reducir su consumo en PC",
+   "summary": "Discord está siendo reconstruido por completo en el lenguaje Rust con el objetivo de reducir su impacto en los recursos del PC y mejorar el rendimiento en juegos. Actualmente, esta nueva versión ya se encuentra disponible en acceso anticipado para los suscriptores de Nitro.",
+   "link": "https://www.tomshardware.com/software/applications/discord-rebuilt-using-rust-to-reduce-impact-on-pc-resources-and-gaming-performance-early-access-program-up-to-10x-less-resource-intensive-using-less-ram-and-cpu",
+   "source": "Tom's Hardware",
+   "categoria": "PC",
+   "slug": "2026-12-11-discord-se-reconstruye-en-rust-para-reducir-su-consumo-en-pc"
+  },
   {
    "date": "2026-12-11",
    "title": "Samsung usará procesadores Amlogic en sus próximos televisores",
@@ -261,15 +270,6 @@
    "source": "The Verge",
    "categoria": "TECH",
    "slug": "2026-12-06-youtube-desmonetiza-la-musica-generada-por-inteligencia-artificial"
-  },
-  {
-   "date": "2026-12-06",
-   "title": "Pokémon confirma el regreso de Ash Ketchum para un nuevo proyecto televisivo",
-   "summary": "Tras cuatro años de ausencia desde el relevo de protagonistas en 2023, Ash y Pikachu volverán oficialmente en una nueva producción para televisión.",
-   "link": "https://www.3djuegos.com/manga-anime/noticias/oficial-pokemon-recupera-a-ash-ketchum-4-anos-motivo-nuevo-proyecto-televisivo",
-   "source": "3DJuegos",
-   "categoria": "JUEGOS",
-   "slug": "2026-12-06-pokemon-confirma-el-regreso-de-ash-ketchum-para-un-nuevo-proyecto-tele"
   }
  ],
  "freebies": [
