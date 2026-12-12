@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-11T19:00-04:00",
+ "updated": "2026-12-12T08:00-04:00",
  "items": [
+  {
+   "date": "2026-12-12",
+   "title": "TSMC y TeraFab intentan fichar ingenieros de Samsung en Texas",
+   "summary": "Ambas compañías buscan atraer talento de las operaciones de Samsung en Texas ante la escasez de especialistas en semiconductores.",
+   "link": "https://www.tomshardware.com/tech-industry/manufacturing/elon-musks-terafab-and-tsmc-move-to-poach-chip-engineers-from-samsungs-texas-operations-usd200-000-pay-offers-and-stock-options-threaten-taylor-fabs-2027-2nm-ramp",
+   "source": "Tom's Hardware",
+   "categoria": "TECH",
+   "slug": "2026-12-12-tsmc-y-terafab-intentan-fichar-ingenieros-de-samsung-en-texas"
+  },
+  {
+   "date": "2026-12-12",
+   "title": "Google SynthID Detector ya verifica metadatos C2PA contra contenido IA",
+   "summary": "La herramienta de Google ahora detecta credenciales de contenido C2PA para identificar más imágenes o archivos creados o editados con IA.",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+   "source": "The Verge",
+   "categoria": "IA",
+   "slug": "2026-12-12-google-synthid-detector-ya-verifica-metadatos-c2pa-contra-contenido-ia"
+  },
+  {
+   "date": "2026-12-12",
+   "title": "007 First Light supera los 5 millones de ventas y recibe DLC gratis",
+   "summary": "IO Interactive celebra el éxito del juego con nuevo contenido gratuito esta semana y confirma su llegada a Switch 2 en marzo.",
+   "link": "https://www.nintendolife.com/news/2026/12/007-first-light-unveils-free-dlc-first-00-mission-and-surpasses-five-million-sales",
+   "source": "Nintendo Life",
+   "categoria": "JUEGOS",
+   "slug": "2026-12-12-007-first-light-supera-los-5-millones-de-ventas-y-recibe-dlc-gratis"
+  },
+  {
+   "date": "2026-12-12",
+   "title": "WhatsApp estrena una alerta para avisar sobre mensajes de estafas",
+   "summary": "La aplicación ahora muestra una advertencia cuando un número desconocido sospechoso te escribe para ofrecer dinero fácil o cobrar paquetes retenidos.",
+   "link": "https://www.xataka.com/aplicaciones/whatsapp-estrena-alerta-estafas-para-avisar-cuando-te-escribe-desconocido-sospechoso",
+   "source": "Xataka",
+   "categoria": "MOVILES",
+   "slug": "2026-12-12-whatsapp-estrena-una-alerta-para-avisar-sobre-mensajes-de-estafas"
+  },
   {
    "date": "2026-12-11",
    "title": "Ya está disponible Sea of Sorrow, la expansión gratuita de Hollow Knight: Silksong",
@@ -234,42 +270,6 @@
    "source": "Tom's Hardware",
    "categoria": "OFERTAS",
    "slug": "2026-12-07-rebajan-412-a-esta-pc-gaming-con-rtx-5060-y-32-gb-de-ram"
-  },
-  {
-   "date": "2026-12-07",
-   "title": "El remake de Resident Evil Code: Veronica estará en The Game Awards 2026",
-   "summary": "Geoff Keighley confirmó que el esperado remake de Capcom reaparecerá este jueves durante la gala de The Game Awards tras seis meses de silencio.",
-   "link": "https://vandal.elespanol.com/noticia/2026341002/el-remake-de-resident-evil-code-veronica-estara-en-the-game-awards-2026-tras-seis-meses-de-silencio/",
-   "source": "Vandal",
-   "categoria": "JUEGOS",
-   "slug": "2026-12-07-el-remake-de-resident-evil-code-veronica-estara-en-the-game-awards-202"
-  },
-  {
-   "date": "2026-12-07",
-   "title": "Un ciberataque paraliza las fábricas mundiales de baterías de LG",
-   "summary": "Un ataque informático ha detenido la red global de plantas de LG encargadas de suministrar baterías a fabricantes como Tesla, GM y Hyundai.",
-   "link": "https://www.xataka.com/seguridad/ciberataque-paraliza-fabricas-mundiales-lg-que-proveen-baterias-a-tesla-gm-hyundai",
-   "source": "Xataka",
-   "categoria": "TECH",
-   "slug": "2026-12-07-un-ciberataque-paraliza-las-fabricas-mundiales-de-baterias-de-lg"
-  },
-  {
-   "date": "2026-12-07",
-   "title": "GTA 6 provoca una caída histórica de ingresos en Steam pese a no salir en PC",
-   "summary": "Steam registró en noviembre su primera caída interanual de ingresos en ese mes debido al lanzamiento de Grand Theft Auto VI en consolas.",
-   "link": "https://vandal.elespanol.com/noticia/2026341003/gta-6-provoca-una-caida-historica-de-los-ingresos-de-steam-pese-a-no-haberse-lanzado-todavia-en-pc/",
-   "source": "Vandal",
-   "categoria": "JUEGOS",
-   "slug": "2026-12-07-gta-6-provoca-una-caida-historica-de-ingresos-en-steam-pese-a-no-salir"
-  },
-  {
-   "date": "2026-12-06",
-   "title": "Publicar juegos físicos en Switch 2 cuesta más del doble que en PS5 y Xbox",
-   "summary": "Nuevas cifras revelan que producir un juego en formato físico para Nintendo Switch 2 supera en más del doble el costo de hacerlo en PS5 o Xbox. Este sobrecosto explica por qué cada vez más editoras optan por las polémicas Game-Key Cards, cartuchos que no incluyen el juego completo.",
-   "link": "https://www.3djuegos.com/nintendo-switch/noticias/publicar-juego-fisico-nintendo-switch-2-puede-costar-doble-que-ps5-xbox-cifras-ayudan-a-entender-auge-game-key-cards",
-   "source": "3DJuegos",
-   "categoria": "CONSOLAS",
-   "slug": "2026-12-06-publicar-juegos-fisicos-en-switch-2-cuesta-mas-del-doble-que-en-ps5-y"
   }
  ],
  "freebies": [
