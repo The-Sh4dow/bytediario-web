@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-12T13:00-04:00",
+ "updated": "2026-12-12T19:00-04:00",
  "items": [
+  {
+   "date": "2026-12-12",
+   "title": "Seagate agota su producción de discos duros de 2027 y sigue subiendo precios",
+   "summary": "Seagate ya ha comprometido toda la capacidad de discos duros (HDD) que espera fabricar durante los próximos cuatro trimestres. A pesar de tener el suministro vendido, la compañía continúa ofreciendo producción adicional a precios más altos para medir hasta dónde están dispuestos a pagar los clientes.",
+   "link": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
+   "source": "Tom's Hardware",
+   "categoria": "PC",
+   "slug": "2026-12-12-seagate-agota-su-produccion-de-discos-duros-de-2027-y-sigue-subiendo-p"
+  },
   {
    "date": "2026-12-12",
    "title": "Se filtra en Geekbench el primer procesador Intel con caché L3 masiva para juegos",
@@ -261,15 +270,6 @@
    "source": "Vandal",
    "categoria": "JUEGOS",
    "slug": "2026-12-07-blizzard-descarta-la-blizzcon-en-2027-y-fija-su-regreso-para-noviembre"
-  },
-  {
-   "date": "2026-12-07",
-   "title": "The New York Times compra Letterboxd por 330 millones de dólares",
-   "summary": "The New York Times ha anunciado la adquisición de la popular plataforma social Letterboxd por 330 millones de dólares. La compañía aseguró que el servicio mantendrá su acceso gratuito y las opciones de suscripción actuales.",
-   "link": "https://www.theverge.com/entertainment/1051175/new-york-times-letterboxd-acquisition",
-   "source": "The Verge",
-   "categoria": "TECH",
-   "slug": "2026-12-07-the-new-york-times-compra-letterboxd-por-330-millones-de-dolares"
   }
  ],
  "freebies": [
