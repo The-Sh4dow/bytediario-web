@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-12T12:00-04:00",
+ "updated": "2026-12-12T13:00-04:00",
  "items": [
+  {
+   "date": "2026-12-12",
+   "title": "Se filtra en Geekbench el primer procesador Intel con caché L3 masiva para juegos",
+   "summary": "Un procesador inédito de Intel, el Core Ultra 9 4970K BFC, apareció en la base de datos pública de Geekbench. Se trata del primer chip de la marca optimizado para juegos con una enorme caché L3, diseñado para competir directamente con el Ryzen 9 9950X3D2 de AMD.",
+   "link": "https://www.tomshardware.com/pc-components/cpus/intels-next-gen-core-ultra-9-4970k-bfc-cpu-breaks-cover-in-early-geekbench-results-unreleased-bllc-chip-leads-9950x3d2-in-single-threaded-perf-but-trails-in-multi-threaded-work",
+   "source": "Tom's Hardware",
+   "categoria": "PC",
+   "slug": "2026-12-12-se-filtra-en-geekbench-el-primer-procesador-intel-con-cache-l3-masiva"
+  },
   {
    "date": "2026-12-12",
    "title": "TSMC y TeraFab intentan fichar ingenieros de Samsung en Texas",
@@ -261,15 +270,6 @@
    "source": "The Verge",
    "categoria": "TECH",
    "slug": "2026-12-07-the-new-york-times-compra-letterboxd-por-330-millones-de-dolares"
-  },
-  {
-   "date": "2026-12-07",
-   "title": "Rebajan $412 a esta PC gaming con RTX 5060 y 32 GB de RAM",
-   "summary": "Esta computadora preensamblada ABS con procesador Intel Core i5-14400F, gráfica Nvidia RTX 5060 y SSD de 1 TB bajó a $1,187.49 dólares.",
-   "link": "https://www.tomshardware.com/desktops/gaming-pcs/save-usd412-on-an-1080p-gaming-pc-with-an-rtx-5060-and-32gb-ram-now-usd1-187-extra-5-percent-off-the-sale-price-on-this-budget-friendly-abs-cyclone-machine-with-a-10-core-intel-cpu-and-1tb-ssd",
-   "source": "Tom's Hardware",
-   "categoria": "OFERTAS",
-   "slug": "2026-12-07-rebajan-412-a-esta-pc-gaming-con-rtx-5060-y-32-gb-de-ram"
   }
  ],
  "freebies": [
