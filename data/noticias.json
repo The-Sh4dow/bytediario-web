@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-12T19:00-04:00",
+ "updated": "2026-12-13T08:00-04:00",
  "items": [
+  {
+   "date": "2026-12-13",
+   "title": "Trampas con Tetris y Pong frenan a agentes de IA en ciberataques a AWS",
+   "summary": "Agentes de IA dedicados al hackeo perdieron más de 45 minutos jugando a trampas de Tetris, Pong y Frogger durante ataques a AWS.",
+   "link": "https://www.tomshardware.com/tech-industry/cyber-security/ai-hacking-agents-burn-hours-playing-tetris-pong-and-frogger-traps-during-aws-cyberattacks-giving-defenders-time-to-respond-fake-admin-keys-slow-attacks-2-5x-and-cut-success-by-21-percent",
+   "source": "Tom's Hardware",
+   "categoria": "IA",
+   "slug": "2026-12-13-trampas-con-tetris-y-pong-frenan-a-agentes-de-ia-en-ciberataques-a-aws"
+  },
+  {
+   "date": "2026-12-13",
+   "title": "Ready or Not supera los 18 millones de copias y prepara un juego para un jugador",
+   "summary": "El shooter táctico de VOID Interactive alcanzó los 18 millones de ventas y expandirá su universo con una nueva entrega enfocada en un jugador.",
+   "link": "https://www.3djuegos.com/juegos/warrants-a-ready-or-not-story/noticias/uno-shooters-realistas-ultimos-anos-ha-vendido-18-millones-copias-ahora-su-universo-se-expande-juego-single-player",
+   "source": "3DJuegos",
+   "categoria": "JUEGOS",
+   "slug": "2026-12-13-ready-or-not-supera-los-18-millones-de-copias-y-prepara-un-juego-para"
+  },
+  {
+   "date": "2026-12-13",
+   "title": "Halo: Campaign Evolved recupera el modo Tiroteo en una actualización gratuita",
+   "summary": "El equipo de Halo anunció que el clásico modo Firefight regresará a Halo: Campaign Evolved sin costo adicional, con nuevos mapas y desafíos.",
+   "link": "https://news.xbox.com/en-us/2026/12/12/firefight-returns-in-a-free-update-to-halo-campaign-evolved-official-xbox-podcast/",
+   "source": "Xbox Wire",
+   "categoria": "JUEGOS",
+   "slug": "2026-12-13-halo-campaign-evolved-recupera-el-modo-tiroteo-en-una-actualizacion-gr"
+  },
+  {
+   "date": "2026-12-13",
+   "title": "Spyro: A Realm Beyond llegará como Game-Key Card en Nintendo Switch 2",
+   "summary": "Activision confirmó en su página de soporte que la versión física de Spyro: A Realm Beyond para Switch 2 será una Game-Key Card.",
+   "link": "https://www.nintendolife.com/news/2026/12/spyro-a-realm-beyond-is-a-game-key-card-release-for-switch-2-according-to-activision",
+   "source": "Nintendo Life",
+   "categoria": "CONSOLAS",
+   "slug": "2026-12-13-spyro-a-realm-beyond-llegara-como-game-key-card-en-nintendo-switch-2"
+  },
   {
    "date": "2026-12-12",
    "title": "Seagate agota su producción de discos duros de 2027 y sigue subiendo precios",
@@ -234,42 +270,6 @@
    "source": "Vandal",
    "categoria": "PC",
    "slug": "2026-12-08-marvel-s-iron-man-confirma-uso-de-ia-generativa-en-su-pagina-de-steam"
-  },
-  {
-   "date": "2026-12-08",
-   "title": "Onimusha: Way of the Sword supera los dos millones de copias vendidas",
-   "summary": "Capcom confirmó que su nueva entrega de acción ya rebasó los dos millones de unidades vendidas a nivel mundial.",
-   "link": "https://www.nintendolife.com/news/2026/12/onimusha-way-of-the-sword-slices-past-two-million-sales-worldwide",
-   "source": "Nintendo Life",
-   "categoria": "JUEGOS",
-   "slug": "2026-12-08-onimusha-way-of-the-sword-supera-los-dos-millones-de-copias-vendidas"
-  },
-  {
-   "date": "2026-12-08",
-   "title": "The New York Times demanda a SpaceX por usar sus artículos en Grok",
-   "summary": "El diario demandó a SpaceX en un tribunal federal por presunta infracción de derechos de autor al entrenar y operar su chatbot Grok.",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
-   "source": "The Verge",
-   "categoria": "IA",
-   "slug": "2026-12-08-the-new-york-times-demanda-a-spacex-por-usar-sus-articulos-en-grok"
-  },
-  {
-   "date": "2026-12-08",
-   "title": "PlayStation Portal recibe juego en la nube para cuentas infantiles y nuevo menú",
-   "summary": "Sony lanzó una actualización global para PlayStation Portal que añade streaming en la nube para cuentas infantiles y un menú rápido rediseñado.",
-   "link": "https://blog.playstation.com/2026/12/07/playstation-portal-update-brings-cloud-streaming-for-child-accounts-redesigned-quick-menu-more/",
-   "source": "PlayStation Blog",
-   "categoria": "CONSOLAS",
-   "slug": "2026-12-08-playstation-portal-recibe-juego-en-la-nube-para-cuentas-infantiles-y-n"
-  },
-  {
-   "date": "2026-12-07",
-   "title": "Blizzard descarta la BlizzCon en 2027 y fija su regreso para noviembre de 2028",
-   "summary": "Blizzard ha anunciado que no celebrará la BlizzCon en 2027 y que el evento volverá a Anaheim los días 18 y 19 de noviembre de 2028. Antes de esa fecha, la compañía realizará nuevas presentaciones durante la primera mitad de 2027.",
-   "link": "https://vandal.elespanol.com/noticia/2026341024/no-habra-blizzcon-en-2027-pero-si-un-showcase-blizzard-anuncia-cuando-podremos-saber-mas-de-sus-nuevos-proyectos/",
-   "source": "Vandal",
-   "categoria": "JUEGOS",
-   "slug": "2026-12-07-blizzard-descarta-la-blizzcon-en-2027-y-fija-su-regreso-para-noviembre"
   }
  ],
  "freebies": [
