@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-13T10:00-04:00",
+ "updated": "2026-12-13T13:00-04:00",
  "items": [
+  {
+   "date": "2026-12-13",
+   "title": "YouTube abrirá una sección dedicada a los audiolibros para competir con Spotify",
+   "summary": "YouTube lanzará una sección dedicada íntegramente a los audiolibros para seguir compitiendo con Spotify. La decisión llega tras comprobarse que el 45% de los oyentes de audiolibros en Estados Unidos escuchó copias gratuitas en la plataforma durante el último año.",
+   "link": "https://www.xataka.com/literatura-comics-y-juegos/youtube-da-salto-su-eterna-persecucion-spotify-unico-espacio-que-le-quedaba-cubrir-audiolibros",
+   "source": "Xataka",
+   "categoria": "TECH",
+   "slug": "2026-12-13-youtube-abrira-una-seccion-dedicada-a-los-audiolibros-para-competir-co"
+  },
   {
    "date": "2026-12-13",
    "title": "Trampas con Tetris y Pong frenan a agentes de IA en ciberataques a AWS",
@@ -261,15 +270,6 @@
    "source": "Xbox Wire",
    "categoria": "JUEGOS",
    "slug": "2026-12-08-dune-llega-a-helldivers-2-en-una-nueva-colaboracion-oficial"
-  },
-  {
-   "date": "2026-12-08",
-   "title": "Marvel's Iron Man confirma uso de IA generativa en su página de Steam",
-   "summary": "La ficha oficial del juego en Steam incluye un aviso que confirma que Electronic Arts utilizó IA generativa durante su desarrollo.",
-   "link": "https://vandal.elespanol.com/noticia/2026342011/marvels-iron-man-ha-usado-ia-generativa-en-su-desarrollo-confirma-su-pagina-oficial-de-steam/",
-   "source": "Vandal",
-   "categoria": "PC",
-   "slug": "2026-12-08-marvel-s-iron-man-confirma-uso-de-ia-generativa-en-su-pagina-de-steam"
   }
  ],
  "freebies": [
