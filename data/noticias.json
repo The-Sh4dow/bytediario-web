@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-14T13:01-04:00",
+ "updated": "2026-12-14T19:00-04:00",
  "items": [
+  {
+   "date": "2026-12-14",
+   "title": "Apple lanza iOS 27.3 con nuevas funciones para Siri AI",
+   "summary": "Apple ha publicado la actualización iOS 27.3 para iPhone, ampliando las capacidades de Siri AI. El paquete también incluye mejoras en aplicaciones clave del sistema como Safari, Salud y Apple TV.",
+   "link": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+   "source": "The Verge",
+   "categoria": "MOVILES",
+   "slug": "2026-12-14-apple-lanza-ios-27-3-con-nuevas-funciones-para-siri-ai"
+  },
   {
    "date": "2026-12-14",
    "title": "Sapphire Japón advierte otra subida de precios en tarjetas AMD Radeon",
@@ -261,15 +270,6 @@
    "source": "Tom's Hardware",
    "categoria": "PC",
    "slug": "2026-12-09-los-precios-de-los-ssd-podrian-bajar-tras-una-caida-del-20-en-la-memor"
-  },
-  {
-   "date": "2026-12-09",
-   "title": "Astro Bot y Mass Effect Legendary Edition llegan a PS Plus en diciembre",
-   "summary": "Sony anunció el catálogo de juegos de PlayStation Plus para diciembre. Destacan Astro Bot, Mass Effect Legendary Edition y Dynasty Warriors: Origins, entre otros títulos disponibles para los suscriptores.",
-   "link": "https://blog.playstation.com/2026/12/09/playstation-plus-game-catalog-for-december-astro-bot-mass-effect-legendary-edition-dynasty-warriors-origins-and-more/",
-   "source": "PlayStation Blog",
-   "categoria": "CONSOLAS",
-   "slug": "2026-12-09-astro-bot-y-mass-effect-legendary-edition-llegan-a-ps-plus-en-diciembr"
   }
  ],
  "freebies": [
