@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-15T13:02-04:00",
+ "updated": "2026-12-15T19:00-04:00",
  "items": [
+  {
+   "date": "2026-12-15",
+   "title": "The Witcher 4 tendrá dos regiones de mundo abierto, confirma CD Projekt RED",
+   "summary": "CD Projekt RED anunció que en The Witcher 4 los jugadores explorarán dos mundos abiertos distintos en la piel de Ciri: Cintra, su tierra natal, y Kovir. El estudio confirmó así la estructura geográfica principal de su próximo juego de rol.",
+   "link": "https://vandal.elespanol.com/noticia/2026349020/the-witcher-4-tendra-dos-regiones-de-mundo-abierto-anuncia-cd-projekt-red/",
+   "source": "Vandal",
+   "categoria": "JUEGOS",
+   "slug": "2026-12-15-the-witcher-4-tendra-dos-regiones-de-mundo-abierto-confirma-cd-projekt"
+  },
   {
    "date": "2026-12-15",
    "title": "Nintendo anuncia un Direct enfocado en Metroid Ravenous para enero",
@@ -261,15 +270,6 @@
    "source": "Nintendo Life",
    "categoria": "JUEGOS",
    "slug": "2026-12-11-grand-theft-auto-6-gana-el-goty-2026-en-the-game-awards"
-  },
-  {
-   "date": "2026-12-10",
-   "title": "BioShock: Legacy Collection recibe mejora gratuita sorpresa en Switch 2",
-   "summary": "BioShock: The Collection ha recibido una actualización sorpresa en Nintendo Switch que renombra el recopilatorio a BioShock: Legacy Collection y añade mejoras para Switch 2. Los tres juegos incluidos también estrenan nuevos nombres en esta edición.",
-   "link": "https://www.nintendolife.com/news/2026/12/bioshock-collection-receives-surprise-update-now-enhanced-on-switch-2",
-   "source": "Nintendo Life",
-   "categoria": "JUEGOS",
-   "slug": "2026-12-10-bioshock-legacy-collection-recibe-mejora-gratuita-sorpresa-en-switch-2"
   }
  ],
  "freebies": [
@@ -316,6 +316,24 @@
  ],
  "security": [
   {
+   "cve": "CVE-2026-142119",
+   "vendor": "ONLYOFFICE",
+   "product": "Workspace",
+   "summary": "Afecta a ONLYOFFICE Workspace en Linux y permite a un atacante remoto ejecutar comandos arbitrarios sin necesidad de iniciar sesión.",
+   "added": "2026-12-15",
+   "ransomware": false,
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-142119"
+  },
+  {
+   "cve": "CVE-2026-123903",
+   "vendor": "Broadcom",
+   "product": "VMware vCenter Server",
+   "summary": "Afecta a Broadcom VMware vCenter Server y permite a un atacante remoto saltarse la autenticación para crear cuentas de administrador y acceder a datos sensibles.",
+   "added": "2026-12-15",
+   "ransomware": false,
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903"
+  },
+  {
    "cve": "CVE-2026-140097",
    "vendor": "Vite",
    "product": "Vite",
@@ -332,24 +350,6 @@
    "added": "2026-12-10",
    "ransomware": false,
    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577"
-  },
-  {
-   "cve": "CVE-2026-136858",
-   "vendor": "JetBrains",
-   "product": "TeamCity",
-   "summary": "Afecta a JetBrains TeamCity On-Premises, permitiendo a un atacante suplantar agentes de compilación para robar secretos y alterar resultados.",
-   "added": "2026-12-10",
-   "ransomware": false,
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-136858"
-  },
-  {
-   "cve": "CVE-2026-105519",
-   "vendor": "Microsoft",
-   "product": "Windows",
-   "summary": "Una falla en Microsoft Windows (IIS) permite a un atacante remoto ejecutar código sin iniciar sesión en aplicaciones web con cierta configuración de ASP.NET.",
-   "added": "2026-12-10",
-   "ransomware": false,
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519"
   }
  ]
 }
