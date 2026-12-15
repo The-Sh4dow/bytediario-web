@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-14T19:00-04:00",
+ "updated": "2026-12-15T08:00-04:00",
  "items": [
+  {
+   "date": "2026-12-15",
+   "title": "Nvidia suspende envíos de chips de IA a China y cancela servidores",
+   "summary": "La empresa detuvo los envíos de modelos L20, RTX Pro 5000 y RTX Pro 6000D a China, y canceló sus servidores RTX Pro 5500.",
+   "link": "https://www.tomshardware.com/tech-industry/policy/nvidia-suspends-china-shipments-of-ai-chips-permitted-under-us-export-rules-cancels-planned-rtx-pro-5500-servers-move-comes-amid-heightened-scrutiny-on-firms-china-business",
+   "source": "Tom's Hardware",
+   "categoria": "TECH",
+   "slug": "2026-12-15-nvidia-suspende-envios-de-chips-de-ia-a-china-y-cancela-servidores"
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Nintendo endurece las normas de la eShop contra juegos clónicos",
+   "summary": "La compañía actualizó sus políticas de publicación digital para frenar la avalancha de shovelware y títulos copiados generados con inteligencia artificial.",
+   "link": "https://vandal.elespanol.com/noticia/2026349008/nintendo-actualiza-sus-normas-sobre-publicacion-en-la-eshop-para-luchar-contra-el-shovelware-y-los-juegos-clonicos/",
+   "source": "Vandal",
+   "categoria": "CONSOLAS",
+   "slug": "2026-12-15-nintendo-endurece-las-normas-de-la-eshop-contra-juegos-clonicos"
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Hollow Knight: Silksong lanza el parche 1.1.33404 en PC",
+   "summary": "Team Cherry publicó una nueva actualización de correcciones para la versión de PC tras el lanzamiento del contenido gratuito Sea of Sorrow.",
+   "link": "https://www.nintendolife.com/news/2026/12/hollow-knight-silksong-update-announced-here-are-the-patch-notes",
+   "source": "Nintendo Life",
+   "categoria": "JUEGOS",
+   "slug": "2026-12-15-hollow-knight-silksong-lanza-el-parche-1-1-33404-en-pc"
+  },
+  {
+   "date": "2026-12-15",
+   "title": "PS Plus Extra y Premium suman 9 juegos, incluido Astro Bot",
+   "summary": "Los suscriptores de PlayStation Plus Extra y Premium ya pueden descargar los nuevos títulos de diciembre, encabezados por Astro Bot y Mass Effect Legendary Edition.",
+   "link": "https://vandal.elespanol.com/noticia/2026349009/ya-disponibles-para-descargar-los-9-juegos-de-playstation-plus-extra-y-premium-que-incluyen-astro-bot/",
+   "source": "Vandal",
+   "categoria": "CONSOLAS",
+   "slug": "2026-12-15-ps-plus-extra-y-premium-suman-9-juegos-incluido-astro-bot"
+  },
   {
    "date": "2026-12-14",
    "title": "Apple lanza iOS 27.3 con nuevas funciones para Siri AI",
@@ -234,42 +270,6 @@
    "source": "Vandal",
    "categoria": "JUEGOS",
    "slug": "2026-12-10-the-duskbloods-exclusivo-de-switch-2-recibe-clasificacion"
-  },
-  {
-   "date": "2026-12-10",
-   "title": "Minecraft ya permite usar los Joy-Con 2 como ratón en Switch 2",
-   "summary": "Una nueva actualización gratuita añade esta función única y amplía el almacenamiento de los mundos.",
-   "link": "https://vandal.elespanol.com/noticia/2026344023/minecraft-recibe-por-fin-la-funcion-mas-deseada-en-switch-2-y-aprovecha-una-caracteristica-unica-de-la-consola/",
-   "source": "Vandal",
-   "categoria": "CONSOLAS",
-   "slug": "2026-12-10-minecraft-ya-permite-usar-los-joy-con-2-como-raton-en-switch-2"
-  },
-  {
-   "date": "2026-12-10",
-   "title": "Nvidia lanza oficialmente la tecnología Reflex 2",
-   "summary": "Nvidia estrena su nueva tecnología de reducción de latencia en tarjetas gráficas GeForce RTX.",
-   "link": "https://www.theverge.com/news/1052753/nvidia-reflex-2-release-date-the-finals",
-   "source": "The Verge",
-   "categoria": "PC",
-   "slug": "2026-12-10-nvidia-lanza-oficialmente-la-tecnologia-reflex-2"
-  },
-  {
-   "date": "2026-12-10",
-   "title": "Un error de Xbox filtra por fin el remake de Star Wars KOTOR",
-   "summary": "Microsoft desvela por error las primeras imágenes del esperado remake de KOTOR tras cinco años de silencio.",
-   "link": "https://www.3djuegos.com/juegos/star-wars-kotor-remake/noticias/1-918-dias-despues-error-xbox-nos-ha-permitido-ver-al-fin-remake-star-wars-kotor-uno-mejores-rpg-historia",
-   "source": "3DJuegos",
-   "categoria": "JUEGOS",
-   "slug": "2026-12-10-un-error-de-xbox-filtra-por-fin-el-remake-de-star-wars-kotor"
-  },
-  {
-   "date": "2026-12-09",
-   "title": "Los precios de los SSD podrían bajar tras una caída del 20% en la memoria flash",
-   "summary": "Los precios en el mercado mayorista de memoria flash NAND han sufrido una caída sostenida que superó el 20% esta semana para obleas TLC de 512 Gb, según datos de TrendForce. Este descenso responde a una menor demanda en el sector.",
-   "link": "https://www.tomshardware.com/pc-components/ssds/ssd-pricing-relief-could-be-coming-as-flash-pricing-plummets-more-than-20-percent-in-spot-market-as-demand-weakens-ddr5-memory-spot-prices-also-slip-by-just-over-4-percent",
-   "source": "Tom's Hardware",
-   "categoria": "PC",
-   "slug": "2026-12-09-los-precios-de-los-ssd-podrian-bajar-tras-una-caida-del-20-en-la-memor"
   }
  ],
  "freebies": [
@@ -288,22 +288,6 @@
    "end_iso": "",
    "worth": "$9.99",
    "image": "https://www.gamerpower.com/offers/1b/6a59119a8eb8d.jpg"
-  },
-  {
-   "title": "Julai",
-   "link": "https://www.gamerpower.com/open/julai-epic-games-giveaway",
-   "platforms": "PC, Epic Games Store",
-   "end_iso": "2026-12-14",
-   "worth": "$8.99",
-   "image": "https://www.gamerpower.com/offers/1b/6b16dd6860538.jpg"
-  },
-  {
-   "title": "Zi",
-   "link": "https://www.gamerpower.com/open/zi-epic-games-giveaway",
-   "platforms": "PC, Epic Games Store",
-   "end_iso": "2026-12-14",
-   "worth": "$8.99",
-   "image": "https://www.gamerpower.com/offers/1b/6b16def33d391.jpg"
   },
   {
    "title": "Letter Quest: Grimm's Journey Remastered Steam Key",
@@ -328,6 +312,14 @@
    "end_iso": "2027-01-09",
    "worth": "$4.99",
    "image": "https://www.gamerpower.com/offers/1b/6b1a077733ee3.jpg"
+  },
+  {
+   "title": "Bunnyhop",
+   "link": "https://www.gamerpower.com/open/bunnyhop-epic-games-giveaway",
+   "platforms": "PC, Epic Games Store",
+   "end_iso": "2026-12-31",
+   "worth": "$4.99",
+   "image": "https://www.gamerpower.com/offers/1b/6b207153c5fa5.jpg"
   }
  ],
  "security": [
