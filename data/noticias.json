@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-16T13:01-04:00",
+ "updated": "2026-12-16T19:02-04:00",
  "items": [
+  {
+   "date": "2026-12-16",
+   "title": "Squadron 42, la campaña de Star Citizen, confirma su fecha de lanzamiento",
+   "summary": "Tras más de una década en desarrollo, Cloud Imperium Games anunció oficialmente que Squadron 42 se lanzará el 30 de junio de 2027 en PC. El título funcionará como la esperada aventura de ciencia ficción para un jugador dentro del universo de Star Citizen.",
+   "link": "https://www.gamespot.com/articles/ill-believe-it-when-i-see-it-star-citizen-squadron-42-mode-is-officially-out-next-year-june/",
+   "source": "GameSpot",
+   "categoria": "JUEGOS",
+   "slug": "2026-12-16-squadron-42-la-campana-de-star-citizen-confirma-su-fecha-de-lanzamient"
+  },
   {
    "date": "2026-12-16",
    "title": "Electronic Arts se integrará en Savvy Entertainment tras su compra por Arabia Saudí",
@@ -261,15 +270,6 @@
    "source": "Xataka",
    "categoria": "MOVILES",
    "slug": "2026-12-12-whatsapp-estrena-una-alerta-para-avisar-sobre-mensajes-de-estafas"
-  },
-  {
-   "date": "2026-12-11",
-   "title": "Ya está disponible Sea of Sorrow, la expansión gratuita de Hollow Knight: Silksong",
-   "summary": "Team Cherry ha lanzado Sea of Sorrow, la primera gran expansión gratuita para Hollow Knight: Silksong. Esta actualización lleva a Hornet a explorar un océano repleto de nuevas zonas, jefes, personajes y secretos.",
-   "link": "https://vandal.elespanol.com/noticia/2026345058/ya-esta-disponible-sea-of-sorrow-la-gran-expansion-gratuita-de-hollow-knight-silksong-novedades-y-como-acceder/",
-   "source": "Vandal",
-   "categoria": "JUEGOS",
-   "slug": "2026-12-11-ya-esta-disponible-sea-of-sorrow-la-expansion-gratuita-de-hollow-knigh"
   }
  ],
  "freebies": [
@@ -324,40 +324,40 @@
  ],
  "security": [
   {
-   "cve": "CVE-2026-142119",
-   "vendor": "ONLYOFFICE",
-   "product": "Workspace",
-   "summary": "Afecta a ONLYOFFICE Workspace en Linux y permite a un atacante remoto ejecutar comandos arbitrarios sin necesidad de iniciar sesión.",
-   "added": "2026-12-15",
+   "cve": "CVE-2026-86934",
+   "vendor": "Claris",
+   "product": "FileMaker Server",
+   "summary": "En Claris FileMaker Server, permite a un atacante saltarse la autorización y acceder a la interfaz de publicación web XML aunque esté desactivada.",
+   "added": "2026-12-16",
    "ransomware": false,
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-142119"
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-86934"
   },
   {
-   "cve": "CVE-2026-123903",
-   "vendor": "Broadcom",
-   "product": "VMware vCenter Server",
-   "summary": "Afecta a Broadcom VMware vCenter Server y permite a un atacante remoto saltarse la autenticación para crear cuentas de administrador y acceder a datos sensibles.",
-   "added": "2026-12-15",
+   "cve": "CVE-2026-58073",
+   "vendor": "Veeam",
+   "product": "Service Provider Console",
+   "summary": "En Veeam Service Provider Console, permite a un atacante sin autenticar hacerse pasar por un agente gestionado y obtener sus credenciales.",
+   "added": "2026-12-16",
    "ransomware": false,
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903"
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-58073"
   },
   {
-   "cve": "CVE-2026-140097",
-   "vendor": "Vite",
-   "product": "Vite",
-   "summary": "Una vulnerabilidad en Vite permite a un atacante remoto sin autenticación inyectar y ejecutar código arbitrario en el sistema afectado.",
-   "added": "2026-12-11",
+   "cve": "CVE-2026-58072",
+   "vendor": "Veeam",
+   "product": "Service Provider Console",
+   "summary": "En Veeam Service Provider Console, permite a un atacante escribir archivos arbitrarios en el servidor de gestión y potencialmente ejecutar código de forma remota.",
+   "added": "2026-12-16",
    "ransomware": false,
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097"
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-58072"
   },
   {
-   "cve": "CVE-2026-147577",
-   "vendor": "Fortinet",
-   "product": "FortiAnalyzer and FortiManager",
-   "summary": "Afecta a Fortinet FortiAnalyzer y FortiManager, permitiendo a un atacante ejecutar comandos administrativos de forma remota sin autenticación.",
-   "added": "2026-12-10",
+   "cve": "CVE-2026-41225",
+   "vendor": "F5",
+   "product": "BIG-IP",
+   "summary": "En F5 BIG-IP, permite a un atacante autenticado con rol de Manager crear configuraciones para ejecutar comandos arbitrarios mediante la API iControl REST.",
+   "added": "2026-12-16",
    "ransomware": false,
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577"
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-41225"
   }
  ]
 }
