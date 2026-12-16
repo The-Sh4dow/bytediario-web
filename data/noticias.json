@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-15T19:00-04:00",
+ "updated": "2026-12-16T08:00-04:00",
  "items": [
+  {
+   "date": "2026-12-16",
+   "title": "LG revelará en el CES 2027 su nuevo televisor Micro RGB con luz azul cielo",
+   "summary": "El modelo de 116 pulgadas integrará una fuente de luz cian junto a los LED tradicionales rojo, verde y azul.",
+   "link": "https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027",
+   "source": "The Verge",
+   "categoria": "TECH",
+   "slug": "2026-12-16-lg-revelara-en-el-ces-2027-su-nuevo-televisor-micro-rgb-con-luz-azul-c"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Steam ya tiene disponible tu resumen anual de juego de 2026",
+   "summary": "La plataforma de Valve ha activado su tradicional repaso personalizado con las estadísticas de juego de los últimos doce meses.",
+   "link": "https://www.3djuegos.com/pc/noticias/steam-tiene-listo-tu-resumen-ano-sus-estadisticas-revelan-incomoda-realidad-que-desarrolladores-videojuegos-deben-afrontar",
+   "source": "3DJuegos",
+   "categoria": "PC",
+   "slug": "2026-12-16-steam-ya-tiene-disponible-tu-resumen-anual-de-juego-de-2026"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Ubisoft ficha al exjefe de Total War para liderar Rayman y Prince of Persia",
+   "summary": "Roger Collum asumirá el mando de la división creativa encargada de las sagas Rayman, Prince of Persia y Beyond Good and Evil.",
+   "link": "https://vandal.elespanol.com/noticia/2026350011/ubisoft-ficha-al-exjefe-de-total-war-para-liderar-rayman-prince-of-persia-o-beyond-good-and-evil/",
+   "source": "Vandal",
+   "categoria": "JUEGOS",
+   "slug": "2026-12-16-ubisoft-ficha-al-exjefe-de-total-war-para-liderar-rayman-y-prince-of-p"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Fabricantes de móviles reciclan RAM usada para abaratar más de 50 millones de teléfonos",
+   "summary": "Algunas marcas están extrayendo chips de memoria de dispositivos desechados para integrarlos en nuevos teléfonos inteligentes previstos para 2027.",
+   "link": "https://www.tomshardware.com/pc-components/dram/smartphone-makers-are-melting-used-ram-off-discarded-devices-to-build-over-50-million-new-phones-in-2027-reballed-memory-surges-150-percent-to-cover-4-9-percent-of-global-shipments",
+   "source": "Tom's Hardware",
+   "categoria": "MOVILES",
+   "slug": "2026-12-16-fabricantes-de-moviles-reciclan-ram-usada-para-abaratar-mas-de-50-mill"
+  },
   {
    "date": "2026-12-15",
    "title": "The Witcher 4 tendrá dos regiones de mundo abierto, confirma CD Projekt RED",
@@ -234,42 +270,6 @@
    "source": "Tom's Hardware",
    "categoria": "PC",
    "slug": "2026-12-11-discord-se-reconstruye-en-rust-para-reducir-su-consumo-en-pc"
-  },
-  {
-   "date": "2026-12-11",
-   "title": "Samsung usará procesadores Amlogic en sus próximos televisores",
-   "summary": "La compañía surcoreana recurrirá por primera vez a chips de la firma china Amlogic en lugar de fabricar sus propios procesadores.",
-   "link": "https://www.xataka.com/televisores/samsung-ha-dado-paso-inedito-hardware-sus-televisores-montar-procesadores-amlogic-que-no-fabrican-ellos",
-   "source": "Xataka",
-   "categoria": "TECH",
-   "slug": "2026-12-11-samsung-usara-procesadores-amlogic-en-sus-proximos-televisores"
-  },
-  {
-   "date": "2026-12-11",
-   "title": "El remake de The Simpsons: Hit & Run conservará su doblaje latino",
-   "summary": "La ficha de Steam del juego confirma que la versión remasterizada mantendrá las voces originales en español de Hispanoamérica y España.",
-   "link": "https://vandal.elespanol.com/noticia/2026345033/se-confirma-el-remake-de-the-simpsons-hit-and-run-mantendra-los-doblajes-al-espanol-de-espana-e-hispanoamerica/",
-   "source": "Vandal",
-   "categoria": "PC",
-   "slug": "2026-12-11-el-remake-de-the-simpsons-hit-run-conservara-su-doblaje-latino"
-  },
-  {
-   "date": "2026-12-11",
-   "title": "God of War Laufey llegará el 20 de mayo de 2027",
-   "summary": "PlayStation presentó un nuevo tráiler de historia centrado en Faye y confirmó la fecha de lanzamiento oficial del juego.",
-   "link": "https://blog.playstation.com/2026/12/10/god-of-war-laufeys-new-story-trailer-showcases-fayes-deadly-magic/",
-   "source": "PlayStation Blog",
-   "categoria": "CONSOLAS",
-   "slug": "2026-12-11-god-of-war-laufey-llegara-el-20-de-mayo-de-2027"
-  },
-  {
-   "date": "2026-12-11",
-   "title": "Grand Theft Auto 6 gana el GOTY 2026 en The Game Awards",
-   "summary": "El esperado título de Rockstar Games fue coronado como el Juego del Año durante la gala de The Game Awards 2026.",
-   "link": "https://www.nintendolife.com/news/2026/12/the-game-awards-goty-for-2026-is-grand-theft-auto-6",
-   "source": "Nintendo Life",
-   "categoria": "JUEGOS",
-   "slug": "2026-12-11-grand-theft-auto-6-gana-el-goty-2026-en-the-game-awards"
   }
  ],
  "freebies": [
@@ -288,6 +288,14 @@
    "end_iso": "",
    "worth": "$9.99",
    "image": "https://www.gamerpower.com/offers/1b/6a59119a8eb8d.jpg"
+  },
+  {
+   "title": "Courier of the Dead",
+   "link": "https://www.gamerpower.com/open/courier-of-the-dead-epic-games-giveaway",
+   "platforms": "PC, Epic Games Store",
+   "end_iso": "2027-01-03",
+   "worth": "$6.99",
+   "image": "https://www.gamerpower.com/offers/1b/6b21cfbee416f.jpg"
   },
   {
    "title": "Wondering Heart",
