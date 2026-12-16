@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-16T08:00-04:00",
+ "updated": "2026-12-16T13:01-04:00",
  "items": [
+  {
+   "date": "2026-12-16",
+   "title": "Electronic Arts se integrará en Savvy Entertainment tras su compra por Arabia Saudí",
+   "summary": "El Fondo Soberano de Arabia Saudí confirmó que Electronic Arts perderá su independencia y pasará a formar parte de un nuevo conglomerado llamado Savvy Entertainment. Este movimiento llega pocos meses después de que el fondo completara la adquisición de la editora estadounidense.",
+   "link": "https://www.3djuegos.com/juegos/ea-sports-fc-27/noticias/arabia-saudi-anuncia-cambios-electronic-arts-empresa-pierde-su-independencia-formara-parte-grupo-creado-gobierno-pais",
+   "source": "3DJuegos",
+   "categoria": "JUEGOS",
+   "slug": "2026-12-16-electronic-arts-se-integrara-en-savvy-entertainment-tras-su-compra-por"
+  },
   {
    "date": "2026-12-16",
    "title": "LG revelará en el CES 2027 su nuevo televisor Micro RGB con luz azul cielo",
@@ -261,15 +270,6 @@
    "source": "Vandal",
    "categoria": "JUEGOS",
    "slug": "2026-12-11-ya-esta-disponible-sea-of-sorrow-la-expansion-gratuita-de-hollow-knigh"
-  },
-  {
-   "date": "2026-12-11",
-   "title": "Discord se reconstruye en Rust para reducir su consumo en PC",
-   "summary": "Discord está siendo reconstruido por completo en el lenguaje Rust con el objetivo de reducir su impacto en los recursos del PC y mejorar el rendimiento en juegos. Actualmente, esta nueva versión ya se encuentra disponible en acceso anticipado para los suscriptores de Nitro.",
-   "link": "https://www.tomshardware.com/software/applications/discord-rebuilt-using-rust-to-reduce-impact-on-pc-resources-and-gaming-performance-early-access-program-up-to-10x-less-resource-intensive-using-less-ram-and-cpu",
-   "source": "Tom's Hardware",
-   "categoria": "PC",
-   "slug": "2026-12-11-discord-se-reconstruye-en-rust-para-reducir-su-consumo-en-pc"
   }
  ],
  "freebies": [
