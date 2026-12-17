@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-17T13:01-04:00",
+ "updated": "2026-12-17T19:03-04:00",
  "items": [
+  {
+   "date": "2026-12-17",
+   "title": "Sony confirma que no tiene prisa por lanzar la PlayStation 6",
+   "summary": "El CEO de Sony declaró que la PlayStation 5 está teniendo un rendimiento comercial muy sólido. Por esta razón, la compañía no planea apresurar el desarrollo ni el lanzamiento de su consola de próxima generación.",
+   "link": "https://www.gamespot.com/articles/sony-is-in-no-rush-for-ps6-as-it-says-ps5-is-doing-very-well/",
+   "source": "GameSpot",
+   "categoria": "CONSOLAS",
+   "slug": "2026-12-17-sony-confirma-que-no-tiene-prisa-por-lanzar-la-playstation-6"
+  },
   {
    "date": "2026-12-17",
    "title": "GTA VI logra el mayor lanzamiento de un videojuego en la historia de EE. UU.",
@@ -261,15 +270,6 @@
    "source": "Nintendo Life",
    "categoria": "CONSOLAS",
    "slug": "2026-12-13-spyro-a-realm-beyond-llegara-como-game-key-card-en-nintendo-switch-2"
-  },
-  {
-   "date": "2026-12-12",
-   "title": "Seagate agota su producción de discos duros de 2027 y sigue subiendo precios",
-   "summary": "Seagate ya ha comprometido toda la capacidad de discos duros (HDD) que espera fabricar durante los próximos cuatro trimestres. A pesar de tener el suministro vendido, la compañía continúa ofreciendo producción adicional a precios más altos para medir hasta dónde están dispuestos a pagar los clientes.",
-   "link": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
-   "source": "Tom's Hardware",
-   "categoria": "PC",
-   "slug": "2026-12-12-seagate-agota-su-produccion-de-discos-duros-de-2027-y-sigue-subiendo-p"
   }
  ],
  "freebies": [
@@ -298,6 +298,14 @@
    "image": "https://www.gamerpower.com/offers/1b/6b21cfbee416f.jpg"
   },
   {
+   "title": "The Dark Meadow",
+   "link": "https://www.gamerpower.com/open/the-dark-meadow-mobile-giveaway",
+   "platforms": "Epic Games Store, Android, iOS",
+   "end_iso": "2026-12-24",
+   "worth": "$5.99",
+   "image": "https://www.gamerpower.com/offers/1b/6b24205b9fe59.jpg"
+  },
+  {
    "title": "Wondering Heart",
    "link": "https://www.gamerpower.com/open/wondering-heart-epic-games-giveaway",
    "platforms": "PC, Epic Games Store",
@@ -324,6 +332,33 @@
  ],
  "security": [
   {
+   "cve": "CVE-2026-154269",
+   "vendor": "Drupal",
+   "product": "Core",
+   "summary": "Afecta a Drupal Core y permite a atacantes remotos sin autenticación acceder a información restringida a través del componente JSON:API.",
+   "added": "2026-12-17",
+   "ransomware": false,
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269"
+  },
+  {
+   "cve": "CVE-2026-151754",
+   "vendor": "Barracuda Networks",
+   "product": "Email Security Gateway (ESG)",
+   "summary": "Afecta a Barracuda Email Security Gateway y permite a atacantes ejecutar comandos arbitrarios en el sistema operativo con privilegios de root.",
+   "added": "2026-12-17",
+   "ransomware": false,
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754"
+  },
+  {
+   "cve": "CVE-2026-133146",
+   "vendor": "Ping Identity",
+   "product": "PingAM",
+   "summary": "Afecta a Ping Identity PingAM y permite a atacantes registrar nombres de usuario reservados para obtener acceso elevado temporal.",
+   "added": "2026-12-17",
+   "ransomware": false,
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146"
+  },
+  {
    "cve": "CVE-2026-86934",
    "vendor": "Claris",
    "product": "FileMaker Server",
@@ -331,33 +366,6 @@
    "added": "2026-12-16",
    "ransomware": false,
    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-86934"
-  },
-  {
-   "cve": "CVE-2026-58073",
-   "vendor": "Veeam",
-   "product": "Service Provider Console",
-   "summary": "En Veeam Service Provider Console, permite a un atacante sin autenticar hacerse pasar por un agente gestionado y obtener sus credenciales.",
-   "added": "2026-12-16",
-   "ransomware": false,
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-58073"
-  },
-  {
-   "cve": "CVE-2026-58072",
-   "vendor": "Veeam",
-   "product": "Service Provider Console",
-   "summary": "En Veeam Service Provider Console, permite a un atacante escribir archivos arbitrarios en el servidor de gestión y potencialmente ejecutar código de forma remota.",
-   "added": "2026-12-16",
-   "ransomware": false,
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-58072"
-  },
-  {
-   "cve": "CVE-2026-41225",
-   "vendor": "F5",
-   "product": "BIG-IP",
-   "summary": "En F5 BIG-IP, permite a un atacante autenticado con rol de Manager crear configuraciones para ejecutar comandos arbitrarios mediante la API iControl REST.",
-   "added": "2026-12-16",
-   "ransomware": false,
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-41225"
   }
  ]
 }
