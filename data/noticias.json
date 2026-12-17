@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-17T12:30-04:00",
+ "updated": "2026-12-17T13:01-04:00",
  "items": [
+  {
+   "date": "2026-12-17",
+   "title": "GTA VI logra el mayor lanzamiento de un videojuego en la historia de EE. UU.",
+   "summary": "Un mes después de su estreno, la firma de análisis Circana confirmó que Grand Theft Auto VI tuvo el mayor lanzamiento de un videojuego en la historia de Estados Unidos.",
+   "link": "https://www.theverge.com/entertainment/1058062/gta-6-launch-sales-numbers-us",
+   "source": "The Verge",
+   "categoria": "JUEGOS",
+   "slug": "2026-12-17-gta-vi-logra-el-mayor-lanzamiento-de-un-videojuego-en-la-historia-de-e"
+  },
   {
    "date": "2026-12-17",
    "title": "Alertan sobre anuncios en Instagram capaces de vulnerar iPhones sin interactuar",
@@ -261,26 +270,9 @@
    "source": "Tom's Hardware",
    "categoria": "PC",
    "slug": "2026-12-12-seagate-agota-su-produccion-de-discos-duros-de-2027-y-sigue-subiendo-p"
-  },
-  {
-   "date": "2026-12-12",
-   "title": "Se filtra en Geekbench el primer procesador Intel con caché L3 masiva para juegos",
-   "summary": "Un procesador inédito de Intel, el Core Ultra 9 4970K BFC, apareció en la base de datos pública de Geekbench. Se trata del primer chip de la marca optimizado para juegos con una enorme caché L3, diseñado para competir directamente con el Ryzen 9 9950X3D2 de AMD.",
-   "link": "https://www.tomshardware.com/pc-components/cpus/intels-next-gen-core-ultra-9-4970k-bfc-cpu-breaks-cover-in-early-geekbench-results-unreleased-bllc-chip-leads-9950x3d2-in-single-threaded-perf-but-trails-in-multi-threaded-work",
-   "source": "Tom's Hardware",
-   "categoria": "PC",
-   "slug": "2026-12-12-se-filtra-en-geekbench-el-primer-procesador-intel-con-cache-l3-masiva"
   }
  ],
  "freebies": [
-  {
-   "title": "Skull and Bones Deluxe Edition",
-   "link": "https://www.gamerpower.com/open/skull-and-bones-deluxe-edition-epic-games-giveaway",
-   "platforms": "PC, Epic Games Store",
-   "end_iso": "2026-12-17",
-   "worth": "$39.99",
-   "image": "https://www.gamerpower.com/offers/1b/6b1acda17369a.jpg"
-  },
   {
    "title": "My Time at Sandrock",
    "link": "https://www.gamerpower.com/open/my-time-at-sandrock-epic-games-giveaway",
