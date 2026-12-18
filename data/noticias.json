@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-18T13:05-04:00",
+ "updated": "2026-12-18T19:01-04:00",
  "items": [
+  {
+   "date": "2026-12-18",
+   "title": "Los creadores de Vampire Survivors lanzan Vampire Party gratis en Steam por tiempo limitado",
+   "summary": "Poncle, el estudio detrás de Vampire Survivors, estrenó por sorpresa Vampire Party en Steam. Se trata de un juego estilo fiesta con estética retro donde lanzas rocas a tus oponentes, disponible sin costo hasta el 20 de diciembre a las 11:00 a.m. ET.",
+   "link": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
+   "source": "The Verge",
+   "categoria": "JUEGOS",
+   "slug": "2026-12-18-los-creadores-de-vampire-survivors-lanzan-vampire-party-gratis-en-stea"
+  },
   {
    "date": "2026-12-18",
    "title": "Nintendo mostrará el primer avance de la película de Zelda este 22 de diciembre",
@@ -261,15 +270,6 @@
    "source": "3DJuegos",
    "categoria": "TECH",
    "slug": "2026-12-14-whatsapp-instagram-y-facebook-sufren-una-caida-mundial"
-  },
-  {
-   "date": "2026-12-13",
-   "title": "Path of Exile 2 ya está disponible gratis y arrasa en su lanzamiento en Steam",
-   "summary": "Tras dos años en acceso anticipado, Grinding Gear Games lanzó oficialmente Path of Exile 2 de forma gratuita. El ARPG, considerado el gran rival de Diablo 4, ha recibido nuevas clases, actos de campaña y contenido adicional, logrando cifras históricas de jugadores en Steam.",
-   "link": "https://www.3djuegos.com/juegos/path-of-exile-2/noticias/gran-rival-diablo-4-esta-gratis-ha-hecho-historia-steam-su-lanzamiento-path-of-exile-2-arrasa",
-   "source": "3DJuegos",
-   "categoria": "JUEGOS",
-   "slug": "2026-12-13-path-of-exile-2-ya-esta-disponible-gratis-y-arrasa-en-su-lanzamiento-e"
   }
  ],
  "freebies": [
@@ -340,40 +340,40 @@
  ],
  "security": [
   {
-   "cve": "CVE-2026-154269",
-   "vendor": "Drupal",
-   "product": "Core",
-   "summary": "Afecta a Drupal Core y permite a atacantes remotos sin autenticación acceder a información restringida a través del componente JSON:API.",
-   "added": "2026-12-17",
+   "cve": "CVE-2026-155117",
+   "vendor": "Mitel",
+   "product": "MiCollab",
+   "summary": "Afecta a Mitel MiCollab y permite a un atacante local ejecutar comandos con privilegios elevados aprovechando una mala validación de archivos de configuración.",
+   "added": "2026-12-18",
    "ransomware": false,
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269"
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155117"
   },
   {
-   "cve": "CVE-2026-151754",
-   "vendor": "Barracuda Networks",
-   "product": "Email Security Gateway (ESG)",
-   "summary": "Afecta a Barracuda Email Security Gateway y permite a atacantes ejecutar comandos arbitrarios en el sistema operativo con privilegios de root.",
-   "added": "2026-12-17",
+   "cve": "CVE-2026-155112",
+   "vendor": "Mitel",
+   "product": "MiCollab",
+   "summary": "Afecta a Mitel MiCollab y permite la ejecución remota de código gracias a una vulnerabilidad de inyección de comandos en el sistema.",
+   "added": "2026-12-18",
    "ransomware": false,
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754"
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155112"
   },
   {
-   "cve": "CVE-2026-133146",
-   "vendor": "Ping Identity",
-   "product": "PingAM",
-   "summary": "Afecta a Ping Identity PingAM y permite a atacantes registrar nombres de usuario reservados para obtener acceso elevado temporal.",
-   "added": "2026-12-17",
+   "cve": "CVE-2026-155111",
+   "vendor": "Mitel",
+   "product": "MiCollab",
+   "summary": "Afecta a Mitel MiCollab y permite a atacantes no autenticados ejecutar código malicioso de forma arbitraria debido a una configuración insegura en el servidor web.",
+   "added": "2026-12-18",
    "ransomware": false,
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146"
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155111"
   },
   {
-   "cve": "CVE-2026-86934",
-   "vendor": "Claris",
-   "product": "FileMaker Server",
-   "summary": "En Claris FileMaker Server, permite a un atacante saltarse la autorización y acceder a la interfaz de publicación web XML aunque esté desactivada.",
-   "added": "2026-12-16",
+   "cve": "CVE-2026-152079",
+   "vendor": "Acronis",
+   "product": "Acronis Backup",
+   "summary": "Afecta al complemento de Acronis Backup para cPanel y WHM, permitiendo una escalada de privilegios a nivel local mediante inyección de comandos.",
+   "added": "2026-12-18",
    "ransomware": false,
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-86934"
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152079"
   }
  ]
 }
