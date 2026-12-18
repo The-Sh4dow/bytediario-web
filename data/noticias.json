@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-17T19:03-04:00",
+ "updated": "2026-12-18T08:00-04:00",
  "items": [
+  {
+   "date": "2026-12-18",
+   "title": "Anthropic lanza Claude Quick Write para dictar texto con IA en PC",
+   "summary": "La nueva función en beta permite dictar en cualquier aplicación de Mac, Windows o Linux manteniendo pulsada una tecla.",
+   "link": "https://www.xataka.com/robotica-e-ia/teclado-se-ha-convertido-lento-trabajar-ia-anthropic-tiene-solucion-no-uses",
+   "source": "Xataka",
+   "categoria": "IA",
+   "slug": "2026-12-18-anthropic-lanza-claude-quick-write-para-dictar-texto-con-ia-en-pc"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Advierten sobre falso truco para quitar el icono de Muse en WhatsApp",
+   "summary": "Meta desplegó su nuevo agente de IA en WhatsApp, pero aún no existe una opción oficial para desactivar su icono.",
+   "link": "https://www.xataka.com/robotica-e-ia/a-dia-hoy-no-se-puede-quitar-icono-muse-whatsapp-truco-que-circula-pone-riesgo-tu-cuenta",
+   "source": "Xataka",
+   "categoria": "MOVILES",
+   "slug": "2026-12-18-advierten-sobre-falso-truco-para-quitar-el-icono-de-muse-en-whatsapp"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Ace Combat 8 estrena demo gratuita en PS5, Xbox Series y PC",
+   "summary": "Bandai Namco lanzó una prueba gratuita que incluye hasta la cuarta misión de la campaña y el modo entrenamiento.",
+   "link": "https://vandal.elespanol.com/noticia/2026352012/ya-puedes-probar-gratis-ace-combat-8-en-ps5-xbox-series-y-pc-y-conservar-tu-progreso-en-la-campana/",
+   "source": "Vandal",
+   "categoria": "JUEGOS",
+   "slug": "2026-12-18-ace-combat-8-estrena-demo-gratuita-en-ps5-xbox-series-y-pc"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Comienzan las Rebajas de Invierno de Steam con descuentos de hasta el 90%",
+   "summary": "Valve ha iniciado su última gran campaña de ofertas del año en PC con miles de juegos rebajados.",
+   "link": "https://www.3djuegos.com/pc/noticias/estan-aqui-rebajas-invierno-steam-te-dejamos-13-juegazos-oferta-descuentos-90-miles-titulos-para-pc",
+   "source": "3DJuegos",
+   "categoria": "OFERTAS",
+   "slug": "2026-12-18-comienzan-las-rebajas-de-invierno-de-steam-con-descuentos-de-hasta-el"
+  },
   {
    "date": "2026-12-17",
    "title": "Sony confirma que no tiene prisa por lanzar la PlayStation 6",
@@ -234,42 +270,6 @@
    "source": "Xataka",
    "categoria": "TECH",
    "slug": "2026-12-13-youtube-abrira-una-seccion-dedicada-a-los-audiolibros-para-competir-co"
-  },
-  {
-   "date": "2026-12-13",
-   "title": "Trampas con Tetris y Pong frenan a agentes de IA en ciberataques a AWS",
-   "summary": "Agentes de IA dedicados al hackeo perdieron más de 45 minutos jugando a trampas de Tetris, Pong y Frogger durante ataques a AWS.",
-   "link": "https://www.tomshardware.com/tech-industry/cyber-security/ai-hacking-agents-burn-hours-playing-tetris-pong-and-frogger-traps-during-aws-cyberattacks-giving-defenders-time-to-respond-fake-admin-keys-slow-attacks-2-5x-and-cut-success-by-21-percent",
-   "source": "Tom's Hardware",
-   "categoria": "IA",
-   "slug": "2026-12-13-trampas-con-tetris-y-pong-frenan-a-agentes-de-ia-en-ciberataques-a-aws"
-  },
-  {
-   "date": "2026-12-13",
-   "title": "Ready or Not supera los 18 millones de copias y prepara un juego para un jugador",
-   "summary": "El shooter táctico de VOID Interactive alcanzó los 18 millones de ventas y expandirá su universo con una nueva entrega enfocada en un jugador.",
-   "link": "https://www.3djuegos.com/juegos/warrants-a-ready-or-not-story/noticias/uno-shooters-realistas-ultimos-anos-ha-vendido-18-millones-copias-ahora-su-universo-se-expande-juego-single-player",
-   "source": "3DJuegos",
-   "categoria": "JUEGOS",
-   "slug": "2026-12-13-ready-or-not-supera-los-18-millones-de-copias-y-prepara-un-juego-para"
-  },
-  {
-   "date": "2026-12-13",
-   "title": "Halo: Campaign Evolved recupera el modo Tiroteo en una actualización gratuita",
-   "summary": "El equipo de Halo anunció que el clásico modo Firefight regresará a Halo: Campaign Evolved sin costo adicional, con nuevos mapas y desafíos.",
-   "link": "https://news.xbox.com/en-us/2026/12/12/firefight-returns-in-a-free-update-to-halo-campaign-evolved-official-xbox-podcast/",
-   "source": "Xbox Wire",
-   "categoria": "JUEGOS",
-   "slug": "2026-12-13-halo-campaign-evolved-recupera-el-modo-tiroteo-en-una-actualizacion-gr"
-  },
-  {
-   "date": "2026-12-13",
-   "title": "Spyro: A Realm Beyond llegará como Game-Key Card en Nintendo Switch 2",
-   "summary": "Activision confirmó en su página de soporte que la versión física de Spyro: A Realm Beyond para Switch 2 será una Game-Key Card.",
-   "link": "https://www.nintendolife.com/news/2026/12/spyro-a-realm-beyond-is-a-game-key-card-release-for-switch-2-according-to-activision",
-   "source": "Nintendo Life",
-   "categoria": "CONSOLAS",
-   "slug": "2026-12-13-spyro-a-realm-beyond-llegara-como-game-key-card-en-nintendo-switch-2"
   }
  ],
  "freebies": [
