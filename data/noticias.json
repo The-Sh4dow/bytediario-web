@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-18T08:00-04:00",
+ "updated": "2026-12-18T13:05-04:00",
  "items": [
+  {
+   "date": "2026-12-18",
+   "title": "Nintendo mostrará el primer avance de la película de Zelda este 22 de diciembre",
+   "summary": "Nintendo confirmó un Nintendo Direct especial para el próximo 22 de diciembre enfocado exclusivamente en la película de acción real de The Legend of Zelda. Durante el evento se revelará el primer tráiler oficial del filme.",
+   "link": "https://www.3djuegos.com/tv-series/noticias/nintendo-acaba-darnos-mejor-regalo-navidad-confirma-cuando-donde-veremos-primer-avance-pelicula-the-legend-of-zelda",
+   "source": "3DJuegos",
+   "categoria": "JUEGOS",
+   "slug": "2026-12-18-nintendo-mostrara-el-primer-avance-de-la-pelicula-de-zelda-este-22-de"
+  },
   {
    "date": "2026-12-18",
    "title": "Anthropic lanza Claude Quick Write para dictar texto con IA en PC",
@@ -261,25 +270,24 @@
    "source": "3DJuegos",
    "categoria": "JUEGOS",
    "slug": "2026-12-13-path-of-exile-2-ya-esta-disponible-gratis-y-arrasa-en-su-lanzamiento-e"
-  },
-  {
-   "date": "2026-12-13",
-   "title": "YouTube abrirá una sección dedicada a los audiolibros para competir con Spotify",
-   "summary": "YouTube lanzará una sección dedicada íntegramente a los audiolibros para seguir compitiendo con Spotify. La decisión llega tras comprobarse que el 45% de los oyentes de audiolibros en Estados Unidos escuchó copias gratuitas en la plataforma durante el último año.",
-   "link": "https://www.xataka.com/literatura-comics-y-juegos/youtube-da-salto-su-eterna-persecucion-spotify-unico-espacio-que-le-quedaba-cubrir-audiolibros",
-   "source": "Xataka",
-   "categoria": "TECH",
-   "slug": "2026-12-13-youtube-abrira-una-seccion-dedicada-a-los-audiolibros-para-competir-co"
   }
  ],
  "freebies": [
   {
-   "title": "My Time at Sandrock",
-   "link": "https://www.gamerpower.com/open/my-time-at-sandrock-epic-games-giveaway",
+   "title": "Breathedge (Steam) Key",
+   "link": "https://www.gamerpower.com/open/breathedge-steam-key-giveaway",
+   "platforms": "PC, Steam",
+   "end_iso": "2026-12-19",
+   "worth": "$24.99",
+   "image": "https://www.gamerpower.com/offers/1b/6747512096284.jpg"
+  },
+  {
+   "title": "PlateUp!",
+   "link": "https://www.gamerpower.com/open/plateup-epic-games-giveaway",
    "platforms": "PC, Epic Games Store",
-   "end_iso": "2026-12-18",
-   "worth": "$39.99",
-   "image": "https://www.gamerpower.com/offers/1b/6b24080c80934.jpg"
+   "end_iso": "2026-12-19",
+   "worth": "$19.99",
+   "image": "https://www.gamerpower.com/offers/1b/6b255922cf6b2.jpg"
   },
   {
    "title": "Dwarven Realms (Steam) Key",
@@ -288,6 +296,14 @@
    "end_iso": "",
    "worth": "$9.99",
    "image": "https://www.gamerpower.com/offers/1b/6a59119a8eb8d.jpg"
+  },
+  {
+   "title": "Circle Empires",
+   "link": "https://www.gamerpower.com/open/circle-empires-gog-giveaway",
+   "platforms": "PC, GOG",
+   "end_iso": "2026-12-21",
+   "worth": "$8.99",
+   "image": "https://www.gamerpower.com/offers/1b/6b253db08cc1f.jpg"
   },
   {
    "title": "Courier of the Dead",
@@ -320,14 +336,6 @@
    "end_iso": "2027-01-09",
    "worth": "$4.99",
    "image": "https://www.gamerpower.com/offers/1b/6b1a077733ee3.jpg"
-  },
-  {
-   "title": "Bunnyhop",
-   "link": "https://www.gamerpower.com/open/bunnyhop-epic-games-giveaway",
-   "platforms": "PC, Epic Games Store",
-   "end_iso": "2026-12-31",
-   "worth": "$4.99",
-   "image": "https://www.gamerpower.com/offers/1b/6b207153c5fa5.jpg"
   }
  ],
  "security": [
