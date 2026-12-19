@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-19T13:04-04:00",
+ "updated": "2026-12-19T19:03-04:00",
  "items": [
+  {
+   "date": "2026-12-19",
+   "title": "El remake de Star Wars: KOTOR mantendrá su historia fiel al juego original",
+   "summary": "Ivan Zorkic, director del esperado remake de Knights of the Old Republic, confirmó que la trama no sufrirá grandes alteraciones respecto al clásico RPG. La declaración busca tranquilizar a la comunidad tras las dudas surgidas por su último tráiler.",
+   "link": "https://vandal.elespanol.com/noticia/2026353010/alivio-para-los-fans-de-star-wars-el-director-del-remake-de-kotor-asegura-que-la-historia-sera-fiel-al-original/",
+   "source": "Vandal",
+   "categoria": "JUEGOS",
+   "slug": "2026-12-19-el-remake-de-star-wars-kotor-mantendra-su-historia-fiel-al-juego-origi"
+  },
   {
    "date": "2026-12-19",
    "title": "Descubren que LG, Samsung y TCL alteraban sus TV para trucar análisis de rendimiento",
@@ -261,15 +270,6 @@
    "source": "Vandal",
    "categoria": "CONSOLAS",
    "slug": "2026-12-15-ps-plus-extra-y-premium-suman-9-juegos-incluido-astro-bot"
-  },
-  {
-   "date": "2026-12-14",
-   "title": "Apple lanza iOS 27.3 con nuevas funciones para Siri AI",
-   "summary": "Apple ha publicado la actualización iOS 27.3 para iPhone, ampliando las capacidades de Siri AI. El paquete también incluye mejoras en aplicaciones clave del sistema como Safari, Salud y Apple TV.",
-   "link": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
-   "source": "The Verge",
-   "categoria": "MOVILES",
-   "slug": "2026-12-14-apple-lanza-ios-27-3-con-nuevas-funciones-para-siri-ai"
   }
  ],
  "freebies": [
