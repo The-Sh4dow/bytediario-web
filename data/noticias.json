@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-19T12:03-04:00",
+ "updated": "2026-12-19T13:04-04:00",
  "items": [
+  {
+   "date": "2026-12-19",
+   "title": "Descubren que LG, Samsung y TCL alteraban sus TV para trucar análisis de rendimiento",
+   "summary": "Una investigación del sitio especializado Rtings halló código en el firmware de televisores de LG, Samsung, Hisense y TCL diseñado para detectar sus pruebas de laboratorio. Las pantallas alteraban su rendimiento automáticamente para lograr mejores calificaciones en las reseñas.",
+   "link": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
+   "source": "The Verge",
+   "categoria": "TECH",
+   "slug": "2026-12-19-descubren-que-lg-samsung-y-tcl-alteraban-sus-tv-para-trucar-analisis-d"
+  },
   {
    "date": "2026-12-19",
    "title": "Una herramienta gratuita arregla el fallo que bloqueaba gráficas Nvidia a 210 MHz",
@@ -261,33 +270,16 @@
    "source": "The Verge",
    "categoria": "MOVILES",
    "slug": "2026-12-14-apple-lanza-ios-27-3-con-nuevas-funciones-para-siri-ai"
-  },
-  {
-   "date": "2026-12-14",
-   "title": "Sapphire Japón advierte otra subida de precios en tarjetas AMD Radeon",
-   "summary": "Sapphire Japón ha lanzado una clara advertencia indicando que los precios de sus tarjetas gráficas AMD Radeon volverán a subir pronto.",
-   "link": "https://www.tomshardware.com/pc-components/gpus/sapphire-japan-warns-that-amd-radeon-graphics-card-prices-will-get-another-hike-soon-dont-wait-too-long-recommends-the-firms-social-media-team",
-   "source": "Tom's Hardware",
-   "categoria": "PC",
-   "slug": "2026-12-14-sapphire-japon-advierte-otra-subida-de-precios-en-tarjetas-amd-radeon"
   }
  ],
  "freebies": [
   {
-   "title": "Breathedge (Steam) Key",
-   "link": "https://www.gamerpower.com/open/breathedge-steam-key-giveaway",
-   "platforms": "PC, Steam",
-   "end_iso": "2026-12-19",
-   "worth": "$24.99",
-   "image": "https://www.gamerpower.com/offers/1b/6747512096284.jpg"
-  },
-  {
-   "title": "PlateUp!",
-   "link": "https://www.gamerpower.com/open/plateup-epic-games-giveaway",
+   "title": "1000xRESIST",
+   "link": "https://www.gamerpower.com/open/1000xresist-epic-games-giveaway",
    "platforms": "PC, Epic Games Store",
-   "end_iso": "2026-12-19",
+   "end_iso": "2026-12-20",
    "worth": "$19.99",
-   "image": "https://www.gamerpower.com/offers/1b/6b255922cf6b2.jpg"
+   "image": "https://www.gamerpower.com/offers/1b/6b26ab3809a03.jpg"
   },
   {
    "title": "Dwarven Realms (Steam) Key",
@@ -336,6 +328,14 @@
    "end_iso": "2027-01-09",
    "worth": "$4.99",
    "image": "https://www.gamerpower.com/offers/1b/6b1a077733ee3.jpg"
+  },
+  {
+   "title": "Bunnyhop",
+   "link": "https://www.gamerpower.com/open/bunnyhop-epic-games-giveaway",
+   "platforms": "PC, Epic Games Store",
+   "end_iso": "2026-12-31",
+   "worth": "$4.99",
+   "image": "https://www.gamerpower.com/offers/1b/6b207153c5fa5.jpg"
   }
  ],
  "security": [
