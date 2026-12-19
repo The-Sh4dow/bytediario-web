@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-18T19:01-04:00",
+ "updated": "2026-12-19T08:03-04:00",
  "items": [
+  {
+   "date": "2026-12-19",
+   "title": "Una herramienta gratuita arregla el fallo que bloqueaba gráficas Nvidia a 210 MHz",
+   "summary": "El software de código abierto corrige lecturas falsas de energía en portátiles gaming con tarjetas GeForce.",
+   "link": "https://www.tomshardware.com/pc-components/gpus/free-open-source-tool-revives-nvidia-gaming-laptops-stuck-at-210-mhz-with-impossible-752w-power-readings-workaround-needs-no-gpu-flashing-one-owners-game-went-from-15-27-fps-to-69-115-fps",
+   "source": "Tom's Hardware",
+   "categoria": "PC",
+   "slug": "2026-12-19-una-herramienta-gratuita-arregla-el-fallo-que-bloqueaba-graficas-nvidi"
+  },
+  {
+   "date": "2026-12-19",
+   "title": "OpenAI lanza la función de control por voz Skydive en ChatGPT para Windows",
+   "summary": "La herramienta que permite interactuar mediante voz con la IA llega a la aplicación de escritorio de Windows.",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+   "source": "The Verge",
+   "categoria": "IA",
+   "slug": "2026-12-19-openai-lanza-la-funcion-de-control-por-voz-skydive-en-chatgpt-para-win"
+  },
+  {
+   "date": "2026-12-19",
+   "title": "Dimite un líder de Google DeepMind advirtiendo de un posible 'Chernóbil de la IA'",
+   "summary": "Neel Nanda abandonó su puesto denunciando que la industria no avanza a tiempo en la seguridad de los modelos.",
+   "link": "https://www.xataka.com/robotica-e-ia/neel-nanda-cientifico-google-que-investigaba-caja-negra-gemini-dimite-advierte-chernobil-ia",
+   "source": "Xataka",
+   "categoria": "IA",
+   "slug": "2026-12-19-dimite-un-lider-de-google-deepmind-advirtiendo-de-un-posible-chernobil"
+  },
+  {
+   "date": "2026-12-19",
+   "title": "Xbox adaptará Halo al cine y Warcraft a una serie de televisión con Skydance",
+   "summary": "Microsoft expandirá dos de sus franquicias más emblemáticas a la gran pantalla y la televisión.",
+   "link": "https://news.xbox.com/en-us/2026/12/18/expanding-the-worlds-of-halo-and-warcraft-with-skydance/",
+   "source": "Xbox Wire",
+   "categoria": "JUEGOS",
+   "slug": "2026-12-19-xbox-adaptara-halo-al-cine-y-warcraft-a-una-serie-de-television-con-sk"
+  },
   {
    "date": "2026-12-18",
    "title": "Los creadores de Vampire Survivors lanzan Vampire Party gratis en Steam por tiempo limitado",
@@ -234,42 +270,6 @@
    "source": "Tom's Hardware",
    "categoria": "PC",
    "slug": "2026-12-14-sapphire-japon-advierte-otra-subida-de-precios-en-tarjetas-amd-radeon"
-  },
-  {
-   "date": "2026-12-14",
-   "title": "The Witcher 4 supera el millón en listas de deseados en 24 horas",
-   "summary": "El nuevo RPG de CD Projekt alcanzó este hito en su primer día tras estrenar tráiler en The Game Awards 2026.",
-   "link": "https://vandal.elespanol.com/noticia/2026348004/the-witcher-4-consigue-su-primer-hito-mas-de-1-millon-en-listas-de-deseados-en-las-primeras-24-horas/",
-   "source": "Vandal",
-   "categoria": "JUEGOS",
-   "slug": "2026-12-14-the-witcher-4-supera-el-millon-en-listas-de-deseados-en-24-horas"
-  },
-  {
-   "date": "2026-12-14",
-   "title": "Star Wars KOTOR Remake no está confirmado para Xbox Game Pass",
-   "summary": "Saber Interactive aclaró que el remake de Knights of the Old Republic no tiene confirmado su debut en Game Pass, pese a un tráiler filtrado.",
-   "link": "https://vandal.elespanol.com/noticia/2026348008/star-wars-kotor-remake-no-esta-confirmado-en-xbox-game-pass-pese-a-lo-indicado-por-un-trailer-filtrado/",
-   "source": "Vandal",
-   "categoria": "JUEGOS",
-   "slug": "2026-12-14-star-wars-kotor-remake-no-esta-confirmado-para-xbox-game-pass"
-  },
-  {
-   "date": "2026-12-14",
-   "title": "Xbox revierte suspensiones provocadas por un logro de GTA VI",
-   "summary": "Microsoft está anulando las sanciones por lenguaje inapropiado impuestas a jugadores que desbloquearon un logro específico de Grand Theft Auto VI.",
-   "link": "https://www.theverge.com/games/1055594/microsoft-xbox-gta-6-profanity-achievement-ban",
-   "source": "The Verge",
-   "categoria": "CONSOLAS",
-   "slug": "2026-12-14-xbox-revierte-suspensiones-provocadas-por-un-logro-de-gta-vi"
-  },
-  {
-   "date": "2026-12-14",
-   "title": "WhatsApp, Instagram y Facebook sufren una caída mundial",
-   "summary": "Los servicios de Meta presentan fallos generalizados a nivel global que impiden enviar mensajes o subir contenido.",
-   "link": "https://www.3djuegos.com/tecnologia/noticias/no-culpa-tuya-meta-whatsapp-instagram-facebook-sufren-caida-mundial-no-unicos-afectados",
-   "source": "3DJuegos",
-   "categoria": "TECH",
-   "slug": "2026-12-14-whatsapp-instagram-y-facebook-sufren-una-caida-mundial"
   }
  ],
  "freebies": [
