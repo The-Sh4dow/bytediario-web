@@ -1,6 +1,33 @@
 {
- "updated": "2026-12-19T19:03-04:00",
+ "updated": "2026-12-20T08:03-04:00",
  "items": [
+  {
+   "date": "2026-12-20",
+   "title": "Europa impulsa megacentros de datos y una plataforma de software de IA",
+   "summary": "La Unión Europea avanza en su hoja de infraestructura con 19 fábricas de IA y un software interoperable.",
+   "link": "https://www.xataka.com/aplicaciones/europa-tiene-19-fabricas-ia-marcha-sabe-cuanto-esta-dispuesta-a-pagar-software-que",
+   "source": "Xataka",
+   "categoria": "IA",
+   "slug": "2026-12-20-europa-impulsa-megacentros-de-datos-y-una-plataforma-de-software-de-ia"
+  },
+  {
+   "date": "2026-12-20",
+   "title": "PlayStation valora la IA para contener los costes de desarrollo",
+   "summary": "Directivos de Sony señalan que la inteligencia artificial podría ayudar a gestionar los presupuestos desorbitados en los videojuegos actuales.",
+   "link": "https://vandal.elespanol.com/noticia/2026354011/un-directivo-de-playstation-cree-que-la-ia-puede-ser-la-cura-para-los-presupuestos-desorbitados-en-videojuegos/",
+   "source": "Vandal",
+   "categoria": "CONSOLAS",
+   "slug": "2026-12-20-playstation-valora-la-ia-para-contener-los-costes-de-desarrollo"
+  },
+  {
+   "date": "2026-12-20",
+   "title": "The Witcher 4 confirma doblaje al español de España y Hispanoamérica",
+   "summary": "CD Projekt RED confirma que The Witcher 4 contará con voces en español para ambas regiones.",
+   "link": "https://vandal.elespanol.com/noticia/2026354001/asi-cambia-la-voz-de-geralt-en-the-witcher-4-en-ingles-espanol-de-espana-y-espanol-de-hispanoamerica/",
+   "source": "Vandal",
+   "categoria": "JUEGOS",
+   "slug": "2026-12-20-the-witcher-4-confirma-doblaje-al-espanol-de-espana-y-hispanoamerica"
+  },
   {
    "date": "2026-12-19",
    "title": "El remake de Star Wars: KOTOR mantendrá su historia fiel al juego original",
@@ -243,33 +270,6 @@
    "source": "Tom's Hardware",
    "categoria": "TECH",
    "slug": "2026-12-15-nvidia-suspende-envios-de-chips-de-ia-a-china-y-cancela-servidores"
-  },
-  {
-   "date": "2026-12-15",
-   "title": "Nintendo endurece las normas de la eShop contra juegos clónicos",
-   "summary": "La compañía actualizó sus políticas de publicación digital para frenar la avalancha de shovelware y títulos copiados generados con inteligencia artificial.",
-   "link": "https://vandal.elespanol.com/noticia/2026349008/nintendo-actualiza-sus-normas-sobre-publicacion-en-la-eshop-para-luchar-contra-el-shovelware-y-los-juegos-clonicos/",
-   "source": "Vandal",
-   "categoria": "CONSOLAS",
-   "slug": "2026-12-15-nintendo-endurece-las-normas-de-la-eshop-contra-juegos-clonicos"
-  },
-  {
-   "date": "2026-12-15",
-   "title": "Hollow Knight: Silksong lanza el parche 1.1.33404 en PC",
-   "summary": "Team Cherry publicó una nueva actualización de correcciones para la versión de PC tras el lanzamiento del contenido gratuito Sea of Sorrow.",
-   "link": "https://www.nintendolife.com/news/2026/12/hollow-knight-silksong-update-announced-here-are-the-patch-notes",
-   "source": "Nintendo Life",
-   "categoria": "JUEGOS",
-   "slug": "2026-12-15-hollow-knight-silksong-lanza-el-parche-1-1-33404-en-pc"
-  },
-  {
-   "date": "2026-12-15",
-   "title": "PS Plus Extra y Premium suman 9 juegos, incluido Astro Bot",
-   "summary": "Los suscriptores de PlayStation Plus Extra y Premium ya pueden descargar los nuevos títulos de diciembre, encabezados por Astro Bot y Mass Effect Legendary Edition.",
-   "link": "https://vandal.elespanol.com/noticia/2026349009/ya-disponibles-para-descargar-los-9-juegos-de-playstation-plus-extra-y-premium-que-incluyen-astro-bot/",
-   "source": "Vandal",
-   "categoria": "CONSOLAS",
-   "slug": "2026-12-15-ps-plus-extra-y-premium-suman-9-juegos-incluido-astro-bot"
   }
  ],
  "freebies": [
