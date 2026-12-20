@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-20T10:02-04:00",
+ "updated": "2026-12-20T13:02-04:00",
  "items": [
+  {
+   "date": "2026-12-20",
+   "title": "FSP lanza fuentes de poder para PC con batería integrada contra apagones",
+   "summary": "El fabricante taiwanés FSP presentó su línea de fuentes EnerXCube, que integran una batería de respaldo LiFePO4. Esta función permite que el equipo siga encendido y evita que se apague de golpe ante cortes eléctricos inesperados.",
+   "link": "https://www.tomshardware.com/pc-components/power-supplies/new-pc-power-supplies-include-a-built-in-battery-to-keep-your-pc-running-during-outages-and-blackouts-65w-usb-pd-port-keeps-your-display-on-during-blackouts-batteries-can-keep-a-550w-system-running-an-extra-10-minutes-after-the-lights-go-out",
+   "source": "Tom's Hardware",
+   "categoria": "PC",
+   "slug": "2026-12-20-fsp-lanza-fuentes-de-poder-para-pc-con-bateria-integrada-contra-apagon"
+  },
   {
    "date": "2026-12-20",
    "title": "Europa impulsa megacentros de datos y una plataforma de software de IA",
@@ -261,25 +270,16 @@
    "source": "GameSpot",
    "categoria": "CONSOLAS",
    "slug": "2026-12-15-nintendo-anuncia-un-direct-enfocado-en-metroid-ravenous-para-enero"
-  },
-  {
-   "date": "2026-12-15",
-   "title": "Nvidia suspende envíos de chips de IA a China y cancela servidores",
-   "summary": "La empresa detuvo los envíos de modelos L20, RTX Pro 5000 y RTX Pro 6000D a China, y canceló sus servidores RTX Pro 5500.",
-   "link": "https://www.tomshardware.com/tech-industry/policy/nvidia-suspends-china-shipments-of-ai-chips-permitted-under-us-export-rules-cancels-planned-rtx-pro-5500-servers-move-comes-amid-heightened-scrutiny-on-firms-china-business",
-   "source": "Tom's Hardware",
-   "categoria": "TECH",
-   "slug": "2026-12-15-nvidia-suspende-envios-de-chips-de-ia-a-china-y-cancela-servidores"
   }
  ],
  "freebies": [
   {
-   "title": "1000xRESIST",
-   "link": "https://www.gamerpower.com/open/1000xresist-epic-games-giveaway",
+   "title": "Graveyard Keeper",
+   "link": "https://www.gamerpower.com/open/graveyard-keeper-epic-games-giveaway",
    "platforms": "PC, Epic Games Store",
-   "end_iso": "2026-12-20",
+   "end_iso": "2026-12-21",
    "worth": "$19.99",
-   "image": "https://www.gamerpower.com/offers/1b/6b26ab3809a03.jpg"
+   "image": "https://www.gamerpower.com/offers/1b/6b27fc3faeadd.jpg"
   },
   {
    "title": "Dwarven Realms (Steam) Key",
