@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-21T08:01-04:00",
+ "updated": "2026-12-21T13:03-04:00",
  "items": [
+  {
+   "date": "2026-12-21",
+   "title": "S.T.A.L.K.E.R. 2 estrena soporte oficial de mods en PS5",
+   "summary": "Los jugadores de PlayStation 5 ya pueden instalar modificaciones directamente en S.T.A.L.K.E.R. 2: Heart of Chornobyl gracias a un navegador integrado en el juego. Esta actualización acerca las ventajas de la comunidad de PC a la consola de Sony.",
+   "link": "https://blog.playstation.com/2026/12/21/s-t-a-l-k-e-r-2-mods-arrive-on-ps5-ready-to-install-today/",
+   "source": "PlayStation Blog",
+   "categoria": "CONSOLAS",
+   "slug": "2026-12-21-s-t-a-l-k-e-r-2-estrena-soporte-oficial-de-mods-en-ps5"
+  },
   {
    "date": "2026-12-21",
    "title": "PlayStation Store inicia sus Rebajas de enero con miles de títulos con descuento",
@@ -261,25 +270,16 @@
    "source": "3DJuegos",
    "categoria": "JUEGOS",
    "slug": "2026-12-16-electronic-arts-se-integrara-en-savvy-entertainment-tras-su-compra-por"
-  },
-  {
-   "date": "2026-12-16",
-   "title": "LG revelará en el CES 2027 su nuevo televisor Micro RGB con luz azul cielo",
-   "summary": "El modelo de 116 pulgadas integrará una fuente de luz cian junto a los LED tradicionales rojo, verde y azul.",
-   "link": "https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027",
-   "source": "The Verge",
-   "categoria": "TECH",
-   "slug": "2026-12-16-lg-revelara-en-el-ces-2027-su-nuevo-televisor-micro-rgb-con-luz-azul-c"
   }
  ],
  "freebies": [
   {
-   "title": "Graveyard Keeper",
-   "link": "https://www.gamerpower.com/open/graveyard-keeper-epic-games-giveaway",
+   "title": "Demonic Mahjong",
+   "link": "https://www.gamerpower.com/open/demonic-mahjong-epic-games-giveaway",
    "platforms": "PC, Epic Games Store",
-   "end_iso": "2026-12-21",
-   "worth": "$19.99",
-   "image": "https://www.gamerpower.com/offers/1b/6b27fc3faeadd.jpg"
+   "end_iso": "2026-12-22",
+   "worth": "$16.99",
+   "image": "https://www.gamerpower.com/offers/1b/6b294df24ad5d.jpg"
   },
   {
    "title": "Dwarven Realms (Steam) Key",
