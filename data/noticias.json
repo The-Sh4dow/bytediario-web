@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-21T13:03-04:00",
+ "updated": "2026-12-21T19:03-04:00",
  "items": [
+  {
+   "date": "2026-12-21",
+   "title": "Anthropic presenta sus nuevos modelos Claude Opus 5.6 y Sonnet 5.6",
+   "summary": "Anthropic ha lanzado oficialmente Claude Opus 5.6 y Sonnet 5.6, sus modelos de inteligencia artificial más recientes. Diseñados para ofrecer un rendimiento superior en programación y entornos profesionales, prometen resolver tareas complejas con mayor precisión.",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+   "source": "The Verge",
+   "categoria": "IA",
+   "slug": "2026-12-21-anthropic-presenta-sus-nuevos-modelos-claude-opus-5-6-y-sonnet-5-6"
+  },
   {
    "date": "2026-12-21",
    "title": "S.T.A.L.K.E.R. 2 estrena soporte oficial de mods en PS5",
@@ -261,15 +270,6 @@
    "source": "GameSpot",
    "categoria": "JUEGOS",
    "slug": "2026-12-16-squadron-42-la-campana-de-star-citizen-confirma-su-fecha-de-lanzamient"
-  },
-  {
-   "date": "2026-12-16",
-   "title": "Electronic Arts se integrará en Savvy Entertainment tras su compra por Arabia Saudí",
-   "summary": "El Fondo Soberano de Arabia Saudí confirmó que Electronic Arts perderá su independencia y pasará a formar parte de un nuevo conglomerado llamado Savvy Entertainment. Este movimiento llega pocos meses después de que el fondo completara la adquisición de la editora estadounidense.",
-   "link": "https://www.3djuegos.com/juegos/ea-sports-fc-27/noticias/arabia-saudi-anuncia-cambios-electronic-arts-empresa-pierde-su-independencia-formara-parte-grupo-creado-gobierno-pais",
-   "source": "3DJuegos",
-   "categoria": "JUEGOS",
-   "slug": "2026-12-16-electronic-arts-se-integrara-en-savvy-entertainment-tras-su-compra-por"
   }
  ],
  "freebies": [
@@ -288,14 +288,6 @@
    "end_iso": "",
    "worth": "$9.99",
    "image": "https://www.gamerpower.com/offers/1b/6a59119a8eb8d.jpg"
-  },
-  {
-   "title": "Circle Empires",
-   "link": "https://www.gamerpower.com/open/circle-empires-gog-giveaway",
-   "platforms": "PC, GOG",
-   "end_iso": "2026-12-21",
-   "worth": "$8.99",
-   "image": "https://www.gamerpower.com/offers/1b/6b253db08cc1f.jpg"
   },
   {
    "title": "Courier of the Dead",
@@ -336,6 +328,14 @@
    "end_iso": "2026-12-31",
    "worth": "$4.99",
    "image": "https://www.gamerpower.com/offers/1b/6b207153c5fa5.jpg"
+  },
+  {
+   "title": "Bebok Invasion",
+   "link": "https://www.gamerpower.com/open/bebok-invasion-xbox-giveaway",
+   "platforms": "PC, Xbox Series X|S, Xbox One",
+   "end_iso": "",
+   "worth": "$4.49",
+   "image": "https://www.gamerpower.com/offers/1b/6b27162120ac1.jpg"
   }
  ],
  "security": [
