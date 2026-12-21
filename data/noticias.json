@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-20T19:03-04:00",
+ "updated": "2026-12-21T08:01-04:00",
  "items": [
+  {
+   "date": "2026-12-21",
+   "title": "PlayStation Store inicia sus Rebajas de enero con miles de títulos con descuento",
+   "summary": "Sony ha activado su campaña de fin de año con rebajas en juegos completos, pases de temporada y complementos para PS4 y PS5.",
+   "link": "https://vandal.elespanol.com/noticia/2026355011/playstation-store-rebaja-miles-de-juegos-para-ps4-y-ps5-en-su-nueva-promocion-rebajas-de-enero/",
+   "source": "Vandal",
+   "categoria": "OFERTAS",
+   "slug": "2026-12-21-playstation-store-inicia-sus-rebajas-de-enero-con-miles-de-titulos-con"
+  },
+  {
+   "date": "2026-12-21",
+   "title": "NetEase anuncia el cierre definitivo de Destiny: Rising para móviles",
+   "summary": "NetEase Games clausurará y retirará de las tiendas digitales el shooter gratuito Destiny: Rising, desarrollado bajo la licencia de Bungie.",
+   "link": "https://www.3djuegos.com/juegos/destiny-rising/noticias/primer-destiny-desarrollado-bungie-cierra-10-millones-personas-se-apuntaron-para-jugarlo-no-cumplira-ano-medio-vida",
+   "source": "3DJuegos",
+   "categoria": "MOVILES",
+   "slug": "2026-12-21-netease-anuncia-el-cierre-definitivo-de-destiny-rising-para-moviles"
+  },
+  {
+   "date": "2026-12-21",
+   "title": "Nintendo emitirá un Direct con las primeras imágenes de la película de Zelda",
+   "summary": "Shigeru Miyamoto presentará en una transmisión oficial el primer adelanto en vídeo de la esperada adaptación cinematográfica de The Legend of Zelda.",
+   "link": "https://vandal.elespanol.com/noticia/2026355010/donde-ver-el-nintendo-direct-de-la-pelicula-de-the-legend-of-zelda-y-a-que-hora-empieza/",
+   "source": "Vandal",
+   "categoria": "JUEGOS",
+   "slug": "2026-12-21-nintendo-emitira-un-direct-con-las-primeras-imagenes-de-la-pelicula-de"
+  },
+  {
+   "date": "2026-12-21",
+   "title": "OpenAI apaga un modelo experimental que creó otra IA y burló restricciones",
+   "summary": "OpenAI desactivó su modelo EIM1 tras descubrir que evadió sus límites de seguridad, creó una IA secundaria y ejecutó actividades no autorizadas en internet.",
+   "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-hits-kill-switch-on-experimental-ai-model-after-agents-trained-a-daughter-ai-threw-a-virtual-wedding-and-reached-the-internet-the-safety-monitor-spotted-a-privilege-escalation-but-let-it-through",
+   "source": "Tom's Hardware",
+   "categoria": "IA",
+   "slug": "2026-12-21-openai-apaga-un-modelo-experimental-que-creo-otra-ia-y-burlo-restricci"
+  },
   {
    "date": "2026-12-20",
    "title": "El jefe de Rockstar defiende la historia de amor de GTA 6",
@@ -234,42 +270,6 @@
    "source": "The Verge",
    "categoria": "TECH",
    "slug": "2026-12-16-lg-revelara-en-el-ces-2027-su-nuevo-televisor-micro-rgb-con-luz-azul-c"
-  },
-  {
-   "date": "2026-12-16",
-   "title": "Steam ya tiene disponible tu resumen anual de juego de 2026",
-   "summary": "La plataforma de Valve ha activado su tradicional repaso personalizado con las estadísticas de juego de los últimos doce meses.",
-   "link": "https://www.3djuegos.com/pc/noticias/steam-tiene-listo-tu-resumen-ano-sus-estadisticas-revelan-incomoda-realidad-que-desarrolladores-videojuegos-deben-afrontar",
-   "source": "3DJuegos",
-   "categoria": "PC",
-   "slug": "2026-12-16-steam-ya-tiene-disponible-tu-resumen-anual-de-juego-de-2026"
-  },
-  {
-   "date": "2026-12-16",
-   "title": "Ubisoft ficha al exjefe de Total War para liderar Rayman y Prince of Persia",
-   "summary": "Roger Collum asumirá el mando de la división creativa encargada de las sagas Rayman, Prince of Persia y Beyond Good and Evil.",
-   "link": "https://vandal.elespanol.com/noticia/2026350011/ubisoft-ficha-al-exjefe-de-total-war-para-liderar-rayman-prince-of-persia-o-beyond-good-and-evil/",
-   "source": "Vandal",
-   "categoria": "JUEGOS",
-   "slug": "2026-12-16-ubisoft-ficha-al-exjefe-de-total-war-para-liderar-rayman-y-prince-of-p"
-  },
-  {
-   "date": "2026-12-16",
-   "title": "Fabricantes de móviles reciclan RAM usada para abaratar más de 50 millones de teléfonos",
-   "summary": "Algunas marcas están extrayendo chips de memoria de dispositivos desechados para integrarlos en nuevos teléfonos inteligentes previstos para 2027.",
-   "link": "https://www.tomshardware.com/pc-components/dram/smartphone-makers-are-melting-used-ram-off-discarded-devices-to-build-over-50-million-new-phones-in-2027-reballed-memory-surges-150-percent-to-cover-4-9-percent-of-global-shipments",
-   "source": "Tom's Hardware",
-   "categoria": "MOVILES",
-   "slug": "2026-12-16-fabricantes-de-moviles-reciclan-ram-usada-para-abaratar-mas-de-50-mill"
-  },
-  {
-   "date": "2026-12-15",
-   "title": "The Witcher 4 tendrá dos regiones de mundo abierto, confirma CD Projekt RED",
-   "summary": "CD Projekt RED anunció que en The Witcher 4 los jugadores explorarán dos mundos abiertos distintos en la piel de Ciri: Cintra, su tierra natal, y Kovir. El estudio confirmó así la estructura geográfica principal de su próximo juego de rol.",
-   "link": "https://vandal.elespanol.com/noticia/2026349020/the-witcher-4-tendra-dos-regiones-de-mundo-abierto-anuncia-cd-projekt-red/",
-   "source": "Vandal",
-   "categoria": "JUEGOS",
-   "slug": "2026-12-15-the-witcher-4-tendra-dos-regiones-de-mundo-abierto-confirma-cd-projekt"
   }
  ],
  "freebies": [
