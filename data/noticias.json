@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-22T13:00-04:00",
+ "updated": "2026-12-22T19:00-04:00",
  "items": [
+  {
+   "date": "2026-12-22",
+   "title": "SpaceX logra recuperar las dos etapas de Starship en un mismo vuelo",
+   "summary": "En su vuelo 16, SpaceX completó con éxito sus tres objetivos principales: recuperar el propulsor Super Heavy, desplegar 24 satélites V3 de Starlink y recuperar también la nave Starship.",
+   "link": "https://www.xataka.com/espacio/spacex-ha-conseguido-starship-recupera-sus-dos-etapas-vuelo-abre-nueva-era-espacial",
+   "source": "Xataka",
+   "categoria": "TECH",
+   "slug": "2026-12-22-spacex-logra-recuperar-las-dos-etapas-de-starship-en-un-mismo-vuelo"
+  },
   {
    "date": "2026-12-22",
    "title": "Nintendo estrena el primer tráiler de la película de The Legend of Zelda",
@@ -261,15 +270,6 @@
    "source": "GameSpot",
    "categoria": "CONSOLAS",
    "slug": "2026-12-17-sony-confirma-que-no-tiene-prisa-por-lanzar-la-playstation-6"
-  },
-  {
-   "date": "2026-12-17",
-   "title": "GTA VI logra el mayor lanzamiento de un videojuego en la historia de EE. UU.",
-   "summary": "Un mes después de su estreno, la firma de análisis Circana confirmó que Grand Theft Auto VI tuvo el mayor lanzamiento de un videojuego en la historia de Estados Unidos.",
-   "link": "https://www.theverge.com/entertainment/1058062/gta-6-launch-sales-numbers-us",
-   "source": "The Verge",
-   "categoria": "JUEGOS",
-   "slug": "2026-12-17-gta-vi-logra-el-mayor-lanzamiento-de-un-videojuego-en-la-historia-de-e"
   }
  ],
  "freebies": [
@@ -332,6 +332,24 @@
  ],
  "security": [
   {
+   "cve": "CVE-2026-145459",
+   "vendor": "Apple",
+   "product": "iOS and iPadOS",
+   "summary": "Afecta a Apple iOS y iPadOS, permitiendo a un atacante ejecutar código arbitrario al procesar una copia de seguridad maliciosa.",
+   "added": "2026-12-22",
+   "ransomware": false,
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459"
+  },
+  {
+   "cve": "CVE-2026-138442",
+   "vendor": "ServiceNow",
+   "product": "ServiceNow AI Platform",
+   "summary": "Afecta a ServiceNow AI Platform, permitiendo a un atacante remoto sin autenticación evadir restricciones y ejecutar código arbitrario en la instancia.",
+   "added": "2026-12-22",
+   "ransomware": false,
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442"
+  },
+  {
    "cve": "CVE-2026-155117",
    "vendor": "Mitel",
    "product": "MiCollab",
@@ -348,24 +366,6 @@
    "added": "2026-12-18",
    "ransomware": false,
    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155112"
-  },
-  {
-   "cve": "CVE-2026-155111",
-   "vendor": "Mitel",
-   "product": "MiCollab",
-   "summary": "Afecta a Mitel MiCollab y permite a atacantes no autenticados ejecutar código malicioso de forma arbitraria debido a una configuración insegura en el servidor web.",
-   "added": "2026-12-18",
-   "ransomware": false,
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155111"
-  },
-  {
-   "cve": "CVE-2026-152079",
-   "vendor": "Acronis",
-   "product": "Acronis Backup",
-   "summary": "Afecta al complemento de Acronis Backup para cPanel y WHM, permitiendo una escalada de privilegios a nivel local mediante inyección de comandos.",
-   "added": "2026-12-18",
-   "ransomware": false,
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152079"
   }
  ]
 }
