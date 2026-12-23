@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-23T08:03-04:00",
+ "updated": "2026-12-23T13:01-04:00",
  "items": [
+  {
+   "date": "2026-12-23",
+   "title": "Apple corrige un fallo crítico en las copias de seguridad del iPhone",
+   "summary": "Apple ha solucionado una vulnerabilidad de seguridad detectada en las copias de seguridad del iPhone. La compañía señala que el fallo pudo haberse utilizado en un ataque extremadamente sofisticado.",
+   "link": "https://www.xataka.com/seguridad/apple-ha-corregido-fallo-copias-seguridad-iphone-cree-que-pudo-usarse-ataque-extremadamente-sofisticado",
+   "source": "Xataka",
+   "categoria": "MOVILES",
+   "slug": "2026-12-23-apple-corrige-un-fallo-critico-en-las-copias-de-seguridad-del-iphone"
+  },
   {
    "date": "2026-12-23",
    "title": "EE. UU. demanda a Roblox y a su CEO por poner en riesgo a menores",
@@ -261,26 +270,9 @@
    "source": "3DJuegos",
    "categoria": "JUEGOS",
    "slug": "2026-12-18-nintendo-mostrara-el-primer-avance-de-la-pelicula-de-zelda-este-22-de"
-  },
-  {
-   "date": "2026-12-18",
-   "title": "Anthropic lanza Claude Quick Write para dictar texto con IA en PC",
-   "summary": "La nueva función en beta permite dictar en cualquier aplicación de Mac, Windows o Linux manteniendo pulsada una tecla.",
-   "link": "https://www.xataka.com/robotica-e-ia/teclado-se-ha-convertido-lento-trabajar-ia-anthropic-tiene-solucion-no-uses",
-   "source": "Xataka",
-   "categoria": "IA",
-   "slug": "2026-12-18-anthropic-lanza-claude-quick-write-para-dictar-texto-con-ia-en-pc"
   }
  ],
  "freebies": [
-  {
-   "title": "Dungeon Clawler",
-   "link": "https://www.gamerpower.com/open/dungeon-clawler-epic-games-giveaway",
-   "platforms": "PC, Epic Games Store",
-   "end_iso": "2026-12-23",
-   "worth": "$14.99",
-   "image": "https://www.gamerpower.com/offers/1b/6b2a9f4876bde.jpg"
-  },
   {
    "title": "Dwarven Realms (Steam) Key",
    "link": "https://www.gamerpower.com/open/dwarven-realms-steam-key-giveaway",
@@ -296,6 +288,14 @@
    "end_iso": "2027-01-03",
    "worth": "$6.99",
    "image": "https://www.gamerpower.com/offers/1b/6b21cfbee416f.jpg"
+  },
+  {
+   "title": "Fortune Seller",
+   "link": "https://www.gamerpower.com/open/fortune-seller-epic-games-giveaway",
+   "platforms": "PC, Epic Games Store",
+   "end_iso": "2026-12-24",
+   "worth": "$6.99",
+   "image": "https://www.gamerpower.com/offers/1b/6b2bf0e2338ad.jpg"
   },
   {
    "title": "The Dark Meadow",
