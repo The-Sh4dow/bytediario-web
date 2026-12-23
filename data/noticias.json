@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-22T19:00-04:00",
+ "updated": "2026-12-23T08:03-04:00",
  "items": [
+  {
+   "date": "2026-12-23",
+   "title": "EE. UU. demanda a Roblox y a su CEO por poner en riesgo a menores",
+   "summary": "La Comisión Federal de Comercio acusa a Roblox de engañar a los padres y vulnerar la privacidad y seguridad de los menores.",
+   "link": "https://vandal.elespanol.com/noticia/2026357005/estados-unidos-demanda-a-roblox-y-a-su-director-ejecutivo-por-enganar-presuntamente-a-los-padres/",
+   "source": "Vandal",
+   "categoria": "TECH",
+   "slug": "2026-12-23-ee-uu-demanda-a-roblox-y-a-su-ceo-por-poner-en-riesgo-a-menores"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "LG anuncia un nuevo panel OLED de 97 pulgadas con un 140% más de brillo",
+   "summary": "LG Display presentará en el CES un panel OLED gigante de 97 pulgadas que promete duplicar con creces los niveles de luminosidad habituales.",
+   "link": "https://www.xataka.com/televisores/panel-oled-grande-mundo-sigue-midiendo-97-pulgadas-lg-promete-ahora-140-brillo",
+   "source": "Xataka",
+   "categoria": "TECH",
+   "slug": "2026-12-23-lg-anuncia-un-nuevo-panel-oled-de-97-pulgadas-con-un-140-mas-de-brillo"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "The Legend of Zelda supera los 163 millones de copias vendidas globalmente",
+   "summary": "Nintendo confirma las impresionantes cifras de ventas globales de la saga The Legend of Zelda tras el estreno de su primer tráiler.",
+   "link": "https://vandal.elespanol.com/noticia/2026357012/the-legend-of-zelda-confirma-sus-ventas-globales-supera-los-163-millones-de-copias/",
+   "source": "Vandal",
+   "categoria": "CONSOLAS",
+   "slug": "2026-12-23-the-legend-of-zelda-supera-los-163-millones-de-copias-vendidas-globalm"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "Samsung anuncia paneles QD-OLED con pico de brillo de 5.200 nits",
+   "summary": "Samsung presenta su nueva generación de paneles QD-OLED para televisores, alcanzando un impresionante pico de hasta 5.200 nits de brillo.",
+   "link": "https://www.xataka.com/televisores/samsung-promete-romper-techo-oled-5-200-nits-su-primer-panel-qd-oled-83-pulgadas",
+   "source": "Xataka",
+   "categoria": "TECH",
+   "slug": "2026-12-23-samsung-anuncia-paneles-qd-oled-con-pico-de-brillo-de-5-200-nits"
+  },
   {
    "date": "2026-12-22",
    "title": "SpaceX logra recuperar las dos etapas de Starship en un mismo vuelo",
@@ -234,42 +270,6 @@
    "source": "Xataka",
    "categoria": "IA",
    "slug": "2026-12-18-anthropic-lanza-claude-quick-write-para-dictar-texto-con-ia-en-pc"
-  },
-  {
-   "date": "2026-12-18",
-   "title": "Advierten sobre falso truco para quitar el icono de Muse en WhatsApp",
-   "summary": "Meta desplegó su nuevo agente de IA en WhatsApp, pero aún no existe una opción oficial para desactivar su icono.",
-   "link": "https://www.xataka.com/robotica-e-ia/a-dia-hoy-no-se-puede-quitar-icono-muse-whatsapp-truco-que-circula-pone-riesgo-tu-cuenta",
-   "source": "Xataka",
-   "categoria": "MOVILES",
-   "slug": "2026-12-18-advierten-sobre-falso-truco-para-quitar-el-icono-de-muse-en-whatsapp"
-  },
-  {
-   "date": "2026-12-18",
-   "title": "Ace Combat 8 estrena demo gratuita en PS5, Xbox Series y PC",
-   "summary": "Bandai Namco lanzó una prueba gratuita que incluye hasta la cuarta misión de la campaña y el modo entrenamiento.",
-   "link": "https://vandal.elespanol.com/noticia/2026352012/ya-puedes-probar-gratis-ace-combat-8-en-ps5-xbox-series-y-pc-y-conservar-tu-progreso-en-la-campana/",
-   "source": "Vandal",
-   "categoria": "JUEGOS",
-   "slug": "2026-12-18-ace-combat-8-estrena-demo-gratuita-en-ps5-xbox-series-y-pc"
-  },
-  {
-   "date": "2026-12-18",
-   "title": "Comienzan las Rebajas de Invierno de Steam con descuentos de hasta el 90%",
-   "summary": "Valve ha iniciado su última gran campaña de ofertas del año en PC con miles de juegos rebajados.",
-   "link": "https://www.3djuegos.com/pc/noticias/estan-aqui-rebajas-invierno-steam-te-dejamos-13-juegazos-oferta-descuentos-90-miles-titulos-para-pc",
-   "source": "3DJuegos",
-   "categoria": "OFERTAS",
-   "slug": "2026-12-18-comienzan-las-rebajas-de-invierno-de-steam-con-descuentos-de-hasta-el"
-  },
-  {
-   "date": "2026-12-17",
-   "title": "Sony confirma que no tiene prisa por lanzar la PlayStation 6",
-   "summary": "El CEO de Sony declaró que la PlayStation 5 está teniendo un rendimiento comercial muy sólido. Por esta razón, la compañía no planea apresurar el desarrollo ni el lanzamiento de su consola de próxima generación.",
-   "link": "https://www.gamespot.com/articles/sony-is-in-no-rush-for-ps6-as-it-says-ps5-is-doing-very-well/",
-   "source": "GameSpot",
-   "categoria": "CONSOLAS",
-   "slug": "2026-12-17-sony-confirma-que-no-tiene-prisa-por-lanzar-la-playstation-6"
   }
  ],
  "freebies": [
