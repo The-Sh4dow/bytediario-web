@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-23T19:00-04:00",
+ "updated": "2026-12-24T08:00-04:00",
  "items": [
+  {
+   "date": "2026-12-24",
+   "title": "Contrabandean servidores de Nvidia a China declarados como chatarra quemada",
+   "summary": "Traficantes certifican servidores funcionales de IA de Nvidia como residuos electrónicos destruidos en incendios para evadir controles y venderlos en China con un 50 % de sobreprecio.",
+   "link": "https://www.tomshardware.com/tech-industry/data-centers/nvidia-servers-that-were-destroyed-in-a-fire-reportedly-turn-up-in-china-in-great-condition-smugglers-may-have-found-a-way-to-bypass-export-controls",
+   "source": "Tom's Hardware",
+   "categoria": "IA",
+   "slug": "2026-12-24-contrabandean-servidores-de-nvidia-a-china-declarados-como-chatarra-qu"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "La FCC prohíbe retroactivamente drones y cámaras de marcas vinculadas a DJI",
+   "summary": "El regulador estadounidense revocó las aprobaciones previas de productos de nueve empresas consideradas de marca blanca de DJI, incluyendo drones Skyrover y cámaras Xtra.",
+   "link": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
+   "source": "The Verge",
+   "categoria": "TECH",
+   "slug": "2026-12-24-la-fcc-prohibe-retroactivamente-drones-y-camaras-de-marcas-vinculadas"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Nintendo compra PUX Corporation para reforzar su desarrollo de videojuegos",
+   "summary": "Nintendo anunció la adquisición de acciones adicionales de PUX Corporation, especializada en reconocimiento de imágenes mediante IA, para convertirla en su filial.",
+   "link": "https://www.nintendolife.com/news/2026/12/nintendo-to-acquire-new-subsidiary-to-strengthen-its-game-development",
+   "source": "Nintendo Life",
+   "categoria": "CONSOLAS",
+   "slug": "2026-12-24-nintendo-compra-pux-corporation-para-reforzar-su-desarrollo-de-videoju"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Valve frena los mods de Brotato en Steam por oleada de virus hechos con IA",
+   "summary": "Valve suspendió temporalmente la publicación de nuevos mods de Brotato tras detectar archivos maliciosos cuya creación fue facilitada por inteligencia artificial.",
+   "link": "https://vandal.elespanol.com/noticia/2026358018/la-ia-facilita-una-oleada-de-mods-con-virus-en-uno-de-los-juegos-mejor-valorados-de-steam-y-valve-interviene/",
+   "source": "Vandal",
+   "categoria": "PC",
+   "slug": "2026-12-24-valve-frena-los-mods-de-brotato-en-steam-por-oleada-de-virus-hechos-co"
+  },
   {
    "date": "2026-12-23",
    "title": "Un fallo en NVIDIA App dispara las escrituras en disco tras hacer capturas",
@@ -234,42 +270,6 @@
    "source": "Tom's Hardware",
    "categoria": "PC",
    "slug": "2026-12-19-una-herramienta-gratuita-arregla-el-fallo-que-bloqueaba-graficas-nvidi"
-  },
-  {
-   "date": "2026-12-19",
-   "title": "OpenAI lanza la función de control por voz Skydive en ChatGPT para Windows",
-   "summary": "La herramienta que permite interactuar mediante voz con la IA llega a la aplicación de escritorio de Windows.",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-   "source": "The Verge",
-   "categoria": "IA",
-   "slug": "2026-12-19-openai-lanza-la-funcion-de-control-por-voz-skydive-en-chatgpt-para-win"
-  },
-  {
-   "date": "2026-12-19",
-   "title": "Dimite un líder de Google DeepMind advirtiendo de un posible 'Chernóbil de la IA'",
-   "summary": "Neel Nanda abandonó su puesto denunciando que la industria no avanza a tiempo en la seguridad de los modelos.",
-   "link": "https://www.xataka.com/robotica-e-ia/neel-nanda-cientifico-google-que-investigaba-caja-negra-gemini-dimite-advierte-chernobil-ia",
-   "source": "Xataka",
-   "categoria": "IA",
-   "slug": "2026-12-19-dimite-un-lider-de-google-deepmind-advirtiendo-de-un-posible-chernobil"
-  },
-  {
-   "date": "2026-12-19",
-   "title": "Xbox adaptará Halo al cine y Warcraft a una serie de televisión con Skydance",
-   "summary": "Microsoft expandirá dos de sus franquicias más emblemáticas a la gran pantalla y la televisión.",
-   "link": "https://news.xbox.com/en-us/2026/12/18/expanding-the-worlds-of-halo-and-warcraft-with-skydance/",
-   "source": "Xbox Wire",
-   "categoria": "JUEGOS",
-   "slug": "2026-12-19-xbox-adaptara-halo-al-cine-y-warcraft-a-una-serie-de-television-con-sk"
-  },
-  {
-   "date": "2026-12-18",
-   "title": "Los creadores de Vampire Survivors lanzan Vampire Party gratis en Steam por tiempo limitado",
-   "summary": "Poncle, el estudio detrás de Vampire Survivors, estrenó por sorpresa Vampire Party en Steam. Se trata de un juego estilo fiesta con estética retro donde lanzas rocas a tus oponentes, disponible sin costo hasta el 20 de diciembre a las 11:00 a.m. ET.",
-   "link": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
-   "source": "The Verge",
-   "categoria": "JUEGOS",
-   "slug": "2026-12-18-los-creadores-de-vampire-survivors-lanzan-vampire-party-gratis-en-stea"
   }
  ],
  "freebies": [
