@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-24T13:02-04:00",
+ "updated": "2026-12-24T19:04-04:00",
  "items": [
+  {
+   "date": "2026-12-24",
+   "title": "Sea of Stars está gratis por tiempo limitado en la Epic Games Store",
+   "summary": "Epic Games regala Sea of Stars para PC como parte de su promoción diaria de Navidad. Los usuarios tienen solo 24 horas para reclamar y conservar en su biblioteca este aclamado juego de rol.",
+   "link": "https://vandal.elespanol.com/noticia/2026358027/el-nuevo-juego-gratis-de-epic-games-store-es-uno-de-los-jrpg-modernos-mas-aclamados-sea-of-stars/",
+   "source": "Vandal",
+   "categoria": "OFERTAS",
+   "slug": "2026-12-24-sea-of-stars-esta-gratis-por-tiempo-limitado-en-la-epic-games-store"
+  },
   {
    "date": "2026-12-24",
    "title": "Windows 11 recibirá un controlador NVMe nativo para mejorar el rendimiento de los SSD",
@@ -261,15 +270,6 @@
    "source": "Vandal",
    "categoria": "JUEGOS",
    "slug": "2026-12-19-el-remake-de-star-wars-kotor-mantendra-su-historia-fiel-al-juego-origi"
-  },
-  {
-   "date": "2026-12-19",
-   "title": "Descubren que LG, Samsung y TCL alteraban sus TV para trucar análisis de rendimiento",
-   "summary": "Una investigación del sitio especializado Rtings halló código en el firmware de televisores de LG, Samsung, Hisense y TCL diseñado para detectar sus pruebas de laboratorio. Las pantallas alteraban su rendimiento automáticamente para lograr mejores calificaciones en las reseñas.",
-   "link": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
-   "source": "The Verge",
-   "categoria": "TECH",
-   "slug": "2026-12-19-descubren-que-lg-samsung-y-tcl-alteraban-sus-tv-para-trucar-analisis-d"
   }
  ],
  "freebies": [
