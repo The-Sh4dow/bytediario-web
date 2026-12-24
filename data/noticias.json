@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-24T12:30-04:00",
+ "updated": "2026-12-24T13:02-04:00",
  "items": [
+  {
+   "date": "2026-12-24",
+   "title": "Windows 11 recibirá un controlador NVMe nativo para mejorar el rendimiento de los SSD",
+   "summary": "Microsoft confirmó que trabaja en llevar un controlador NVMe nativo a Windows 11, tras haberlo introducido en Windows Server. En las primeras pruebas con Windows Insiders, la función muestra mejoras notables en el rendimiento de los SSD y una reducción en el uso de la CPU.",
+   "link": "https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders",
+   "source": "Tom's Hardware",
+   "categoria": "PC",
+   "slug": "2026-12-24-windows-11-recibira-un-controlador-nvme-nativo-para-mejorar-el-rendimi"
+  },
   {
    "date": "2026-12-24",
    "title": "Contrabandean servidores de Nvidia a China declarados como chatarra quemada",
@@ -261,15 +270,6 @@
    "source": "The Verge",
    "categoria": "TECH",
    "slug": "2026-12-19-descubren-que-lg-samsung-y-tcl-alteraban-sus-tv-para-trucar-analisis-d"
-  },
-  {
-   "date": "2026-12-19",
-   "title": "Una herramienta gratuita arregla el fallo que bloqueaba gráficas Nvidia a 210 MHz",
-   "summary": "El software de código abierto corrige lecturas falsas de energía en portátiles gaming con tarjetas GeForce.",
-   "link": "https://www.tomshardware.com/pc-components/gpus/free-open-source-tool-revives-nvidia-gaming-laptops-stuck-at-210-mhz-with-impossible-752w-power-readings-workaround-needs-no-gpu-flashing-one-owners-game-went-from-15-27-fps-to-69-115-fps",
-   "source": "Tom's Hardware",
-   "categoria": "PC",
-   "slug": "2026-12-19-una-herramienta-gratuita-arregla-el-fallo-que-bloqueaba-graficas-nvidi"
   }
  ],
  "freebies": [
