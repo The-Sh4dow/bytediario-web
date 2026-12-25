@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-24T19:04-04:00",
+ "updated": "2026-12-25T08:00-04:00",
  "items": [
+  {
+   "date": "2026-12-25",
+   "title": "Los procesadores AMD Zen 1 a Zen 4 ganan hasta un 8% de rendimiento en Linux",
+   "summary": "Un parche para Linux 7.5 elimina 67 líneas de código y acelera hasta un 8% ciertas operaciones de gestión de memoria en CPU AMD Zen.",
+   "link": "https://www.tomshardware.com/software/linux/amd-zen-1-to-zen-4-cpus-to-get-performance-boost-after-67-lines-of-linux-code-deleted-certain-memory-operations-up-to-8-percent-faster-with-no-new-code-added",
+   "source": "Tom's Hardware",
+   "categoria": "PC",
+   "slug": "2026-12-25-los-procesadores-amd-zen-1-a-zen-4-ganan-hasta-un-8-de-rendimiento-en"
+  },
+  {
+   "date": "2026-12-25",
+   "title": "Microsoft exige suscripción de pago para usar las funciones de IA en Bloc de notas y Paint",
+   "summary": "Las siete herramientas de IA del Bloc de notas y el creador de imágenes de Paint ahora requieren Microsoft 365, desde 9,99 dólares al mes.",
+   "link": "https://www.tomshardware.com/software/windows/microsoft-paywalls-notepads-seven-ai-tools-and-paints-image-creator-plans-start-at-usd9-99-per-month-while-generative-erase-stays-free",
+   "source": "Tom's Hardware",
+   "categoria": "PC",
+   "slug": "2026-12-25-microsoft-exige-suscripcion-de-pago-para-usar-las-funciones-de-ia-en-b"
+  },
   {
    "date": "2026-12-24",
    "title": "Sea of Stars está gratis por tiempo limitado en la Epic Games Store",
@@ -252,24 +270,6 @@
    "source": "Vandal",
    "categoria": "CONSOLAS",
    "slug": "2026-12-20-playstation-valora-la-ia-para-contener-los-costes-de-desarrollo"
-  },
-  {
-   "date": "2026-12-20",
-   "title": "The Witcher 4 confirma doblaje al español de España y Hispanoamérica",
-   "summary": "CD Projekt RED confirma que The Witcher 4 contará con voces en español para ambas regiones.",
-   "link": "https://vandal.elespanol.com/noticia/2026354001/asi-cambia-la-voz-de-geralt-en-the-witcher-4-en-ingles-espanol-de-espana-y-espanol-de-hispanoamerica/",
-   "source": "Vandal",
-   "categoria": "JUEGOS",
-   "slug": "2026-12-20-the-witcher-4-confirma-doblaje-al-espanol-de-espana-y-hispanoamerica"
-  },
-  {
-   "date": "2026-12-19",
-   "title": "El remake de Star Wars: KOTOR mantendrá su historia fiel al juego original",
-   "summary": "Ivan Zorkic, director del esperado remake de Knights of the Old Republic, confirmó que la trama no sufrirá grandes alteraciones respecto al clásico RPG. La declaración busca tranquilizar a la comunidad tras las dudas surgidas por su último tráiler.",
-   "link": "https://vandal.elespanol.com/noticia/2026353010/alivio-para-los-fans-de-star-wars-el-director-del-remake-de-kotor-asegura-que-la-historia-sera-fiel-al-original/",
-   "source": "Vandal",
-   "categoria": "JUEGOS",
-   "slug": "2026-12-19-el-remake-de-star-wars-kotor-mantendra-su-historia-fiel-al-juego-origi"
   }
  ],
  "freebies": [
