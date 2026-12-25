@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-25T13:03-04:00",
+ "updated": "2026-12-25T19:04-04:00",
  "items": [
+  {
+   "date": "2026-12-25",
+   "title": "Xbox y Discord reescriben sus apps de PC en Rust para reducir el consumo de RAM",
+   "summary": "Microsoft y Discord están rehaciendo sus aplicaciones para PC utilizando el lenguaje Rust. El objetivo principal es optimizar el rendimiento y acelerar los tiempos de carga; en el caso de Xbox, el inicio de la app se reduce de 10,7 a solo 1,7 segundos.",
+   "link": "https://www.xataka.com/aplicaciones/discord-xbox-estan-rehaciendo-sus-apps-lenguaje-plena-crisis-ram-noticia-fabulosa",
+   "source": "Xataka",
+   "categoria": "PC",
+   "slug": "2026-12-25-xbox-y-discord-reescriben-sus-apps-de-pc-en-rust-para-reducir-el-consu"
+  },
   {
    "date": "2026-12-25",
    "title": "Epic Games regala 'Deathloop' para PC por tiempo limitado",
@@ -261,15 +270,6 @@
    "source": "Tom's Hardware",
    "categoria": "PC",
    "slug": "2026-12-20-fsp-lanza-fuentes-de-poder-para-pc-con-bateria-integrada-contra-apagon"
-  },
-  {
-   "date": "2026-12-20",
-   "title": "Europa impulsa megacentros de datos y una plataforma de software de IA",
-   "summary": "La Unión Europea avanza en su hoja de infraestructura con 19 fábricas de IA y un software interoperable.",
-   "link": "https://www.xataka.com/aplicaciones/europa-tiene-19-fabricas-ia-marcha-sabe-cuanto-esta-dispuesta-a-pagar-software-que",
-   "source": "Xataka",
-   "categoria": "IA",
-   "slug": "2026-12-20-europa-impulsa-megacentros-de-datos-y-una-plataforma-de-software-de-ia"
   }
  ],
  "freebies": [
@@ -296,6 +296,14 @@
    "end_iso": "2026-12-31",
    "worth": "$11.99",
    "image": "https://www.gamerpower.com/offers/1b/6b2d4400c38b7.jpg"
+  },
+  {
+   "title": "The Seven Enchantments",
+   "link": "https://www.gamerpower.com/open/the-seven-enchantments-epic-games-giveaway",
+   "platforms": "PC, Epic Games Store",
+   "end_iso": "2026-12-29",
+   "worth": "$9.99",
+   "image": "https://www.gamerpower.com/offers/1b/6b2ee6f83ade8.jpg"
   },
   {
    "title": "Dwarven Realms (Steam) Key",
@@ -328,14 +336,6 @@
    "end_iso": "2027-01-09",
    "worth": "$4.99",
    "image": "https://www.gamerpower.com/offers/1b/6b1a077733ee3.jpg"
-  },
-  {
-   "title": "Bunnyhop",
-   "link": "https://www.gamerpower.com/open/bunnyhop-epic-games-giveaway",
-   "platforms": "PC, Epic Games Store",
-   "end_iso": "2026-12-31",
-   "worth": "$4.99",
-   "image": "https://www.gamerpower.com/offers/1b/6b207153c5fa5.jpg"
   }
  ],
  "security": [
