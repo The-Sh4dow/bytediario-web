@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-25T08:00-04:00",
+ "updated": "2026-12-25T13:03-04:00",
  "items": [
+  {
+   "date": "2026-12-25",
+   "title": "Epic Games regala 'Deathloop' para PC por tiempo limitado",
+   "summary": "Como parte de sus regalos navideños diarios, la Epic Games Store ofrece gratis el aclamado juego de acción y bucles temporales 'Deathloop'. Una vez reclamado, el título se añadirá de forma permanente a tu biblioteca de PC.",
+   "link": "https://www.3djuegos.com/juegos/deathloop/noticias/regalo-navidad-para-todos-jugadores-pc-date-prisa-porque-tienes-poco-tiempo-para-reclamar-deathloop-gratis-via-epic-games",
+   "source": "3DJuegos",
+   "categoria": "OFERTAS",
+   "slug": "2026-12-25-epic-games-regala-deathloop-para-pc-por-tiempo-limitado"
+  },
   {
    "date": "2026-12-25",
    "title": "Los procesadores AMD Zen 1 a Zen 4 ganan hasta un 8% de rendimiento en Linux",
@@ -261,25 +270,24 @@
    "source": "Xataka",
    "categoria": "IA",
    "slug": "2026-12-20-europa-impulsa-megacentros-de-datos-y-una-plataforma-de-software-de-ia"
-  },
-  {
-   "date": "2026-12-20",
-   "title": "PlayStation valora la IA para contener los costes de desarrollo",
-   "summary": "Directivos de Sony señalan que la inteligencia artificial podría ayudar a gestionar los presupuestos desorbitados en los videojuegos actuales.",
-   "link": "https://vandal.elespanol.com/noticia/2026354011/un-directivo-de-playstation-cree-que-la-ia-puede-ser-la-cura-para-los-presupuestos-desorbitados-en-videojuegos/",
-   "source": "Vandal",
-   "categoria": "CONSOLAS",
-   "slug": "2026-12-20-playstation-valora-la-ia-para-contener-los-costes-de-desarrollo"
   }
  ],
  "freebies": [
   {
-   "title": "Sea of Stars: Sunset Edition",
-   "link": "https://www.gamerpower.com/open/sea-of-stars-sunset-edition-epic-games-giveaway",
+   "title": "DEATHLOOP",
+   "link": "https://www.gamerpower.com/open/deathloop-epic-games-giveaway",
    "platforms": "PC, Epic Games Store",
-   "end_iso": "2026-12-25",
-   "worth": "$34.99",
-   "image": "https://www.gamerpower.com/offers/1b/6b2d42b0af04d.jpg"
+   "end_iso": "2026-12-26",
+   "worth": "$59.99",
+   "image": "https://www.gamerpower.com/offers/1b/6841b32328955.jpg"
+  },
+  {
+   "title": "Memoria",
+   "link": "https://www.gamerpower.com/open/memoria-gog-giveaway",
+   "platforms": "PC, GOG",
+   "end_iso": "2026-12-28",
+   "worth": "$19.99",
+   "image": "https://www.gamerpower.com/offers/1b/6b2e7f484d570.jpg"
   },
   {
    "title": "Calico",
