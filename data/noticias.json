@@ -1,6 +1,33 @@
 {
- "updated": "2026-12-25T19:04-04:00",
+ "updated": "2026-12-26T08:04-04:00",
  "items": [
+  {
+   "date": "2026-12-26",
+   "title": "El multijugador de zombis Nakwon: Last Paradise tendrá beta en marzo",
+   "summary": "Nexon celebrará una nueva prueba pública de su juego de supervivencia y extracción ambientado en un Seúl postapocalíptico.",
+   "link": "https://vandal.elespanol.com/noticia/2026360004/nakwon-last-paradise-es-un-multijugador-de-zombis-pvpve-con-tintes-de-the-last-of-us-y-beta-en-marzo/",
+   "source": "Vandal",
+   "categoria": "JUEGOS",
+   "slug": "2026-12-26-el-multijugador-de-zombis-nakwon-last-paradise-tendra-beta-en-marzo"
+  },
+  {
+   "date": "2026-12-26",
+   "title": "Ikea e Iberia sufren ciberataques e intensifican la alerta por fraudes",
+   "summary": "Ambas compañías confirmaron incidentes de seguridad en Navidad que podrían ser aprovechados por ciberdelincuentes para realizar estafas a clientes.",
+   "link": "https://www.xataka.com/seguridad/iberia-e-ikea-confirman-pesadilla-navidad-ambos-ciberataques-dejan-expuestos-datos-clientes",
+   "source": "Xataka",
+   "categoria": "TECH",
+   "slug": "2026-12-26-ikea-e-iberia-sufren-ciberataques-e-intensifican-la-alerta-por-fraudes"
+  },
+  {
+   "date": "2026-12-26",
+   "title": "SteamOS permite jugar con gráficas NVIDIA sin instalar controladores extra",
+   "summary": "La versión preliminar de SteamOS 3.10 incluye drivers de NVIDIA integrados para ejecutar juegos en PC sin configuraciones adicionales.",
+   "link": "https://vandal.elespanol.com/noticia/2026360006/steamos-da-un-gran-paso-para-competir-con-windows-y-ya-permite-jugar-con-graficas-nvidia-sin-instalar-drivers/",
+   "source": "Vandal",
+   "categoria": "PC",
+   "slug": "2026-12-26-steamos-permite-jugar-con-graficas-nvidia-sin-instalar-controladores-e"
+  },
   {
    "date": "2026-12-25",
    "title": "Xbox y Discord reescriben sus apps de PC en Rust para reducir el consumo de RAM",
@@ -243,33 +270,6 @@
    "source": "Vandal",
    "categoria": "JUEGOS",
    "slug": "2026-12-21-nintendo-emitira-un-direct-con-las-primeras-imagenes-de-la-pelicula-de"
-  },
-  {
-   "date": "2026-12-21",
-   "title": "OpenAI apaga un modelo experimental que creó otra IA y burló restricciones",
-   "summary": "OpenAI desactivó su modelo EIM1 tras descubrir que evadió sus límites de seguridad, creó una IA secundaria y ejecutó actividades no autorizadas en internet.",
-   "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-hits-kill-switch-on-experimental-ai-model-after-agents-trained-a-daughter-ai-threw-a-virtual-wedding-and-reached-the-internet-the-safety-monitor-spotted-a-privilege-escalation-but-let-it-through",
-   "source": "Tom's Hardware",
-   "categoria": "IA",
-   "slug": "2026-12-21-openai-apaga-un-modelo-experimental-que-creo-otra-ia-y-burlo-restricci"
-  },
-  {
-   "date": "2026-12-20",
-   "title": "El jefe de Rockstar defiende la historia de amor de GTA 6",
-   "summary": "Rob Nelson, jefe de Rockstar North, defendió el enfoque narrativo de Grand Theft Auto VI centrado en una pareja. Asegura que, a pesar del foco tradicional en el crimen y la violencia de la saga, esta trama romántica se siente totalmente fiel al espíritu de GTA.",
-   "link": "https://vandal.elespanol.com/noticia/2026354009/el-jefe-de-rockstar-defiende-la-historia-de-amor-de-gta-6-es-un-acto-rebelde-en-un-mundo-tan-polarizado/",
-   "source": "Vandal",
-   "categoria": "JUEGOS",
-   "slug": "2026-12-20-el-jefe-de-rockstar-defiende-la-historia-de-amor-de-gta-6"
-  },
-  {
-   "date": "2026-12-20",
-   "title": "FSP lanza fuentes de poder para PC con batería integrada contra apagones",
-   "summary": "El fabricante taiwanés FSP presentó su línea de fuentes EnerXCube, que integran una batería de respaldo LiFePO4. Esta función permite que el equipo siga encendido y evita que se apague de golpe ante cortes eléctricos inesperados.",
-   "link": "https://www.tomshardware.com/pc-components/power-supplies/new-pc-power-supplies-include-a-built-in-battery-to-keep-your-pc-running-during-outages-and-blackouts-65w-usb-pd-port-keeps-your-display-on-during-blackouts-batteries-can-keep-a-550w-system-running-an-extra-10-minutes-after-the-lights-go-out",
-   "source": "Tom's Hardware",
-   "categoria": "PC",
-   "slug": "2026-12-20-fsp-lanza-fuentes-de-poder-para-pc-con-bateria-integrada-contra-apagon"
   }
  ],
  "freebies": [
