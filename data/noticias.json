@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-26T13:04-04:00",
+ "updated": "2026-12-26T19:01-04:00",
  "items": [
+  {
+   "date": "2026-12-26",
+   "title": "Valve sube el precio de Steam Deck OLED unos 200 euros por la crisis de componentes",
+   "summary": "La crisis de componentes ha obligado a Valve a encarecer su consola portátil Steam Deck OLED en alrededor de 200 euros. Este incremento aleja al dispositivo de su propuesta original como puerta de entrada asequible al juego de PC en formato portátil.",
+   "link": "https://www.3djuegos.com/pc/noticias/valve-subio-mucho-precio-steam-deck-consecuencias-estan-siendo-devastadoras",
+   "source": "3DJuegos",
+   "categoria": "CONSOLAS",
+   "slug": "2026-12-26-valve-sube-el-precio-de-steam-deck-oled-unos-200-euros-por-la-crisis-d"
+  },
   {
    "date": "2026-12-26",
    "title": "Logran ejecutar macOS de forma nativa en una Raspberry Pi 5",
@@ -261,15 +270,6 @@
    "source": "Vandal",
    "categoria": "OFERTAS",
    "slug": "2026-12-21-playstation-store-inicia-sus-rebajas-de-enero-con-miles-de-titulos-con"
-  },
-  {
-   "date": "2026-12-21",
-   "title": "NetEase anuncia el cierre definitivo de Destiny: Rising para móviles",
-   "summary": "NetEase Games clausurará y retirará de las tiendas digitales el shooter gratuito Destiny: Rising, desarrollado bajo la licencia de Bungie.",
-   "link": "https://www.3djuegos.com/juegos/destiny-rising/noticias/primer-destiny-desarrollado-bungie-cierra-10-millones-personas-se-apuntaron-para-jugarlo-no-cumplira-ano-medio-vida",
-   "source": "3DJuegos",
-   "categoria": "MOVILES",
-   "slug": "2026-12-21-netease-anuncia-el-cierre-definitivo-de-destiny-rising-para-moviles"
   }
  ],
  "freebies": [
