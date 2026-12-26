@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-26T12:04-04:00",
+ "updated": "2026-12-26T13:04-04:00",
  "items": [
+  {
+   "date": "2026-12-26",
+   "title": "Logran ejecutar macOS de forma nativa en una Raspberry Pi 5",
+   "summary": "Las herramientas de código abierto Project Malum y Pectin permiten instalar y ejecutar macOS directamente en una Raspberry Pi 5 con un solo comando. El proyecto utiliza traducción de kernelcache y un controlador gráfico personalizado basado en Metal.",
+   "link": "https://www.tomshardware.com/raspberry-pi/macos-27-runs-natively-on-a-raspberry-pi-5-with-a-single-command-open-source-project-malum-and-pectin-tools-use-custom-metal-drivers-and-kernelcache-translation-no-emulation-required",
+   "source": "Tom's Hardware",
+   "categoria": "TECH",
+   "slug": "2026-12-26-logran-ejecutar-macos-de-forma-nativa-en-una-raspberry-pi-5"
+  },
   {
    "date": "2026-12-26",
    "title": "El multijugador de zombis Nakwon: Last Paradise tendrá beta en marzo",
@@ -261,25 +270,16 @@
    "source": "3DJuegos",
    "categoria": "MOVILES",
    "slug": "2026-12-21-netease-anuncia-el-cierre-definitivo-de-destiny-rising-para-moviles"
-  },
-  {
-   "date": "2026-12-21",
-   "title": "Nintendo emitirá un Direct con las primeras imágenes de la película de Zelda",
-   "summary": "Shigeru Miyamoto presentará en una transmisión oficial el primer adelanto en vídeo de la esperada adaptación cinematográfica de The Legend of Zelda.",
-   "link": "https://vandal.elespanol.com/noticia/2026355010/donde-ver-el-nintendo-direct-de-la-pelicula-de-the-legend-of-zelda-y-a-que-hora-empieza/",
-   "source": "Vandal",
-   "categoria": "JUEGOS",
-   "slug": "2026-12-21-nintendo-emitira-un-direct-con-las-primeras-imagenes-de-la-pelicula-de"
   }
  ],
  "freebies": [
   {
-   "title": "DEATHLOOP",
-   "link": "https://www.gamerpower.com/open/deathloop-epic-games-giveaway",
+   "title": "UNBEATABLE",
+   "link": "https://www.gamerpower.com/open/unbeatable-epic-games-giveaway",
    "platforms": "PC, Epic Games Store",
-   "end_iso": "2026-12-26",
-   "worth": "$59.99",
-   "image": "https://www.gamerpower.com/offers/1b/6841b32328955.jpg"
+   "end_iso": "2026-12-27",
+   "worth": "$27.99",
+   "image": "https://www.gamerpower.com/offers/1b/6b2fe5aef27a2.jpg"
   },
   {
    "title": "Memoria",
