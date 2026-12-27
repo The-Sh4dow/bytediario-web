@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-27T10:00-04:00",
+ "updated": "2026-12-27T13:00-04:00",
  "items": [
+  {
+   "date": "2026-12-27",
+   "title": "El sitio de torrents EZTV sufre un secuestro y distribuye malware para Windows",
+   "summary": "El popular portal de torrents EZTV ha sido comprometido, reemplazando sus enlaces magnet y archivos .torrent por archivos .zip maliciosos con un ejecutable de Windows. Según pruebas de TorrentFreak, 498 de 500 listados analizados están afectados, incluyendo archivos antiguos desde 2016.",
+   "link": "https://www.tomshardware.com/tech-industry/cyber-security/popular-torrent-site-eztv-hijacked-with-windows-malware-498-of-500-tested-listings-affected-some-antivirus-tools-fail-to-flag-it",
+   "source": "Tom's Hardware",
+   "categoria": "PC",
+   "slug": "2026-12-27-el-sitio-de-torrents-eztv-sufre-un-secuestro-y-distribuye-malware-para"
+  },
   {
    "date": "2026-12-27",
    "title": "Devolver Digital publicará el juego de supervivencia zombi 'God Save Birmingham'",
@@ -261,26 +270,9 @@
    "source": "Vandal",
    "categoria": "IA",
    "slug": "2026-12-22-openai-muestra-gpt-ada-creando-un-juego-3d-completo-tras-pruebas-con-e"
-  },
-  {
-   "date": "2026-12-22",
-   "title": "La NVIDIA RTX 3070 Ti vuelve al mercado europeo por 700 euros",
-   "summary": "Gigabyte presenta una nueva versión de la GeForce RTX 3070 Ti de 8 GB, listada en Alemania para llegar el 28 de diciembre.",
-   "link": "https://vandal.elespanol.com/noticia/2026356009/la-nvidia-geforce-rtx-3070-ti-reaparece-en-europa-cinco-anos-despues-y-una-tienda-ya-la-lista-por-700-euros/",
-   "source": "Vandal",
-   "categoria": "PC",
-   "slug": "2026-12-22-la-nvidia-rtx-3070-ti-vuelve-al-mercado-europeo-por-700-euros"
   }
  ],
  "freebies": [
-  {
-   "title": "UNBEATABLE",
-   "link": "https://www.gamerpower.com/open/unbeatable-epic-games-giveaway",
-   "platforms": "PC, Epic Games Store",
-   "end_iso": "2026-12-27",
-   "worth": "$27.99",
-   "image": "https://www.gamerpower.com/offers/1b/6b2fe5aef27a2.jpg"
-  },
   {
    "title": "Memoria",
    "link": "https://www.gamerpower.com/open/memoria-gog-giveaway",
@@ -288,6 +280,14 @@
    "end_iso": "2026-12-28",
    "worth": "$19.99",
    "image": "https://www.gamerpower.com/offers/1b/6b2e7f484d570.jpg"
+  },
+  {
+   "title": "Monument Valley 3",
+   "link": "https://www.gamerpower.com/open/monument-valley-3-epic-games-giveaway",
+   "platforms": "PC, Epic Games Store",
+   "end_iso": "2026-12-28",
+   "worth": "$14.99",
+   "image": "https://www.gamerpower.com/offers/1b/6b313689dea99.jpg"
   },
   {
    "title": "Calico",
