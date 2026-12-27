@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-26T19:01-04:00",
+ "updated": "2026-12-27T08:04-04:00",
  "items": [
+  {
+   "date": "2026-12-27",
+   "title": "Devolver Digital publicará el juego de supervivencia zombi 'God Save Birmingham'",
+   "summary": "El título estrena tráiler y confirma su lanzamiento en acceso anticipado para PC de la mano de la conocida editora.",
+   "link": "https://vandal.elespanol.com/noticia/2026361002/el-juego-se-supervivencia-zombi-medieval-consigue-nueva-editora-y-god-save-birmingham-estrena-nuevo-trailer/",
+   "source": "Vandal",
+   "categoria": "JUEGOS",
+   "slug": "2026-12-27-devolver-digital-publicara-el-juego-de-supervivencia-zombi-god-save-bi"
+  },
+  {
+   "date": "2026-12-27",
+   "title": "'El Señor de los Anillos' llegará a Fortnite en su próxima actualización",
+   "summary": "Epic Games anuncia un evento de colaboración que llevará a Gandalf y otros personajes al popular juego multijugador.",
+   "link": "https://www.nintendolife.com/news/2026/12/the-lord-of-the-rings-journeys-into-fortnites-next-update",
+   "source": "Nintendo Life",
+   "categoria": "JUEGOS",
+   "slug": "2026-12-27-el-senor-de-los-anillos-llegara-a-fortnite-en-su-proxima-actualizacion"
+  },
+  {
+   "date": "2026-12-27",
+   "title": "El productor de Zelda afirma que Switch 2 aún tiene potencial sin explorar",
+   "summary": "Eiji Aonuma asegura que Nintendo confía en exprimir aún más las capacidades de su nueva consola en futuros proyectos.",
+   "link": "https://www.nintendolife.com/news/2026/12/zelda-producer-eiji-aonuma-says-switch-2-still-has-a-lot-of-untapped-potential",
+   "source": "Nintendo Life",
+   "categoria": "CONSOLAS",
+   "slug": "2026-12-27-el-productor-de-zelda-afirma-que-switch-2-aun-tiene-potencial-sin-expl"
+  },
+  {
+   "date": "2026-12-27",
+   "title": "WhatsApp actualiza su cifrado para protegerse de la computación cuántica",
+   "summary": "Meta despliega una protección poscuántica híbrida en el cifrado de WhatsApp tras las advertencias sobre futuras amenazas cibernéticas.",
+   "link": "https://www.xataka.com/aplicaciones/whatsapp-cambia-cifrado-sus-mensajes-para-amenaza-que-no-existe-ordenador-cuantico",
+   "source": "Xataka",
+   "categoria": "TECH",
+   "slug": "2026-12-27-whatsapp-actualiza-su-cifrado-para-protegerse-de-la-computacion-cuanti"
+  },
   {
    "date": "2026-12-26",
    "title": "Valve sube el precio de Steam Deck OLED unos 200 euros por la crisis de componentes",
@@ -234,42 +270,6 @@
    "source": "Vandal",
    "categoria": "PC",
    "slug": "2026-12-22-la-nvidia-rtx-3070-ti-vuelve-al-mercado-europeo-por-700-euros"
-  },
-  {
-   "date": "2026-12-22",
-   "title": "YouTube ya funciona en Android Auto: compatibilidad y requisitos",
-   "summary": "Google comienza a desplegar YouTube en Android Auto y actualiza su página de soporte con los coches y móviles compatibles.",
-   "link": "https://www.xataka.com/aplicaciones/youtube-funciona-android-auto-que-coches-compatibles-como-comprobar-tu-movil-sirve",
-   "source": "Xataka",
-   "categoria": "MOVILES",
-   "slug": "2026-12-22-youtube-ya-funciona-en-android-auto-compatibilidad-y-requisitos"
-  },
-  {
-   "date": "2026-12-21",
-   "title": "Anthropic presenta sus nuevos modelos Claude Opus 5.6 y Sonnet 5.6",
-   "summary": "Anthropic ha lanzado oficialmente Claude Opus 5.6 y Sonnet 5.6, sus modelos de inteligencia artificial más recientes. Diseñados para ofrecer un rendimiento superior en programación y entornos profesionales, prometen resolver tareas complejas con mayor precisión.",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-   "source": "The Verge",
-   "categoria": "IA",
-   "slug": "2026-12-21-anthropic-presenta-sus-nuevos-modelos-claude-opus-5-6-y-sonnet-5-6"
-  },
-  {
-   "date": "2026-12-21",
-   "title": "S.T.A.L.K.E.R. 2 estrena soporte oficial de mods en PS5",
-   "summary": "Los jugadores de PlayStation 5 ya pueden instalar modificaciones directamente en S.T.A.L.K.E.R. 2: Heart of Chornobyl gracias a un navegador integrado en el juego. Esta actualización acerca las ventajas de la comunidad de PC a la consola de Sony.",
-   "link": "https://blog.playstation.com/2026/12/21/s-t-a-l-k-e-r-2-mods-arrive-on-ps5-ready-to-install-today/",
-   "source": "PlayStation Blog",
-   "categoria": "CONSOLAS",
-   "slug": "2026-12-21-s-t-a-l-k-e-r-2-estrena-soporte-oficial-de-mods-en-ps5"
-  },
-  {
-   "date": "2026-12-21",
-   "title": "PlayStation Store inicia sus Rebajas de enero con miles de títulos con descuento",
-   "summary": "Sony ha activado su campaña de fin de año con rebajas en juegos completos, pases de temporada y complementos para PS4 y PS5.",
-   "link": "https://vandal.elespanol.com/noticia/2026355011/playstation-store-rebaja-miles-de-juegos-para-ps4-y-ps5-en-su-nueva-promocion-rebajas-de-enero/",
-   "source": "Vandal",
-   "categoria": "OFERTAS",
-   "slug": "2026-12-21-playstation-store-inicia-sus-rebajas-de-enero-con-miles-de-titulos-con"
   }
  ],
  "freebies": [
