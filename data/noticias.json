@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-27T13:00-04:00",
+ "updated": "2026-12-27T19:04-04:00",
  "items": [
+  {
+   "date": "2026-12-27",
+   "title": "Microsoft prepara tecnología para acelerar la carga de juegos de Steam en Windows 11",
+   "summary": "Microsoft llevará una nueva función a Windows 11 para reducir los tiempos de carga en tiendas como Steam y Epic Games Store. La herramienta busca mejorar el rendimiento de los videojuegos sin necesidad de actualizar la memoria RAM.",
+   "link": "https://vandal.elespanol.com/noticia/2026361011/con-la-ram-por-las-nubes-microsoft-quiere-que-los-juegos-de-steam-arranquen-mas-rapido-en-tu-pc-actual/",
+   "source": "Vandal",
+   "categoria": "PC",
+   "slug": "2026-12-27-microsoft-prepara-tecnologia-para-acelerar-la-carga-de-juegos-de-steam"
+  },
   {
    "date": "2026-12-27",
    "title": "El sitio de torrents EZTV sufre un secuestro y distribuye malware para Windows",
@@ -261,15 +270,6 @@
    "source": "Tom's Hardware",
    "categoria": "TECH",
    "slug": "2026-12-22-ee-uu-aprueba-tres-leyes-para-endurecer-el-control-de-chips-de-ia-haci"
-  },
-  {
-   "date": "2026-12-22",
-   "title": "OpenAI muestra GPT-Ada creando un juego 3D completo tras pruebas con Epic Games",
-   "summary": "Un equipo de OpenAI usó su nueva IA GPT-Ada para convertir una película animada en un juego de plataformas 3D ya disponible gratis.",
-   "link": "https://vandal.elespanol.com/noticia/2026356003/el-desarrollo-de-videojuegos-nunca-volvera-a-ser-el-mismo-dice-epic-games-tras-probar-la-nueva-ia-de-openai/",
-   "source": "Vandal",
-   "categoria": "IA",
-   "slug": "2026-12-22-openai-muestra-gpt-ada-creando-un-juego-3d-completo-tras-pruebas-con-e"
   }
  ],
  "freebies": [
