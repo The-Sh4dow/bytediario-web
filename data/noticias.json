@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-28T13:02-04:00",
+ "updated": "2026-12-28T19:04-04:00",
  "items": [
+  {
+   "date": "2026-12-28",
+   "title": "Sony usa datos de usuarios de PlayStation para entrenar modelos de IA",
+   "summary": "Sony actualizó su política de privacidad global para notificar a los usuarios de PlayStation que utiliza sus datos personales en el desarrollo y entrenamiento de Inteligencia Artificial. La medida entró en vigor a finales de septiembre.",
+   "link": "https://vandal.elespanol.com/noticia/2026362022/sony-utiliza-tus-datos-personales-para-el-desarrollo-y-el-entrenamiento-de-la-ia-desde-finales-de-septiembre/",
+   "source": "Vandal",
+   "categoria": "CONSOLAS",
+   "slug": "2026-12-28-sony-usa-datos-de-usuarios-de-playstation-para-entrenar-modelos-de-ia"
+  },
   {
    "date": "2026-12-28",
    "title": "Epic Games Store regala Alien: Isolation para PC por tiempo limitado",
@@ -261,15 +270,6 @@
    "source": "Vandal",
    "categoria": "TECH",
    "slug": "2026-12-23-ee-uu-demanda-a-roblox-y-a-su-ceo-por-poner-en-riesgo-a-menores"
-  },
-  {
-   "date": "2026-12-23",
-   "title": "LG anuncia un nuevo panel OLED de 97 pulgadas con un 140% más de brillo",
-   "summary": "LG Display presentará en el CES un panel OLED gigante de 97 pulgadas que promete duplicar con creces los niveles de luminosidad habituales.",
-   "link": "https://www.xataka.com/televisores/panel-oled-grande-mundo-sigue-midiendo-97-pulgadas-lg-promete-ahora-140-brillo",
-   "source": "Xataka",
-   "categoria": "TECH",
-   "slug": "2026-12-23-lg-anuncia-un-nuevo-panel-oled-de-97-pulgadas-con-un-140-mas-de-brillo"
   }
  ],
  "freebies": [
@@ -340,6 +340,33 @@
  ],
  "security": [
   {
+   "cve": "CVE-2026-155261",
+   "vendor": "Rocket Software",
+   "product": "Rocket Terminal Emulator",
+   "summary": "Afecta a Rocket Terminal Emulator Web Edition y permite a un atacante remoto sin autenticación usar la aplicación como proxy para acceder a redes internas o no alcanzables.",
+   "added": "2026-12-28",
+   "ransomware": false,
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155261"
+  },
+  {
+   "cve": "CVE-2026-152654",
+   "vendor": "SonicWall",
+   "product": "SMA1000 Appliances",
+   "summary": "Afecta a los dispositivos SonicWall SMA1000 y permite a un atacante remoto saltarse la autenticación, modificar ajustes de seguridad y potencialmente tomar el control total del sistema operativo.",
+   "added": "2026-12-28",
+   "ransomware": false,
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654"
+  },
+  {
+   "cve": "CVE-2026-139968",
+   "vendor": "Six Apart",
+   "product": "Movable Type",
+   "summary": "Afecta a la plataforma Six Apart Movable Type y permite a un atacante remoto no autenticado ejecutar código Perl arbitrario en el servidor vulnerado.",
+   "added": "2026-12-28",
+   "ransomware": false,
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-139968"
+  },
+  {
    "cve": "CVE-2026-156442",
    "vendor": "Quantum",
    "product": "CatDV",
@@ -347,33 +374,6 @@
    "added": "2026-12-23",
    "ransomware": false,
    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442"
-  },
-  {
-   "cve": "CVE-2026-156441",
-   "vendor": "Quantum",
-   "product": "CatDV",
-   "summary": "Afecta a Quantum CatDV Server y permite a atacantes remotos sin credenciales crear cuentas con privilegios de administrador para tomar el control del sistema.",
-   "added": "2026-12-23",
-   "ransomware": false,
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441"
-  },
-  {
-   "cve": "CVE-2026-144980",
-   "vendor": "Six Apart",
-   "product": "Movable Type",
-   "summary": "Afecta al gestor Movable Type y permite a atacantes remotos no autenticados acceder sin permiso a información confidencial mediante su interfaz de datos.",
-   "added": "2026-12-23",
-   "ransomware": false,
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980"
-  },
-  {
-   "cve": "CVE-2026-125615",
-   "vendor": "Six Apart",
-   "product": "Movable Type",
-   "summary": "Afecta a Movable Type y permite a atacantes remotos sin autorización ejecutar comandos maliciosos directamente en el sistema operativo del servidor.",
-   "added": "2026-12-23",
-   "ransomware": false,
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615"
   }
  ]
 }
