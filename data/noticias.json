@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-28T08:04-04:00",
+ "updated": "2026-12-28T13:02-04:00",
  "items": [
+  {
+   "date": "2026-12-28",
+   "title": "Epic Games Store regala Alien: Isolation para PC por tiempo limitado",
+   "summary": "Epic Games ha anunciado que ya se puede reclamar Alien: Isolation de forma totalmente gratuita en su tienda digital para PC. La promoción estará disponible hasta el 29 de diciembre a las 17:00 horas.",
+   "link": "https://vandal.elespanol.com/noticia/2026362021/el-mejor-juego-de-alien-ya-puede-ser-tuyo-gratis-y-para-siempre-epic-games-store-regala-alien-isolation/",
+   "source": "Vandal",
+   "categoria": "OFERTAS",
+   "slug": "2026-12-28-epic-games-store-regala-alien-isolation-para-pc-por-tiempo-limitado"
+  },
   {
    "date": "2026-12-28",
    "title": "Nioh 3 alcanza su precio mínimo histórico en Steam con un 59% de descuento",
@@ -261,33 +270,16 @@
    "source": "Xataka",
    "categoria": "TECH",
    "slug": "2026-12-23-lg-anuncia-un-nuevo-panel-oled-de-97-pulgadas-con-un-140-mas-de-brillo"
-  },
-  {
-   "date": "2026-12-23",
-   "title": "The Legend of Zelda supera los 163 millones de copias vendidas globalmente",
-   "summary": "Nintendo confirma las impresionantes cifras de ventas globales de la saga The Legend of Zelda tras el estreno de su primer tráiler.",
-   "link": "https://vandal.elespanol.com/noticia/2026357012/the-legend-of-zelda-confirma-sus-ventas-globales-supera-los-163-millones-de-copias/",
-   "source": "Vandal",
-   "categoria": "CONSOLAS",
-   "slug": "2026-12-23-the-legend-of-zelda-supera-los-163-millones-de-copias-vendidas-globalm"
   }
  ],
  "freebies": [
   {
-   "title": "Memoria",
-   "link": "https://www.gamerpower.com/open/memoria-gog-giveaway",
-   "platforms": "PC, GOG",
-   "end_iso": "2026-12-28",
-   "worth": "$19.99",
-   "image": "https://www.gamerpower.com/offers/1b/6b2e7f484d570.jpg"
-  },
-  {
-   "title": "Monument Valley 3",
-   "link": "https://www.gamerpower.com/open/monument-valley-3-epic-games-giveaway",
+   "title": "Alien: Isolation",
+   "link": "https://www.gamerpower.com/open/free-alien-isolation-epic-store",
    "platforms": "PC, Epic Games Store",
-   "end_iso": "2026-12-28",
-   "worth": "$14.99",
-   "image": "https://www.gamerpower.com/offers/1b/6b313689dea99.jpg"
+   "end_iso": "2026-12-29",
+   "worth": "$39.99",
+   "image": "https://www.gamerpower.com/offers/1b/6b32885ca554c.jpg"
   },
   {
    "title": "Calico",
@@ -336,6 +328,14 @@
    "end_iso": "2027-01-09",
    "worth": "$4.99",
    "image": "https://www.gamerpower.com/offers/1b/6b1a077733ee3.jpg"
+  },
+  {
+   "title": "Bunnyhop",
+   "link": "https://www.gamerpower.com/open/bunnyhop-epic-games-giveaway",
+   "platforms": "PC, Epic Games Store",
+   "end_iso": "2026-12-31",
+   "worth": "$4.99",
+   "image": "https://www.gamerpower.com/offers/1b/6b207153c5fa5.jpg"
   }
  ],
  "security": [
