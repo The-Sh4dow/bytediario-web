@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-27T19:04-04:00",
+ "updated": "2026-12-28T08:04-04:00",
  "items": [
+  {
+   "date": "2026-12-28",
+   "title": "Nioh 3 alcanza su precio mínimo histórico en Steam con un 59% de descuento",
+   "summary": "El aclamado RPG de acción de Team Ninja recibe su rebaja más profunda hasta la fecha durante las ofertas de la plataforma de Valve.",
+   "link": "https://vandal.elespanol.com/noticia/2026362010/salio-este-ano-y-ya-esta-rebajado-un-59-en-steam-nioh-3-alcanza-su-precio-minimo-historico-en-pc/",
+   "source": "Vandal",
+   "categoria": "OFERTAS",
+   "slug": "2026-12-28-nioh-3-alcanza-su-precio-minimo-historico-en-steam-con-un-59-de-descue"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Asus elimina la mención a gráficas de nueva generación para su evento del CES",
+   "summary": "La compañía modificó su anuncio oficial retirando las referencias a nuevas GPU, sugiriendo que no habrá tarjetas de nueva arquitectura en la feria.",
+   "link": "https://www.tomshardware.com/pc-components/gpus/asus-quietly-scrubs-next-generation-graphics-cards-from-ces-2027-tease-january-5-rog-event-now-promises-innovative-gpu-and-power-solutions",
+   "source": "Tom's Hardware",
+   "categoria": "PC",
+   "slug": "2026-12-28-asus-elimina-la-mencion-a-graficas-de-nueva-generacion-para-su-evento"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Mistral AI sufre un ciberataque con acceso no autorizado a datos de usuarios",
+   "summary": "La empresa francesa de inteligencia artificial confirmó haber sufrido una brecha de seguridad que expuso información de sus clientes.",
+   "link": "https://www.xataka.com/seguridad/intruso-entro-mistral-ai-noviembre-empresa-aviso-nochebuena-que-se-sabe-que-no-ataque-a-vibe",
+   "source": "Xataka",
+   "categoria": "IA",
+   "slug": "2026-12-28-mistral-ai-sufre-un-ciberataque-con-acceso-no-autorizado-a-datos-de-us"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Kingdom Hearts 4 llegará en 2027 y será uno de los más grandes de la saga",
+   "summary": "Square Enix confirmó que la esperada cuarta entrega numerada de la franquicia se lanzará en 2027 con un volumen de contenido masivo.",
+   "link": "https://vandal.elespanol.com/noticia/2026362011/square-enix-insiste-kingdom-hearts-4-sera-uno-de-los-juegos-mas-grandes-de-la-saga-y-llegara-en-2027/",
+   "source": "Vandal",
+   "categoria": "JUEGOS",
+   "slug": "2026-12-28-kingdom-hearts-4-llegara-en-2027-y-sera-uno-de-los-mas-grandes-de-la-s"
+  },
   {
    "date": "2026-12-27",
    "title": "Microsoft prepara tecnología para acelerar la carga de juegos de Steam en Windows 11",
@@ -234,42 +270,6 @@
    "source": "Vandal",
    "categoria": "CONSOLAS",
    "slug": "2026-12-23-the-legend-of-zelda-supera-los-163-millones-de-copias-vendidas-globalm"
-  },
-  {
-   "date": "2026-12-23",
-   "title": "Samsung anuncia paneles QD-OLED con pico de brillo de 5.200 nits",
-   "summary": "Samsung presenta su nueva generación de paneles QD-OLED para televisores, alcanzando un impresionante pico de hasta 5.200 nits de brillo.",
-   "link": "https://www.xataka.com/televisores/samsung-promete-romper-techo-oled-5-200-nits-su-primer-panel-qd-oled-83-pulgadas",
-   "source": "Xataka",
-   "categoria": "TECH",
-   "slug": "2026-12-23-samsung-anuncia-paneles-qd-oled-con-pico-de-brillo-de-5-200-nits"
-  },
-  {
-   "date": "2026-12-22",
-   "title": "SpaceX logra recuperar las dos etapas de Starship en un mismo vuelo",
-   "summary": "En su vuelo 16, SpaceX completó con éxito sus tres objetivos principales: recuperar el propulsor Super Heavy, desplegar 24 satélites V3 de Starlink y recuperar también la nave Starship.",
-   "link": "https://www.xataka.com/espacio/spacex-ha-conseguido-starship-recupera-sus-dos-etapas-vuelo-abre-nueva-era-espacial",
-   "source": "Xataka",
-   "categoria": "TECH",
-   "slug": "2026-12-22-spacex-logra-recuperar-las-dos-etapas-de-starship-en-un-mismo-vuelo"
-  },
-  {
-   "date": "2026-12-22",
-   "title": "Nintendo estrena el primer tráiler de la película de The Legend of Zelda",
-   "summary": "Nintendo ha publicado el primer tráiler oficial de la película de The Legend of Zelda. Shigeru Miyamoto, creador de la saga, presentó el avance durante un Nintendo Direct especial dedicado a esta coproducción con Sony Pictures.",
-   "link": "https://www.xataka.com/cine-y-tv/nintendo-muestra-primer-trailer-oficial-pelicula-the-legend-of-zelda",
-   "source": "Xataka",
-   "categoria": "JUEGOS",
-   "slug": "2026-12-22-nintendo-estrena-el-primer-trailer-de-la-pelicula-de-the-legend-of-zel"
-  },
-  {
-   "date": "2026-12-22",
-   "title": "EE. UU. aprueba tres leyes para endurecer el control de chips de IA hacia China",
-   "summary": "El Congreso estadounidense aprobó por unanimidad nuevas restricciones a la exportación de semiconductores, herramientas de fabricación y medidas contra el contrabando.",
-   "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/congress-unanimously-passes-three-bill-china-ai-chip-crackdown-package-targets-asml-chipmaking-tools-adds-smuggling-safeguards-and-curbs-trumps-license-power",
-   "source": "Tom's Hardware",
-   "categoria": "TECH",
-   "slug": "2026-12-22-ee-uu-aprueba-tres-leyes-para-endurecer-el-control-de-chips-de-ia-haci"
   }
  ],
  "freebies": [
