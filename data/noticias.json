@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-29T08:03-04:00",
+ "updated": "2026-12-29T13:04-04:00",
  "items": [
+  {
+   "date": "2026-12-29",
+   "title": "Google confirma el robo del código fuente de dos de sus modelos de IA Gemini",
+   "summary": "Google admitió que un atacante logró vulnerar un entorno de pruebas en la nube y sustraer código de los modelos Gemini 4 Hydrogen y Gemini 4 Carbon. La intrusión se produjo a finales de diciembre.",
+   "link": "https://www.xataka.com/seguridad/google-ha-confirmado-robo-codigo-dos-modelos-gemini-4-que-no-ha-dicho-cuanto-se-han-llevado",
+   "source": "Xataka",
+   "categoria": "IA",
+   "slug": "2026-12-29-google-confirma-el-robo-del-codigo-fuente-de-dos-de-sus-modelos-de-ia"
+  },
   {
    "date": "2026-12-29",
    "title": "Saber revela la razón del cambio de estudio en el remake de Star Wars: KOTOR",
@@ -261,25 +270,16 @@
    "source": "The Verge",
    "categoria": "TECH",
    "slug": "2026-12-24-la-fcc-prohibe-retroactivamente-drones-y-camaras-de-marcas-vinculadas"
-  },
-  {
-   "date": "2026-12-24",
-   "title": "Nintendo compra PUX Corporation para reforzar su desarrollo de videojuegos",
-   "summary": "Nintendo anunció la adquisición de acciones adicionales de PUX Corporation, especializada en reconocimiento de imágenes mediante IA, para convertirla en su filial.",
-   "link": "https://www.nintendolife.com/news/2026/12/nintendo-to-acquire-new-subsidiary-to-strengthen-its-game-development",
-   "source": "Nintendo Life",
-   "categoria": "CONSOLAS",
-   "slug": "2026-12-24-nintendo-compra-pux-corporation-para-reforzar-su-desarrollo-de-videoju"
   }
  ],
  "freebies": [
   {
-   "title": "Alien: Isolation",
-   "link": "https://www.gamerpower.com/open/free-alien-isolation-epic-store",
+   "title": "The Survivalists",
+   "link": "https://www.gamerpower.com/open/the-survivalists-epic-games-giveaway",
    "platforms": "PC, Epic Games Store",
-   "end_iso": "2026-12-29",
-   "worth": "$39.99",
-   "image": "https://www.gamerpower.com/offers/1b/6b32885ca554c.jpg"
+   "end_iso": "2026-12-30",
+   "worth": "$24.99",
+   "image": "https://www.gamerpower.com/offers/1b/6b33da71e62f7.jpg"
   },
   {
    "title": "Calico",
