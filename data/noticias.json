@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-28T19:04-04:00",
+ "updated": "2026-12-29T08:03-04:00",
  "items": [
+  {
+   "date": "2026-12-29",
+   "title": "Saber revela la razón del cambio de estudio en el remake de Star Wars: KOTOR",
+   "summary": "El CEO de la empresa explicó que decidieron cambiar la desarrolladora del proyecto porque el equipo original se había chocado contra un muro.",
+   "link": "https://vandal.elespanol.com/noticia/2026363011/saber-explica-por-que-el-remake-de-star-wars-kotor-cambio-de-estudio-se-habian-chocado-con-un-muro/",
+   "source": "Vandal",
+   "categoria": "JUEGOS",
+   "slug": "2026-12-29-saber-revela-la-razon-del-cambio-de-estudio-en-el-remake-de-star-wars"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "Un actor demanda a Rockstar por usar su apariencia sin permiso en GTA 6",
+   "summary": "George Anthony Richardson afirma que la compañía creó a un personaje del juego basándose en su físico sin su autorización previa.",
+   "link": "https://vandal.elespanol.com/noticia/2026363004/un-actor-de-gta-6-demanda-a-rockstar-games-defiende-que-han-usado-su-apariencia-sin-permiso/",
+   "source": "Vandal",
+   "categoria": "JUEGOS",
+   "slug": "2026-12-29-un-actor-demanda-a-rockstar-por-usar-su-apariencia-sin-permiso-en-gta"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "Samsung prepara el primer panel QD-OLED con tasa de refresco de 1.100 Hz",
+   "summary": "La compañía surcoreana mostró un adelanto de su nueva tecnología de pantallas orientada a la presentación oficial en el CES 2027.",
+   "link": "https://www.xataka.com/perifericos/samsung-tiene-listo-primer-panel-qd-oled-1-100-hz-reto-sera-encontrar-pc-capaz-aprovecharlo",
+   "source": "Xataka",
+   "categoria": "TECH",
+   "slug": "2026-12-29-samsung-prepara-el-primer-panel-qd-oled-con-tasa-de-refresco-de-1-100"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "Anthropic retira de Claude una función que escaneaba dispositivos sin aviso",
+   "summary": "La compañía eliminó un módulo en su aplicación de escritorio tras recibir críticas por recopilar información de los equipos sin consentimiento del usuario.",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+   "source": "The Verge",
+   "categoria": "IA",
+   "slug": "2026-12-29-anthropic-retira-de-claude-una-funcion-que-escaneaba-dispositivos-sin"
+  },
   {
    "date": "2026-12-28",
    "title": "Sony usa datos de usuarios de PlayStation para entrenar modelos de IA",
@@ -234,42 +270,6 @@
    "source": "Nintendo Life",
    "categoria": "CONSOLAS",
    "slug": "2026-12-24-nintendo-compra-pux-corporation-para-reforzar-su-desarrollo-de-videoju"
-  },
-  {
-   "date": "2026-12-24",
-   "title": "Valve frena los mods de Brotato en Steam por oleada de virus hechos con IA",
-   "summary": "Valve suspendió temporalmente la publicación de nuevos mods de Brotato tras detectar archivos maliciosos cuya creación fue facilitada por inteligencia artificial.",
-   "link": "https://vandal.elespanol.com/noticia/2026358018/la-ia-facilita-una-oleada-de-mods-con-virus-en-uno-de-los-juegos-mejor-valorados-de-steam-y-valve-interviene/",
-   "source": "Vandal",
-   "categoria": "PC",
-   "slug": "2026-12-24-valve-frena-los-mods-de-brotato-en-steam-por-oleada-de-virus-hechos-co"
-  },
-  {
-   "date": "2026-12-23",
-   "title": "Un fallo en NVIDIA App dispara las escrituras en disco tras hacer capturas",
-   "summary": "Un error en la superposición de NVIDIA App provoca que la aplicación reindexe toda la galería tras tomar una sola captura de pantalla. Según reportes, esto hace que un archivo de 5,3 MB se reescriba unas 30.000 veces, acumulando casi 7 terabytes de escrituras en siete semanas.",
-   "link": "https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-app-reportedly-rewrites-one-5-3mb-file-about-30-000-times-after-a-single-screenshot-windows-logged-nearly-7-terabytes-of-overlay-writes-in-seven-weeks",
-   "source": "Tom's Hardware",
-   "categoria": "PC",
-   "slug": "2026-12-23-un-fallo-en-nvidia-app-dispara-las-escrituras-en-disco-tras-hacer-capt"
-  },
-  {
-   "date": "2026-12-23",
-   "title": "Apple corrige un fallo crítico en las copias de seguridad del iPhone",
-   "summary": "Apple ha solucionado una vulnerabilidad de seguridad detectada en las copias de seguridad del iPhone. La compañía señala que el fallo pudo haberse utilizado en un ataque extremadamente sofisticado.",
-   "link": "https://www.xataka.com/seguridad/apple-ha-corregido-fallo-copias-seguridad-iphone-cree-que-pudo-usarse-ataque-extremadamente-sofisticado",
-   "source": "Xataka",
-   "categoria": "MOVILES",
-   "slug": "2026-12-23-apple-corrige-un-fallo-critico-en-las-copias-de-seguridad-del-iphone"
-  },
-  {
-   "date": "2026-12-23",
-   "title": "EE. UU. demanda a Roblox y a su CEO por poner en riesgo a menores",
-   "summary": "La Comisión Federal de Comercio acusa a Roblox de engañar a los padres y vulnerar la privacidad y seguridad de los menores.",
-   "link": "https://vandal.elespanol.com/noticia/2026357005/estados-unidos-demanda-a-roblox-y-a-su-director-ejecutivo-por-enganar-presuntamente-a-los-padres/",
-   "source": "Vandal",
-   "categoria": "TECH",
-   "slug": "2026-12-23-ee-uu-demanda-a-roblox-y-a-su-ceo-por-poner-en-riesgo-a-menores"
   }
  ],
  "freebies": [
