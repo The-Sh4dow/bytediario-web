@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-29T13:04-04:00",
+ "updated": "2026-12-29T19:05-04:00",
  "items": [
+  {
+   "date": "2026-12-29",
+   "title": "Epic Games Store regala 'The Survivalists' para PC por tiempo limitado",
+   "summary": "Epic Games continúa con sus regalos de temporada y ofrece gratis 'The Survivalists' en su tienda digital de PC. Puedes reclamarlo sin costo alguno y conservarlo para siempre en tu biblioteca personal si lo añades a tu cuenta antes de que finalice la promoción.",
+   "link": "https://vandal.elespanol.com/noticia/2026363024/epic-games-store-regala-un-nuevo-juego-de-supervivencia-que-ya-puedes-reclamar-gratis-solo-por-hoy/",
+   "source": "Vandal",
+   "categoria": "OFERTAS",
+   "slug": "2026-12-29-epic-games-store-regala-the-survivalists-para-pc-por-tiempo-limitado"
+  },
   {
    "date": "2026-12-29",
    "title": "Google confirma el robo del código fuente de dos de sus modelos de IA Gemini",
@@ -261,15 +270,6 @@
    "source": "Tom's Hardware",
    "categoria": "IA",
    "slug": "2026-12-24-contrabandean-servidores-de-nvidia-a-china-declarados-como-chatarra-qu"
-  },
-  {
-   "date": "2026-12-24",
-   "title": "La FCC prohíbe retroactivamente drones y cámaras de marcas vinculadas a DJI",
-   "summary": "El regulador estadounidense revocó las aprobaciones previas de productos de nueve empresas consideradas de marca blanca de DJI, incluyendo drones Skyrover y cámaras Xtra.",
-   "link": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
-   "source": "The Verge",
-   "categoria": "TECH",
-   "slug": "2026-12-24-la-fcc-prohibe-retroactivamente-drones-y-camaras-de-marcas-vinculadas"
   }
  ],
  "freebies": [
@@ -288,14 +288,6 @@
    "end_iso": "2026-12-31",
    "worth": "$11.99",
    "image": "https://www.gamerpower.com/offers/1b/6b2d4400c38b7.jpg"
-  },
-  {
-   "title": "The Seven Enchantments",
-   "link": "https://www.gamerpower.com/open/the-seven-enchantments-epic-games-giveaway",
-   "platforms": "PC, Epic Games Store",
-   "end_iso": "2026-12-29",
-   "worth": "$9.99",
-   "image": "https://www.gamerpower.com/offers/1b/6b2ee6f83ade8.jpg"
   },
   {
    "title": "Dwarven Realms (Steam) Key",
@@ -336,44 +328,52 @@
    "end_iso": "2026-12-31",
    "worth": "$4.99",
    "image": "https://www.gamerpower.com/offers/1b/6b207153c5fa5.jpg"
+  },
+  {
+   "title": "Together After Dark",
+   "link": "https://www.gamerpower.com/open/together-after-dark-epic-games-giveaway",
+   "platforms": "PC, Epic Games Store",
+   "end_iso": "2027-01-02",
+   "worth": "$2.99",
+   "image": "https://www.gamerpower.com/offers/1b/69cafab460c8e.jpg"
   }
  ],
  "security": [
   {
-   "cve": "CVE-2026-155261",
-   "vendor": "Rocket Software",
-   "product": "Rocket Terminal Emulator",
-   "summary": "Afecta a Rocket Terminal Emulator Web Edition y permite a un atacante remoto sin autenticación usar la aplicación como proxy para acceder a redes internas o no alcanzables.",
-   "added": "2026-12-28",
+   "cve": "CVE-2026-52728",
+   "vendor": "pluginsGLPI",
+   "product": "GenericObject",
+   "summary": "Afecta a los complementos GenericObject de GLPI y permite a usuarios autenticados inyectar código PHP para ejecutar comandos en el servidor web.",
+   "added": "2026-12-29",
    "ransomware": false,
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155261"
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-52728"
   },
   {
-   "cve": "CVE-2026-152654",
-   "vendor": "SonicWall",
-   "product": "SMA1000 Appliances",
-   "summary": "Afecta a los dispositivos SonicWall SMA1000 y permite a un atacante remoto saltarse la autenticación, modificar ajustes de seguridad y potencialmente tomar el control total del sistema operativo.",
-   "added": "2026-12-28",
+   "cve": "CVE-2026-161211",
+   "vendor": "Validator",
+   "product": "Nu.Validator",
+   "summary": "Afecta a Nu.Validator y permite a atacantes remotos no autenticados enviar esquemas maliciosos para ejecutar comandos de forma arbitraria.",
+   "added": "2026-12-29",
    "ransomware": false,
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654"
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-161211"
   },
   {
-   "cve": "CVE-2026-139968",
-   "vendor": "Six Apart",
-   "product": "Movable Type",
-   "summary": "Afecta a la plataforma Six Apart Movable Type y permite a un atacante remoto no autenticado ejecutar código Perl arbitrario en el servidor vulnerado.",
-   "added": "2026-12-28",
+   "cve": "CVE-2026-149358",
+   "vendor": "CAREL",
+   "product": "boss Supervisors",
+   "summary": "Afecta a los supervisores CAREL boss y permite el acceso administrativo remoto debido al uso de credenciales predecibles.",
+   "added": "2026-12-29",
    "ransomware": false,
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-139968"
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-149358"
   },
   {
-   "cve": "CVE-2026-156442",
-   "vendor": "Quantum",
-   "product": "CatDV",
-   "summary": "Afecta a Quantum CatDV Server y permite a un usuario autenticado con permisos alterar o acceder a datos confidenciales del sistema a través de la red.",
-   "added": "2026-12-23",
+   "cve": "CVE-2020-15175",
+   "vendor": "GLPI Project / Teclib",
+   "product": "GLPI",
+   "summary": "Afecta al proyecto GLPI y permite a atacantes remotos exponer archivos sensibles y robar credenciales de administrador eliminando un archivo de protección.",
+   "added": "2026-12-29",
    "ransomware": false,
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442"
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2020-15175"
   }
  ]
 }
