@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-30T13:04-04:00",
+ "updated": "2026-12-30T19:06-04:00",
  "items": [
+  {
+   "date": "2026-12-30",
+   "title": "Hallan referencias al chip de PlayStation 6 en los nuevos controladores de AMD",
+   "summary": "Los últimos controladores de AMD para la arquitectura RDNA 5 contienen referencias al supuesto procesador de PS6. Los datos sugieren que el desarrollo del chip está avanzado y abarcaría tanto una consola de sobremesa como una versión portátil.",
+   "link": "https://vandal.elespanol.com/noticia/2026364030/el-chip-de-ps6-estaria-en-un-estado-avanzado-del-desarrollo-descubren-referencias-en-el-ultimo-driver-de-amd/",
+   "source": "Vandal",
+   "categoria": "CONSOLAS",
+   "slug": "2026-12-30-hallan-referencias-al-chip-de-playstation-6-en-los-nuevos-controladore"
+  },
   {
    "date": "2026-12-30",
    "title": "PlayStation Plus anuncia sus juegos gratuitos para el mes de enero",
@@ -261,15 +270,6 @@
    "source": "Xataka",
    "categoria": "PC",
    "slug": "2026-12-25-xbox-y-discord-reescriben-sus-apps-de-pc-en-rust-para-reducir-el-consu"
-  },
-  {
-   "date": "2026-12-25",
-   "title": "Epic Games regala 'Deathloop' para PC por tiempo limitado",
-   "summary": "Como parte de sus regalos navideños diarios, la Epic Games Store ofrece gratis el aclamado juego de acción y bucles temporales 'Deathloop'. Una vez reclamado, el título se añadirá de forma permanente a tu biblioteca de PC.",
-   "link": "https://www.3djuegos.com/juegos/deathloop/noticias/regalo-navidad-para-todos-jugadores-pc-date-prisa-porque-tienes-poco-tiempo-para-reclamar-deathloop-gratis-via-epic-games",
-   "source": "3DJuegos",
-   "categoria": "OFERTAS",
-   "slug": "2026-12-25-epic-games-regala-deathloop-para-pc-por-tiempo-limitado"
   }
  ],
  "freebies": [
