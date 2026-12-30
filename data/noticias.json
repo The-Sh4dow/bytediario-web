@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-30T08:05-04:00",
+ "updated": "2026-12-30T13:04-04:00",
  "items": [
+  {
+   "date": "2026-12-30",
+   "title": "PlayStation Plus anuncia sus juegos gratuitos para el mes de enero",
+   "summary": "Sony ha revelado los títulos que estarán disponibles sin costo adicional para suscriptores de PlayStation Plus a partir del 5 de enero. Entre las novedades destacan Kena: Bridge of Spirits, Party Animals, Tails of Iron y Ghost of Yōtei Legends.",
+   "link": "https://www.gamespot.com/articles/playstation-plus-essential-free-games-for-january-2027/",
+   "source": "GameSpot",
+   "categoria": "CONSOLAS",
+   "slug": "2026-12-30-playstation-plus-anuncia-sus-juegos-gratuitos-para-el-mes-de-enero"
+  },
   {
    "date": "2026-12-30",
    "title": "Steam revela sus juegos más exitosos del año y la mitad son 'Free to Play'",
@@ -261,25 +270,24 @@
    "source": "3DJuegos",
    "categoria": "OFERTAS",
    "slug": "2026-12-25-epic-games-regala-deathloop-para-pc-por-tiempo-limitado"
-  },
-  {
-   "date": "2026-12-25",
-   "title": "Los procesadores AMD Zen 1 a Zen 4 ganan hasta un 8% de rendimiento en Linux",
-   "summary": "Un parche para Linux 7.5 elimina 67 líneas de código y acelera hasta un 8% ciertas operaciones de gestión de memoria en CPU AMD Zen.",
-   "link": "https://www.tomshardware.com/software/linux/amd-zen-1-to-zen-4-cpus-to-get-performance-boost-after-67-lines-of-linux-code-deleted-certain-memory-operations-up-to-8-percent-faster-with-no-new-code-added",
-   "source": "Tom's Hardware",
-   "categoria": "PC",
-   "slug": "2026-12-25-los-procesadores-amd-zen-1-a-zen-4-ganan-hasta-un-8-de-rendimiento-en"
   }
  ],
  "freebies": [
   {
-   "title": "The Survivalists",
-   "link": "https://www.gamerpower.com/open/the-survivalists-epic-games-giveaway",
+   "title": "Another Crab's Treasure",
+   "link": "https://www.gamerpower.com/open/another-crabs-treasure-epic-games-giveaway",
    "platforms": "PC, Epic Games Store",
-   "end_iso": "2026-12-30",
-   "worth": "$24.99",
-   "image": "https://www.gamerpower.com/offers/1b/6b33da71e62f7.jpg"
+   "end_iso": "2026-12-31",
+   "worth": "$29.99",
+   "image": "https://www.gamerpower.com/offers/1b/6b352b122c532.jpg"
+  },
+  {
+   "title": "Anna's Quest",
+   "link": "https://www.gamerpower.com/open/annas-quest-gog-giveaway",
+   "platforms": "PC, GOG",
+   "end_iso": "2027-01-02",
+   "worth": "$19.99",
+   "image": "https://www.gamerpower.com/offers/1b/6b3510a9390fa.jpg"
   },
   {
    "title": "Calico",
@@ -328,52 +336,44 @@
    "end_iso": "2026-12-31",
    "worth": "$4.99",
    "image": "https://www.gamerpower.com/offers/1b/6b207153c5fa5.jpg"
-  },
-  {
-   "title": "Together After Dark",
-   "link": "https://www.gamerpower.com/open/together-after-dark-epic-games-giveaway",
-   "platforms": "PC, Epic Games Store",
-   "end_iso": "2027-01-02",
-   "worth": "$2.99",
-   "image": "https://www.gamerpower.com/offers/1b/69cafab460c8e.jpg"
   }
  ],
  "security": [
   {
-   "cve": "CVE-2026-52728",
-   "vendor": "pluginsGLPI",
-   "product": "GenericObject",
-   "summary": "Afecta a los complementos GenericObject de GLPI y permite a usuarios autenticados inyectar código PHP para ejecutar comandos en el servidor web.",
-   "added": "2026-12-29",
+   "cve": "CVE-2026-94182",
+   "vendor": "PaperCut",
+   "product": "PaperCut NG/MF",
+   "summary": "Afecta a PaperCut NG/MF. Permite a un atacante remoto sin autenticación obtener un token válido para acceder a funciones protegidas del sistema.",
+   "added": "2026-12-30",
    "ransomware": false,
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-52728"
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-94182"
   },
   {
-   "cve": "CVE-2026-161211",
-   "vendor": "Validator",
-   "product": "Nu.Validator",
-   "summary": "Afecta a Nu.Validator y permite a atacantes remotos no autenticados enviar esquemas maliciosos para ejecutar comandos de forma arbitraria.",
-   "added": "2026-12-29",
+   "cve": "CVE-2026-160619",
+   "vendor": "PaperCut",
+   "product": "MF",
+   "summary": "Afecta a PaperCut MF. Permite a un atacante ejecutar código malicioso con privilegios del servidor tras colocar un archivo manipulado en una ruta sensible.",
+   "added": "2026-12-30",
    "ransomware": false,
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-161211"
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160619"
   },
   {
-   "cve": "CVE-2026-149358",
-   "vendor": "CAREL",
-   "product": "boss Supervisors",
-   "summary": "Afecta a los supervisores CAREL boss y permite el acceso administrativo remoto debido al uso de credenciales predecibles.",
-   "added": "2026-12-29",
+   "cve": "CVE-2026-160618",
+   "vendor": "PaperCut",
+   "product": "NG/MF",
+   "summary": "Afecta a PaperCut NG/MF. Permite a un usuario con privilegios escribir contenido no autorizado en ubicaciones restringidas dentro del servidor de la aplicación.",
+   "added": "2026-12-30",
    "ransomware": false,
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-149358"
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160618"
   },
   {
-   "cve": "CVE-2020-15175",
-   "vendor": "GLPI Project / Teclib",
-   "product": "GLPI",
-   "summary": "Afecta al proyecto GLPI y permite a atacantes remotos exponer archivos sensibles y robar credenciales de administrador eliminando un archivo de protección.",
-   "added": "2026-12-29",
+   "cve": "CVE-2026-160616",
+   "vendor": "PaperCut",
+   "product": "PaperCut NG/MF",
+   "summary": "Afecta a PaperCut NG/MF. Permite a un usuario autenticado sin privilegios modificar la configuración de seguridad y ajustes restringidos a través de una API externa.",
+   "added": "2026-12-30",
    "ransomware": false,
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2020-15175"
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160616"
   }
  ]
 }
