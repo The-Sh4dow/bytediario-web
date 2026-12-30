@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-29T19:05-04:00",
+ "updated": "2026-12-30T08:05-04:00",
  "items": [
+  {
+   "date": "2026-12-30",
+   "title": "Steam revela sus juegos más exitosos del año y la mitad son 'Free to Play'",
+   "summary": "Valve publicó su lista anual de lo más vendido, destacando que el 50% de los títulos con mayores ingresos fueron gratuitos.",
+   "link": "https://www.3djuegos.com/pc/noticias/steam-revela-mejor-2026-mitad-12-juegos-que-dinero-han-generado-gratis",
+   "source": "3DJuegos",
+   "categoria": "PC",
+   "slug": "2026-12-30-steam-revela-sus-juegos-mas-exitosos-del-ano-y-la-mitad-son-free-to-pl"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Google elimina la función de IA 'Camera Coach' de los teléfonos Pixel",
+   "summary": "Tras debutar en los Pixel 10, Google comenzó a retirar la herramienta diseñada para ayudar a tomar mejores fotos.",
+   "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+   "source": "The Verge",
+   "categoria": "MOVILES",
+   "slug": "2026-12-30-google-elimina-la-funcion-de-ia-camera-coach-de-los-telefonos-pixel"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "GTA 6 arrasa en Navidad y superaría los 65 millones de copias vendidas",
+   "summary": "Grand Theft Auto VI se convirtió en el juego más vendido de las fiestas, generando más de 190 millones de euros en una semana.",
+   "link": "https://vandal.elespanol.com/noticia/2026364002/gta-6-arrasa-en-las-ventas-navidenas-el-juego-de-rockstar-superaria-los-65-millones-de-unidades/",
+   "source": "Vandal",
+   "categoria": "JUEGOS",
+   "slug": "2026-12-30-gta-6-arrasa-en-navidad-y-superaria-los-65-millones-de-copias-vendidas"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "SpaceX busca llevar internet a la Luna con su nueva red de satélites Lunarlink",
+   "summary": "SpaceX solicitó permiso a la FCC para desplegar Lunarlink, una red de 605 satélites basada en Starlink para la Luna.",
+   "link": "https://www.xataka.com/espacio/spacex-tiene-plan-para-llevar-internet-a-luna-se-llama-lunarlink-ha-pedido-permiso-para-desplegar-605-satelites",
+   "source": "Xataka",
+   "categoria": "TECH",
+   "slug": "2026-12-30-spacex-busca-llevar-internet-a-la-luna-con-su-nueva-red-de-satelites-l"
+  },
   {
    "date": "2026-12-29",
    "title": "Epic Games Store regala 'The Survivalists' para PC por tiempo limitado",
@@ -234,42 +270,6 @@
    "source": "Tom's Hardware",
    "categoria": "PC",
    "slug": "2026-12-25-los-procesadores-amd-zen-1-a-zen-4-ganan-hasta-un-8-de-rendimiento-en"
-  },
-  {
-   "date": "2026-12-25",
-   "title": "Microsoft exige suscripción de pago para usar las funciones de IA en Bloc de notas y Paint",
-   "summary": "Las siete herramientas de IA del Bloc de notas y el creador de imágenes de Paint ahora requieren Microsoft 365, desde 9,99 dólares al mes.",
-   "link": "https://www.tomshardware.com/software/windows/microsoft-paywalls-notepads-seven-ai-tools-and-paints-image-creator-plans-start-at-usd9-99-per-month-while-generative-erase-stays-free",
-   "source": "Tom's Hardware",
-   "categoria": "PC",
-   "slug": "2026-12-25-microsoft-exige-suscripcion-de-pago-para-usar-las-funciones-de-ia-en-b"
-  },
-  {
-   "date": "2026-12-24",
-   "title": "Sea of Stars está gratis por tiempo limitado en la Epic Games Store",
-   "summary": "Epic Games regala Sea of Stars para PC como parte de su promoción diaria de Navidad. Los usuarios tienen solo 24 horas para reclamar y conservar en su biblioteca este aclamado juego de rol.",
-   "link": "https://vandal.elespanol.com/noticia/2026358027/el-nuevo-juego-gratis-de-epic-games-store-es-uno-de-los-jrpg-modernos-mas-aclamados-sea-of-stars/",
-   "source": "Vandal",
-   "categoria": "OFERTAS",
-   "slug": "2026-12-24-sea-of-stars-esta-gratis-por-tiempo-limitado-en-la-epic-games-store"
-  },
-  {
-   "date": "2026-12-24",
-   "title": "Windows 11 recibirá un controlador NVMe nativo para mejorar el rendimiento de los SSD",
-   "summary": "Microsoft confirmó que trabaja en llevar un controlador NVMe nativo a Windows 11, tras haberlo introducido en Windows Server. En las primeras pruebas con Windows Insiders, la función muestra mejoras notables en el rendimiento de los SSD y una reducción en el uso de la CPU.",
-   "link": "https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders",
-   "source": "Tom's Hardware",
-   "categoria": "PC",
-   "slug": "2026-12-24-windows-11-recibira-un-controlador-nvme-nativo-para-mejorar-el-rendimi"
-  },
-  {
-   "date": "2026-12-24",
-   "title": "Contrabandean servidores de Nvidia a China declarados como chatarra quemada",
-   "summary": "Traficantes certifican servidores funcionales de IA de Nvidia como residuos electrónicos destruidos en incendios para evadir controles y venderlos en China con un 50 % de sobreprecio.",
-   "link": "https://www.tomshardware.com/tech-industry/data-centers/nvidia-servers-that-were-destroyed-in-a-fire-reportedly-turn-up-in-china-in-great-condition-smugglers-may-have-found-a-way-to-bypass-export-controls",
-   "source": "Tom's Hardware",
-   "categoria": "IA",
-   "slug": "2026-12-24-contrabandean-servidores-de-nvidia-a-china-declarados-como-chatarra-qu"
   }
  ],
  "freebies": [
