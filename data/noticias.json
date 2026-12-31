@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-31T12:30-04:00",
+ "updated": "2026-12-31T13:01-04:00",
  "items": [
+  {
+   "date": "2026-12-31",
+   "title": "Epic Games Store regala 'Payday 3' para PC por tiempo limitado",
+   "summary": "La tienda digital de Epic Games ofrece gratis Payday 3, el juego de atracos cooperativos, como parte de su promoción navideña. Quienes lo reclamen hoy podrán conservarlo para siempre en su biblioteca de PC.",
+   "link": "https://vandal.elespanol.com/noticia/2026365018/epic-games-store-regala-para-siempre-este-juego-de-atracos-cooperativos-consigue-gratis-payday-3-solo-hoy/",
+   "source": "Vandal",
+   "categoria": "OFERTAS",
+   "slug": "2026-12-31-epic-games-store-regala-payday-3-para-pc-por-tiempo-limitado"
+  },
   {
    "date": "2026-12-31",
    "title": "Nuevas ofertas de la semana en la eShop de Nintendo",
@@ -261,26 +270,9 @@
    "source": "3DJuegos",
    "categoria": "CONSOLAS",
    "slug": "2026-12-26-valve-sube-el-precio-de-steam-deck-oled-unos-200-euros-por-la-crisis-d"
-  },
-  {
-   "date": "2026-12-26",
-   "title": "Logran ejecutar macOS de forma nativa en una Raspberry Pi 5",
-   "summary": "Las herramientas de código abierto Project Malum y Pectin permiten instalar y ejecutar macOS directamente en una Raspberry Pi 5 con un solo comando. El proyecto utiliza traducción de kernelcache y un controlador gráfico personalizado basado en Metal.",
-   "link": "https://www.tomshardware.com/raspberry-pi/macos-27-runs-natively-on-a-raspberry-pi-5-with-a-single-command-open-source-project-malum-and-pectin-tools-use-custom-metal-drivers-and-kernelcache-translation-no-emulation-required",
-   "source": "Tom's Hardware",
-   "categoria": "TECH",
-   "slug": "2026-12-26-logran-ejecutar-macos-de-forma-nativa-en-una-raspberry-pi-5"
   }
  ],
  "freebies": [
-  {
-   "title": "Another Crab's Treasure",
-   "link": "https://www.gamerpower.com/open/another-crabs-treasure-epic-games-giveaway",
-   "platforms": "PC, Epic Games Store",
-   "end_iso": "2026-12-31",
-   "worth": "$29.99",
-   "image": "https://www.gamerpower.com/offers/1b/6b352b122c532.jpg"
-  },
   {
    "title": "PAYDAY 3",
    "link": "https://www.gamerpower.com/open/payday-3-epic-games-giveaway",
@@ -298,12 +290,12 @@
    "image": "https://www.gamerpower.com/offers/1b/6b3510a9390fa.jpg"
   },
   {
-   "title": "Calico",
-   "link": "https://www.gamerpower.com/open/calico-mobile-giveaway",
-   "platforms": "Epic Games Store, Android, iOS",
-   "end_iso": "2026-12-31",
-   "worth": "$11.99",
-   "image": "https://www.gamerpower.com/offers/1b/6b2d4400c38b7.jpg"
+   "title": "Mark of the Deep",
+   "link": "https://www.gamerpower.com/open/mark-of-the-deep-mobile-epic-games-giveaway",
+   "platforms": "Epic Games Store, iOS, Android",
+   "end_iso": "2027-01-07",
+   "worth": "$19.99",
+   "image": "https://www.gamerpower.com/offers/1b/6b3683c6f3c55.jpg"
   },
   {
    "title": "Courier of the Dead",
@@ -336,9 +328,26 @@
    "end_iso": "2026-12-31",
    "worth": "$4.99",
    "image": "https://www.gamerpower.com/offers/1b/6b207153c5fa5.jpg"
+  },
+  {
+   "title": "Together After Dark",
+   "link": "https://www.gamerpower.com/open/together-after-dark-epic-games-giveaway",
+   "platforms": "PC, Epic Games Store",
+   "end_iso": "2027-01-02",
+   "worth": "$2.99",
+   "image": "https://www.gamerpower.com/offers/1b/69cafab460c8e.jpg"
   }
  ],
  "security": [
+  {
+   "cve": "CVE-2026-160777",
+   "vendor": "Halo Service Solutions",
+   "product": "HaloPSA",
+   "summary": "Una vulnerabilidad en HaloPSA permite a atacantes no autenticados ejecutar comandos SQL en la base de datos, crear cuentas de administrador y restablecer contraseñas del sistema.",
+   "added": "2026-12-31",
+   "ransomware": false,
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160777"
+  },
   {
    "cve": "CVE-2026-94182",
    "vendor": "PaperCut",
@@ -365,15 +374,6 @@
    "added": "2026-12-30",
    "ransomware": false,
    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160618"
-  },
-  {
-   "cve": "CVE-2026-160616",
-   "vendor": "PaperCut",
-   "product": "PaperCut NG/MF",
-   "summary": "Afecta a PaperCut NG/MF. Permite a un usuario autenticado sin privilegios modificar la configuración de seguridad y ajustes restringidos a través de una API externa.",
-   "added": "2026-12-30",
-   "ransomware": false,
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160616"
   }
  ]
 }
