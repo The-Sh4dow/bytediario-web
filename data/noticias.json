@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-31T13:01-04:00",
+ "updated": "2026-12-31T19:00-04:00",
  "items": [
+  {
+   "date": "2026-12-31",
+   "title": "Zenless Zone Zero detalla su versión 3.5 con fecha y recompensas",
+   "summary": "HoYoverse ha anunciado la fecha de lanzamiento de la versión 3.5 de Zenless Zone Zero, titulada 'En nuestros tiempos'. La actualización incorporará dos nuevos personajes jugables, actividades inéditas, modos de juego y películas gratis como recompensa para los usuarios.",
+   "link": "https://vandal.elespanol.com/noticia/2026365019/todo-sobre-la-35-de-zenless-zone-zero-fecha-nuevos-personajes-y-recompensas/",
+   "source": "Vandal",
+   "categoria": "JUEGOS",
+   "slug": "2026-12-31-zenless-zone-zero-detalla-su-version-3-5-con-fecha-y-recompensas"
+  },
   {
    "date": "2026-12-31",
    "title": "Epic Games Store regala 'Payday 3' para PC por tiempo limitado",
@@ -261,15 +270,6 @@
    "source": "Xataka",
    "categoria": "TECH",
    "slug": "2026-12-27-whatsapp-actualiza-su-cifrado-para-protegerse-de-la-computacion-cuanti"
-  },
-  {
-   "date": "2026-12-26",
-   "title": "Valve sube el precio de Steam Deck OLED unos 200 euros por la crisis de componentes",
-   "summary": "La crisis de componentes ha obligado a Valve a encarecer su consola portátil Steam Deck OLED en alrededor de 200 euros. Este incremento aleja al dispositivo de su propuesta original como puerta de entrada asequible al juego de PC en formato portátil.",
-   "link": "https://www.3djuegos.com/pc/noticias/valve-subio-mucho-precio-steam-deck-consecuencias-estan-siendo-devastadoras",
-   "source": "3DJuegos",
-   "categoria": "CONSOLAS",
-   "slug": "2026-12-26-valve-sube-el-precio-de-steam-deck-oled-unos-200-euros-por-la-crisis-d"
   }
  ],
  "freebies": [
