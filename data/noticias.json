@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T08:00-04:00",
+ "updated": "2026-12-31T12:30-04:00",
  "items": [
   {
    "date": "2026-12-31",
@@ -282,6 +282,14 @@
    "image": "https://www.gamerpower.com/offers/1b/6b352b122c532.jpg"
   },
   {
+   "title": "PAYDAY 3",
+   "link": "https://www.gamerpower.com/open/payday-3-epic-games-giveaway",
+   "platforms": "PC, Epic Games Store",
+   "end_iso": "2027-01-07",
+   "worth": "$29.99",
+   "image": "https://www.gamerpower.com/offers/1b/6b367c9252a53.jpg"
+  },
+  {
    "title": "Anna's Quest",
    "link": "https://www.gamerpower.com/open/annas-quest-gog-giveaway",
    "platforms": "PC, GOG",
@@ -328,14 +336,6 @@
    "end_iso": "2026-12-31",
    "worth": "$4.99",
    "image": "https://www.gamerpower.com/offers/1b/6b207153c5fa5.jpg"
-  },
-  {
-   "title": "Together After Dark",
-   "link": "https://www.gamerpower.com/open/together-after-dark-epic-games-giveaway",
-   "platforms": "PC, Epic Games Store",
-   "end_iso": "2027-01-02",
-   "worth": "$2.99",
-   "image": "https://www.gamerpower.com/offers/1b/69cafab460c8e.jpg"
   }
  ],
  "security": [
