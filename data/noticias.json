@@ -1,6 +1,15 @@
 {
- "updated": "2027-01-01T13:05-04:00",
+ "updated": "2027-01-01T19:01-04:00",
  "items": [
+  {
+   "date": "2027-01-01",
+   "title": "Google sube los precios del Pixel 11 hasta en 350 dólares",
+   "summary": "Google ha incrementado los precios de toda su línea Pixel 11. El modelo de 512 GB pasa de 1.019 a 1.099 dólares, mientras que los aumentos más fuertes afectan a la gama Pixel 11 Pro.",
+   "link": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+   "source": "The Verge",
+   "categoria": "MOVILES",
+   "slug": "2027-01-01-google-sube-los-precios-del-pixel-11-hasta-en-350-dolares"
+  },
   {
    "date": "2027-01-01",
    "title": "Crean una alternativa gratuita a DLSS con escalado por IA para GPUs Nvidia, AMD e Intel",
@@ -261,15 +270,6 @@
    "source": "Vandal",
    "categoria": "JUEGOS",
    "slug": "2026-12-28-kingdom-hearts-4-llegara-en-2027-y-sera-uno-de-los-mas-grandes-de-la-s"
-  },
-  {
-   "date": "2026-12-27",
-   "title": "Microsoft prepara tecnología para acelerar la carga de juegos de Steam en Windows 11",
-   "summary": "Microsoft llevará una nueva función a Windows 11 para reducir los tiempos de carga en tiendas como Steam y Epic Games Store. La herramienta busca mejorar el rendimiento de los videojuegos sin necesidad de actualizar la memoria RAM.",
-   "link": "https://vandal.elespanol.com/noticia/2026361011/con-la-ram-por-las-nubes-microsoft-quiere-que-los-juegos-de-steam-arranquen-mas-rapido-en-tu-pc-actual/",
-   "source": "Vandal",
-   "categoria": "PC",
-   "slug": "2026-12-27-microsoft-prepara-tecnologia-para-acelerar-la-carga-de-juegos-de-steam"
   }
  ],
  "freebies": [
