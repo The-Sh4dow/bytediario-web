@@ -1,6 +1,15 @@
 {
- "updated": "2027-01-01T08:05-04:00",
+ "updated": "2027-01-01T13:05-04:00",
  "items": [
+  {
+   "date": "2027-01-01",
+   "title": "Crean una alternativa gratuita a DLSS con escalado por IA para GPUs Nvidia, AMD e Intel",
+   "summary": "La startup Apex Compute lanzó una herramienta gratuita que lleva el escalado por superresolución y la reconstrucción de rayos a tarjetas gráficas de Nvidia, AMD e Intel. Su objetivo es competir directamente con tecnologías propietarias como DLSS.",
+   "link": "https://www.tomshardware.com/pc-components/gpus/startups-free-dlss-rival-brings-ai-upscaling-and-ray-reconstruction-to-nvidia-amd-and-intel-gpus-claims-up-to-30-percent-speed-lead-over-nvidia-but-only-at-native-4k",
+   "source": "Tom's Hardware",
+   "categoria": "PC",
+   "slug": "2027-01-01-crean-una-alternativa-gratuita-a-dlss-con-escalado-por-ia-para-gpus-nv"
+  },
   {
    "date": "2027-01-01",
    "title": "Logran ejecutar un modelo de IA funcional en una calculadora gráfica TI-84",
@@ -261,15 +270,6 @@
    "source": "Vandal",
    "categoria": "PC",
    "slug": "2026-12-27-microsoft-prepara-tecnologia-para-acelerar-la-carga-de-juegos-de-steam"
-  },
-  {
-   "date": "2026-12-27",
-   "title": "El sitio de torrents EZTV sufre un secuestro y distribuye malware para Windows",
-   "summary": "El popular portal de torrents EZTV ha sido comprometido, reemplazando sus enlaces magnet y archivos .torrent por archivos .zip maliciosos con un ejecutable de Windows. Según pruebas de TorrentFreak, 498 de 500 listados analizados están afectados, incluyendo archivos antiguos desde 2016.",
-   "link": "https://www.tomshardware.com/tech-industry/cyber-security/popular-torrent-site-eztv-hijacked-with-windows-malware-498-of-500-tested-listings-affected-some-antivirus-tools-fail-to-flag-it",
-   "source": "Tom's Hardware",
-   "categoria": "PC",
-   "slug": "2026-12-27-el-sitio-de-torrents-eztv-sufre-un-secuestro-y-distribuye-malware-para"
   }
  ],
  "freebies": [
