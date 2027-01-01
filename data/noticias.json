@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-31T19:00-04:00",
+ "updated": "2027-01-01T08:05-04:00",
  "items": [
+  {
+   "date": "2027-01-01",
+   "title": "Logran ejecutar un modelo de IA funcional en una calculadora gráfica TI-84",
+   "summary": "El proyecto CalcLM compactó un modelo de lenguaje en menos de 1 MB para generar código en la calculadora de forma totalmente desconectada.",
+   "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/developer-jams-a-sub-1mb-ai-model-onto-a-ti-84-calculator-that-writes-its-own-programs-offline-48-mhz-cpu-150kb-ram-and-3-74-million-weights-packed-under-1mb",
+   "source": "Tom's Hardware",
+   "categoria": "TECH",
+   "slug": "2027-01-01-logran-ejecutar-un-modelo-de-ia-funcional-en-una-calculadora-grafica-t"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "'Sun Haven' cae a su precio mínimo histórico en Steam con un 74 % de descuento",
+   "summary": "El popular juego de rol y gestión de granjas de fantasía con multijugador cuesta menos de 7 euros por tiempo limitado en PC.",
+   "link": "https://vandal.elespanol.com/noticia/2027001002/esta-inspirado-en-stardew-valley-y-acaban-de-rebajarlo-en-steam-a-su-precio-minimo-historico-menos-de-7-euros/",
+   "source": "Vandal",
+   "categoria": "OFERTAS",
+   "slug": "2027-01-01-sun-haven-cae-a-su-precio-minimo-historico-en-steam-con-un-74-de-descu"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Un proyecto 'open source' permite saltarse los límites de Google en Android Auto",
+   "summary": "Una nueva herramienta de código abierto permite instalar y proyectar cualquier aplicación en la pantalla del vehículo sin depender de la aprobación de Google.",
+   "link": "https://www.xataka.com/aplicaciones/google-decide-que-apps-ves-android-auto-este-proyecto-open-source-permite-instalar-usar",
+   "source": "Xataka",
+   "categoria": "MOVILES",
+   "slug": "2027-01-01-un-proyecto-open-source-permite-saltarse-los-limites-de-google-en-andr"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "China prepara su primera gran ley integral para regular la inteligencia artificial",
+   "summary": "El gobierno chino presentó una propuesta legislativa con 81 artículos orientados a supervisar y controlar el desarrollo de la inteligencia artificial.",
+   "link": "https://www.xataka.com/robotica-e-ia/china-tiene-mesa-su-gran-ley-ia-81-articulos-para-controlar-tecnologia-estrategica",
+   "source": "Xataka",
+   "categoria": "IA",
+   "slug": "2027-01-01-china-prepara-su-primera-gran-ley-integral-para-regular-la-inteligenci"
+  },
   {
    "date": "2026-12-31",
    "title": "Zenless Zone Zero detalla su versión 3.5 con fecha y recompensas",
@@ -234,42 +270,6 @@
    "source": "Tom's Hardware",
    "categoria": "PC",
    "slug": "2026-12-27-el-sitio-de-torrents-eztv-sufre-un-secuestro-y-distribuye-malware-para"
-  },
-  {
-   "date": "2026-12-27",
-   "title": "Devolver Digital publicará el juego de supervivencia zombi 'God Save Birmingham'",
-   "summary": "El título estrena tráiler y confirma su lanzamiento en acceso anticipado para PC de la mano de la conocida editora.",
-   "link": "https://vandal.elespanol.com/noticia/2026361002/el-juego-se-supervivencia-zombi-medieval-consigue-nueva-editora-y-god-save-birmingham-estrena-nuevo-trailer/",
-   "source": "Vandal",
-   "categoria": "JUEGOS",
-   "slug": "2026-12-27-devolver-digital-publicara-el-juego-de-supervivencia-zombi-god-save-bi"
-  },
-  {
-   "date": "2026-12-27",
-   "title": "'El Señor de los Anillos' llegará a Fortnite en su próxima actualización",
-   "summary": "Epic Games anuncia un evento de colaboración que llevará a Gandalf y otros personajes al popular juego multijugador.",
-   "link": "https://www.nintendolife.com/news/2026/12/the-lord-of-the-rings-journeys-into-fortnites-next-update",
-   "source": "Nintendo Life",
-   "categoria": "JUEGOS",
-   "slug": "2026-12-27-el-senor-de-los-anillos-llegara-a-fortnite-en-su-proxima-actualizacion"
-  },
-  {
-   "date": "2026-12-27",
-   "title": "El productor de Zelda afirma que Switch 2 aún tiene potencial sin explorar",
-   "summary": "Eiji Aonuma asegura que Nintendo confía en exprimir aún más las capacidades de su nueva consola en futuros proyectos.",
-   "link": "https://www.nintendolife.com/news/2026/12/zelda-producer-eiji-aonuma-says-switch-2-still-has-a-lot-of-untapped-potential",
-   "source": "Nintendo Life",
-   "categoria": "CONSOLAS",
-   "slug": "2026-12-27-el-productor-de-zelda-afirma-que-switch-2-aun-tiene-potencial-sin-expl"
-  },
-  {
-   "date": "2026-12-27",
-   "title": "WhatsApp actualiza su cifrado para protegerse de la computación cuántica",
-   "summary": "Meta despliega una protección poscuántica híbrida en el cifrado de WhatsApp tras las advertencias sobre futuras amenazas cibernéticas.",
-   "link": "https://www.xataka.com/aplicaciones/whatsapp-cambia-cifrado-sus-mensajes-para-amenaza-que-no-existe-ordenador-cuantico",
-   "source": "Xataka",
-   "categoria": "TECH",
-   "slug": "2026-12-27-whatsapp-actualiza-su-cifrado-para-protegerse-de-la-computacion-cuanti"
   }
  ],
  "freebies": [
@@ -322,20 +322,20 @@
    "image": "https://www.gamerpower.com/offers/1b/6b1a077733ee3.jpg"
   },
   {
-   "title": "Bunnyhop",
-   "link": "https://www.gamerpower.com/open/bunnyhop-epic-games-giveaway",
-   "platforms": "PC, Epic Games Store",
-   "end_iso": "2026-12-31",
-   "worth": "$4.99",
-   "image": "https://www.gamerpower.com/offers/1b/6b207153c5fa5.jpg"
-  },
-  {
    "title": "Together After Dark",
    "link": "https://www.gamerpower.com/open/together-after-dark-epic-games-giveaway",
    "platforms": "PC, Epic Games Store",
    "end_iso": "2027-01-02",
    "worth": "$2.99",
    "image": "https://www.gamerpower.com/offers/1b/69cafab460c8e.jpg"
+  },
+  {
+   "title": "Two Skateboards Driving Simulator",
+   "link": "https://www.gamerpower.com/open/two-skateboards-driving-simulator-epic-games-giveaway",
+   "platforms": "PC, Epic Games Store",
+   "end_iso": "2027-01-10",
+   "worth": "$1.79",
+   "image": "https://www.gamerpower.com/offers/1b/6b319c067c7f1.jpg"
   }
  ],
  "security": [
