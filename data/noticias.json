@@ -1,6 +1,15 @@
 {
- "updated": "2027-01-02T12:02-04:00",
+ "updated": "2027-01-02T13:03-04:00",
  "items": [
+  {
+   "date": "2027-01-02",
+   "title": "AMD mantendrá vivo el socket AM4 hasta 2027 con nuevos procesadores de gama baja",
+   "summary": "AMD confirmó sus planes de extender el soporte de la plataforma AM4 hasta 2027. La compañía busca lanzar nuevos procesadores económicos para aprovechar los costes más accesibles de la memoria DDR4 frente al incremento de precios en componentes modernos.",
+   "link": "https://www.tomshardware.com/pc-components/cpus/amd-isnt-done-with-the-am4-socket-yet-chipmaker-plans-to-extend-support-in-2027-and-expand-low-end-lineup-as-ddr5-prices-bite",
+   "source": "Tom's Hardware",
+   "categoria": "PC",
+   "slug": "2027-01-02-amd-mantendra-vivo-el-socket-am4-hasta-2027-con-nuevos-procesadores-de"
+  },
   {
    "date": "2027-01-02",
    "title": "'Rooftops & Alleys' alcanza su precio mínimo histórico en Steam",
@@ -261,15 +270,6 @@
    "source": "Vandal",
    "categoria": "CONSOLAS",
    "slug": "2026-12-28-sony-usa-datos-de-usuarios-de-playstation-para-entrenar-modelos-de-ia"
-  },
-  {
-   "date": "2026-12-28",
-   "title": "Epic Games Store regala Alien: Isolation para PC por tiempo limitado",
-   "summary": "Epic Games ha anunciado que ya se puede reclamar Alien: Isolation de forma totalmente gratuita en su tienda digital para PC. La promoción estará disponible hasta el 29 de diciembre a las 17:00 horas.",
-   "link": "https://vandal.elespanol.com/noticia/2026362021/el-mejor-juego-de-alien-ya-puede-ser-tuyo-gratis-y-para-siempre-epic-games-store-regala-alien-isolation/",
-   "source": "Vandal",
-   "categoria": "OFERTAS",
-   "slug": "2026-12-28-epic-games-store-regala-alien-isolation-para-pc-por-tiempo-limitado"
   }
  ],
  "freebies": [
