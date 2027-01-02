@@ -1,6 +1,42 @@
 {
- "updated": "2027-01-01T19:01-04:00",
+ "updated": "2027-01-02T08:02-04:00",
  "items": [
+  {
+   "date": "2027-01-02",
+   "title": "'Rooftops & Alleys' alcanza su precio mínimo histórico en Steam",
+   "summary": "El simulador de acrobacias urbanas y movimiento libre puede adquirirse en la tienda de Valve con descuento hasta el 4 de enero.",
+   "link": "https://vandal.elespanol.com/noticia/2027002009/dicen-que-es-el-juego-de-parkour-definitivo-y-en-steam-esta-rebajado-a-su-minimo-historico-menos-de-10-euros/",
+   "source": "Vandal",
+   "categoria": "OFERTAS",
+   "slug": "2027-01-02-rooftops-alleys-alcanza-su-precio-minimo-historico-en-steam"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "PewDiePie lanza Ajax, un modelo de IA sin censura para ejecutar gratis en PC",
+   "summary": "El creador de contenido publicó su propio modelo local optimizado a partir de Qwen3.5-9B tras sufrir múltiples bloqueos en OpenAI.",
+   "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/pewdiepie-releases-uncensored-ai-model-he-trained-at-home-free-to-run-on-your-own-pc-youtuber-says-openai-banned-him-at-least-a-dozen-more-times",
+   "source": "Tom's Hardware",
+   "categoria": "PC",
+   "slug": "2027-01-02-pewdiepie-lanza-ajax-un-modelo-de-ia-sin-censura-para-ejecutar-gratis"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "Estados Unidos prohíbe por ley los vehículos conectados chinos hasta 2042",
+   "summary": "La ley estadounidense Connected Vehicle Security Act entró en vigor y veta la importación de automóviles vinculados a tecnología o fabricantes de China.",
+   "link": "https://www.xataka.com/movilidad/coche-chino-que-europa-compra-eeuu-prohibe-ley-2042",
+   "source": "Xataka",
+   "categoria": "TECH",
+   "slug": "2027-01-02-estados-unidos-prohibe-por-ley-los-vehiculos-conectados-chinos-hasta-2"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "Anthropic enviaba títulos de chats y ubicación de usuarios de Claude a terceros",
+   "summary": "La compañía de inteligencia artificial compartió datos confidenciales y de geolocalización de sus usuarios con la firma antifraude Sift durante más de dos años.",
+   "link": "https://www.xataka.com/robotica-e-ia/durante-dos-anos-anthropic-envio-titulos-chats-claude-a-empresa-deteccion-fraude",
+   "source": "Xataka",
+   "categoria": "IA",
+   "slug": "2027-01-02-anthropic-enviaba-titulos-de-chats-y-ubicacion-de-usuarios-de-claude-a"
+  },
   {
    "date": "2027-01-01",
    "title": "Google sube los precios del Pixel 11 hasta en 350 dólares",
@@ -234,42 +270,6 @@
    "source": "Vandal",
    "categoria": "OFERTAS",
    "slug": "2026-12-28-epic-games-store-regala-alien-isolation-para-pc-por-tiempo-limitado"
-  },
-  {
-   "date": "2026-12-28",
-   "title": "Nioh 3 alcanza su precio mínimo histórico en Steam con un 59% de descuento",
-   "summary": "El aclamado RPG de acción de Team Ninja recibe su rebaja más profunda hasta la fecha durante las ofertas de la plataforma de Valve.",
-   "link": "https://vandal.elespanol.com/noticia/2026362010/salio-este-ano-y-ya-esta-rebajado-un-59-en-steam-nioh-3-alcanza-su-precio-minimo-historico-en-pc/",
-   "source": "Vandal",
-   "categoria": "OFERTAS",
-   "slug": "2026-12-28-nioh-3-alcanza-su-precio-minimo-historico-en-steam-con-un-59-de-descue"
-  },
-  {
-   "date": "2026-12-28",
-   "title": "Asus elimina la mención a gráficas de nueva generación para su evento del CES",
-   "summary": "La compañía modificó su anuncio oficial retirando las referencias a nuevas GPU, sugiriendo que no habrá tarjetas de nueva arquitectura en la feria.",
-   "link": "https://www.tomshardware.com/pc-components/gpus/asus-quietly-scrubs-next-generation-graphics-cards-from-ces-2027-tease-january-5-rog-event-now-promises-innovative-gpu-and-power-solutions",
-   "source": "Tom's Hardware",
-   "categoria": "PC",
-   "slug": "2026-12-28-asus-elimina-la-mencion-a-graficas-de-nueva-generacion-para-su-evento"
-  },
-  {
-   "date": "2026-12-28",
-   "title": "Mistral AI sufre un ciberataque con acceso no autorizado a datos de usuarios",
-   "summary": "La empresa francesa de inteligencia artificial confirmó haber sufrido una brecha de seguridad que expuso información de sus clientes.",
-   "link": "https://www.xataka.com/seguridad/intruso-entro-mistral-ai-noviembre-empresa-aviso-nochebuena-que-se-sabe-que-no-ataque-a-vibe",
-   "source": "Xataka",
-   "categoria": "IA",
-   "slug": "2026-12-28-mistral-ai-sufre-un-ciberataque-con-acceso-no-autorizado-a-datos-de-us"
-  },
-  {
-   "date": "2026-12-28",
-   "title": "Kingdom Hearts 4 llegará en 2027 y será uno de los más grandes de la saga",
-   "summary": "Square Enix confirmó que la esperada cuarta entrega numerada de la franquicia se lanzará en 2027 con un volumen de contenido masivo.",
-   "link": "https://vandal.elespanol.com/noticia/2026362011/square-enix-insiste-kingdom-hearts-4-sera-uno-de-los-juegos-mas-grandes-de-la-saga-y-llegara-en-2027/",
-   "source": "Vandal",
-   "categoria": "JUEGOS",
-   "slug": "2026-12-28-kingdom-hearts-4-llegara-en-2027-y-sera-uno-de-los-mas-grandes-de-la-s"
   }
  ],
  "freebies": [
